@@ -90,17 +90,16 @@ const HowItWorks = () => {
                 </div>
             </section>
 
-            {/* 국제 검증 */}
+            {/* Survey reporting */}
             <section className="section-padding bg-mist">
                 <div className="container-custom">
                     <Reveal className="rounded-3xl bg-navy-900 text-white p-8 md:p-12 relative overflow-hidden">
                         <div className="absolute -right-16 -top-16 w-72 h-72 rounded-full border border-aqua/20" aria-hidden="true" />
                         <div className="relative max-w-3xl">
-                            <Eyebrow light>{verify.eyebrow}</Eyebrow>
-                            <h2 className="mt-4 font-heading font-extrabold text-3xl md:text-4xl leading-tight">{verify.title}</h2>
+                            <h2 className="font-heading font-extrabold text-3xl md:text-4xl leading-tight">{verify.title}</h2>
                             <p className="mt-5 text-sky-100/80 text-lg leading-relaxed">{verify.desc}</p>
                             <div className="mt-8 flex flex-wrap gap-3">
-                                {['GRI 306', 'ISO 14001', 'SDG 14', 'PADI AWARE', 'Dive Against Debris®'].map((b) => (
+                                {['GRI 306', 'ISO 14001', 'SDG 14', 'Dive Against Debris®'].map((b) => (
                                     <span key={b} className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-heading font-semibold text-sky-100/85">{b}</span>
                                 ))}
                             </div>

@@ -34,7 +34,6 @@ const Home = () => {
     const crisis = obj('pages.home.crisis', {});
     const cycle = obj('pages.home.cycle', {});
     const audiences = obj('pages.home.audiences', {});
-    const partners = obj('pages.home.partners', {});
     const cta = obj('pages.home.cta', {});
 
     return (
@@ -136,7 +135,7 @@ const Home = () => {
                         <h2 className="mt-4 font-heading font-extrabold text-3xl md:text-5xl text-navy text-balance">{stats.title}</h2>
                         {stats.subtitle && <p className="mt-4 text-gray-500 text-lg">{stats.subtitle}</p>}
                     </Reveal>
-                    <div className="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div className="mt-14 grid sm:grid-cols-2 gap-6">
                         {(stats.items || []).map((s, i) => (
                             <Reveal key={i} delay={i * 90}>
                                 <div className="h-full rounded-2xl border border-mist-deep bg-mist p-6 md:p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-card">
@@ -247,29 +246,10 @@ const Home = () => {
                 </div>
             </section>
 
-            {/* ═══ 파트너 (사회적 증명) ═══ */}
+            {/* Reporting standards */}
             <section className="section-padding bg-white">
                 <div className="container-custom">
-                    <Reveal className="rounded-3xl bg-navy-900 text-white p-8 md:p-12 relative overflow-hidden">
-                        <div className="absolute -right-16 -top-16 w-72 h-72 rounded-full border border-aqua/20" aria-hidden="true" />
-                        <div className="relative grid md:grid-cols-2 gap-8 items-center">
-                            <div>
-                                <div className="text-xs font-mono font-semibold tracking-eyebrow text-aqua-light">CORE GLOBAL PARTNER</div>
-                                <h3 className="mt-3 font-heading font-extrabold text-3xl md:text-4xl leading-tight">{partners.padiName}</h3>
-                                <p className="mt-4 text-sky-100/75 leading-relaxed">{partners.padiDesc}</p>
-                            </div>
-                            <div className="grid grid-cols-2 gap-6">
-                                {(partners.padiStats || []).map((s, i) => (
-                                    <div key={i}>
-                                        <div className="stat-number text-4xl md:text-5xl text-aqua-light">{s.value}</div>
-                                        <div className="mt-2 text-sm text-sky-100/70 leading-relaxed">{s.label}</div>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-                    </Reveal>
-                    <Reveal className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-8 items-center opacity-90">
-                        <div className="flex justify-center"><img src="/images/padi/featured/padi-aware-logo.png" alt="PADI AWARE Foundation" className="h-14 md:h-16 w-auto object-contain" loading="lazy" /></div>
+                    <Reveal className="grid grid-cols-1 sm:grid-cols-2 gap-8 items-center opacity-90">
                         <div className="flex justify-center"><img src="/images/ISO_Logo_(Red_square).svg.png" alt="ISO 14001" className="h-20 md:h-24 w-auto object-contain" loading="lazy" /></div>
                         <div className="flex justify-center"><img src="/images/O431-Global-Reporting-Initative.png" alt="GRI Standards" className="h-16 md:h-20 w-auto object-contain" loading="lazy" /></div>
                     </Reveal>
@@ -309,7 +289,6 @@ const Home = () => {
                     </Reveal>
                     <Reveal className="mt-12 border-t border-white/10 pt-6 flex flex-col md:flex-row md:justify-between gap-3 text-sm text-sky-100/70">
                         <span>{cta.contact}</span>
-                        <span>{cta.partner}</span>
                     </Reveal>
                 </div>
             </section>

@@ -105,7 +105,6 @@ const Join = () => {
                                 <Reveal key={key} delay={i * 100}>
                                     <div className="h-full rounded-2xl bg-mist/50 border border-mist-deep p-7 md:p-8 flex flex-col">
                                         <h3 className="font-heading font-bold text-xl text-navy">{t(`${base}.title`)}</h3>
-                                        <div className="mt-2 stat-number text-3xl text-navy">{t(`${base}.price`)}</div>
                                         <p className="mt-3 text-sm text-gray-500">{t(`${base}.description`)}</p>
                                         <ul className="mt-5 space-y-2.5 text-sm flex-1 text-gray-600">
                                             {features.map((f, fi) => (

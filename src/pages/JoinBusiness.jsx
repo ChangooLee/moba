@@ -115,11 +115,6 @@ const JoinBusiness = () => {
                                         {p.badge && <span className="absolute top-5 right-5 rounded-full bg-aqua px-3 py-1 text-xs font-heading font-bold text-ink">{p.badge}</span>}
                                         <div className={`text-xs font-mono font-semibold tracking-eyebrow ${dark ? 'text-aqua-light' : 'text-aqua-dark'}`}>{p.tag}</div>
                                         <div className={`mt-3 font-heading font-bold text-xl ${dark ? 'text-white' : 'text-navy'}`}>{p.name}</div>
-                                        <div className="mt-4 flex items-baseline gap-1">
-                                            <span className={`stat-number text-5xl ${dark ? 'text-white' : 'text-navy'}`}>{p.price}</span>
-                                            <span className={`font-heading font-bold ${dark ? 'text-aqua-light' : 'text-aqua-dark'}`}>{p.unit}</span>
-                                        </div>
-                                        <div className={`mt-2 text-sm ${dark ? 'text-sky-100/60' : 'text-gray-500'}`}>{p.note}</div>
                                         <ul className={`mt-6 space-y-3 text-sm flex-1 ${dark ? 'text-sky-100/85' : 'text-gray-600'}`}>
                                             {(p.features || []).map((f, fi) => (
                                                 <li key={fi} className="flex items-start gap-2">

@@ -2,7 +2,7 @@
     "home": {
         "title": "바다를 다시 푸르게",
         "subtitle": "Make Ocean Blue Again",
-        "description": "임직원이 국제 다이빙 자격증을 취득해 분기별 수중 정화를 수행하고, 그 성과를 PADI AWARE Foundation이 국제 검증하는 기업 ESG 멤버십입니다. 검증 가능한 정량 해양보전 데이터를 만듭니다.",
+        "description": "MOBA는 임직원의 다이빙 교육과 수중 정화 활동을 지원하고 조사 결과를 기업의 ESG 보고 자료로 정리합니다.",
         "hero": {
             "eyebrow": "CORPORATE MEMBERSHIP · ESG IMPACT",
             "title": "바다를 다시 푸르게.",
@@ -12,7 +12,6 @@
             "scrollHint": "SCROLL",
             "trust": [
                 "검증 가능한 정량 해양보전 성과",
-                "PADI AWARE Foundation 국제 검증",
                 "연 4회 정례 사이클"
             ],
             "cta": "시범기업 참여 문의",
@@ -32,7 +31,6 @@
         "stats": {
             "eyebrow": "AT A GLANCE",
             "title": "말이 아닌, 사실로 증명되는 해양보전 ESG",
-            "subtitle": "가입 즉시 시작되는 4가지 확실한 산출물.",
             "items": [
                 {
                     "value": "10",
@@ -45,24 +43,11 @@
                     "unit": "회 / 년",
                     "label": "정례 수중 정화 사이클",
                     "sub": "봄·여름·가을·겨울 분기 단위 운영"
-                },
-                {
-                    "value": "100",
-                    "unit": "%",
-                    "label": "제3자 검증 커버리지",
-                    "sub": "PADI AWARE Foundation 국제 검증"
-                },
-                {
-                    "value": "100",
-                    "unit": "%",
-                    "label": "데이터 국제 DB 등재",
-                    "sub": "조작 불가 · GPS·사진·무게 기록"
                 }
             ],
             "members": "시범 기업 모집 중",
             "projects": "연 4회 정기 활동",
-            "countries": "남해·동해·제주",
-            "impact": "PADI AWARE 파트너"
+            "countries": "남해·동해·제주"
         },
         "crisis": {
             "eyebrow": "WHY NOW · GLOBAL OCEAN CRISIS",
@@ -108,7 +93,7 @@
                 {
                     "q": "Q3.",
                     "text": "이를 어떻게 객관적으로 증명할 수 있습니까?",
-                    "desc": "제3자 검증 — 국제 NGO·표준 매핑."
+                    "desc": "조사 기록과 현장 사진을 대조합니다."
                 }
             ],
             "warn": "명확히 답하지 못하면 그린워싱(greenwashing) 비판에 직면합니다. EU CSRD·ISSB 모두 검증 가능한 데이터를 핵심 요건으로 명시하고 있습니다.",
@@ -124,8 +109,8 @@
                     "desc": "수중카메라 · GPS · 무게·개수 현장 계측"
                 },
                 {
-                    "title": "국제 NGO 검증",
-                    "desc": "PADI AWARE Foundation 공식 DB 등재"
+                    "title": "수중 조사 기록",
+                    "desc": "Dive Against Debris®에 수중 조사 기록 제출"
                 },
                 {
                     "title": "UN 정책 반영",
@@ -154,7 +139,7 @@
                     "no": "03",
                     "tag": "UPLOAD",
                     "title": "데이터 업로드",
-                    "desc": "Dive Against Debris® 글로벌 DB에 품목·무게·GPS·시각 데이터 등재. 국제기구 정책 자료로 활용."
+                    "desc": "수거 품목과 무게, GPS 좌표와 조사 시각을 Dive Against Debris®에 제출합니다."
                 },
                 {
                     "no": "04",
@@ -177,11 +162,6 @@
                     "label": "활동 결과",
                     "generic": "정성적 사례 중심 — \"○○번 봉사 진행했다\"",
                     "moba": "폐기물 무게(kg)·품목·GPS 좌표까지 정량 데이터화"
-                },
-                {
-                    "label": "검증 주체",
-                    "generic": "자체 보고",
-                    "moba": "PADI AWARE Foundation (PADI 후원 국제 비영리)"
                 },
                 {
                     "label": "임직원 혜택",
@@ -214,17 +194,17 @@
                 {
                     "no": "01",
                     "title": "검증 가능한 ESG 데이터 — 정량으로 말합니다",
-                    "desc": "폐기물의 종류·무게·개수, 정확한 GPS 좌표와 수거 시각까지 모두 데이터화. PADI AWARE Foundation 글로벌 DB에 등재되어 GRI 306, ISO 14001, UN SDG 14에 자동 매핑됩니다."
+                    "desc": "조사 장소와 시각을 적고 수거한 쓰레기의 종류, 개수, 무게를 기록합니다."
                 },
                 {
                     "no": "02",
                     "title": "그린워싱 리스크 대폭 완화",
-                    "desc": "EU CSRD·ISSB의 검증 가능성 요건에 정합. 국제 NGO 참여 확인서 + 감사 서한으로 \"우리는 해양보전에 기여합니다\"라는 주장에 공식 문서가 따라붙습니다."
+                    "desc": "기업은 수거 기록과 현장 사진을 대조해 보고서에 쓸 수치를 확인할 수 있습니다."
                 },
                 {
                     "no": "03",
                     "title": "브랜드 가치와 사회적 신뢰 상승",
-                    "desc": "'말이 아닌 행동' 메시지의 시장 전달. 사업장 인근 정기 정화로 지자체 감사장·언론 보도가 자연 발생. ICC Day·AWARE Week 미디어 노출."
+                    "desc": "사업장 인근에서 정기적으로 진행한 해양 정화 활동을 지역사회에 알릴 수 있습니다."
                 },
                 {
                     "no": "04",
@@ -234,7 +214,7 @@
                 {
                     "no": "05",
                     "title": "복지·조직문화 강화 효과",
-                    "desc": "가입비로 임직원에게 평생 가치를 갖는 국제 자격증 지원. ESG 비용이 아닌 인사·복지 투자로 분류 가능 — 같은 예산, 2배의 가치.",
+                    "desc": "임직원의 다이빙 자격증 취득과 교육을 지원합니다.",
                     "tag": "UNIQUE · 같은 예산, 2배의 가치"
                 }
             ]
@@ -242,7 +222,7 @@
         "metrics": {
             "eyebrow": "QUANTIFIED IMPACT",
             "title": "E · S · G — 모든 지표를 숫자로",
-            "lead": "분기 활동 1회당 측정·검증·등재되는 대표 지표 예시. 모든 수치는 PADI AWARE Foundation 글로벌 DB에 기록됩니다.",
+            "lead": "분기별 활동에서 기록하는 지표의 예입니다.",
             "groups": [
                 {
                     "key": "E",
@@ -318,11 +298,6 @@
                         {
                             "value": "100",
                             "unit": "%",
-                            "label": "제3자(PADI) 검증 커버리지"
-                        },
-                        {
-                            "value": "100",
-                            "unit": "%",
                             "label": "보험·안전 교육 이수율"
                         },
                         {
@@ -341,35 +316,17 @@
             "costs": [
                 {
                     "name": "PADI Open Water (스쿠버)",
-                    "price": "60~90만원",
                     "dur": "교육 기간 2~3일"
                 },
                 {
                     "name": "PADI Freediver Level 2",
-                    "price": "50~70만원",
                     "dur": "교육 기간 2~3일"
                 }
             ],
-            "free": "MOBA에서는 전액 회사 지원으로 무료 취득",
             "quote": "\"내가 수거한 kg이 명확합니다.\"",
             "quoteSub": "PROFESSIONAL — NOT JUST VOLUNTEER"
         },
         "partners": {
-            "eyebrow": "INTERNATIONAL PARTNERS",
-            "title": "MOBA의 국제 파트너십",
-            "lead": "자체 검증이 아닌 — 글로벌 NGO의 공식 데이터 등재를 통해 신뢰도를 확보합니다.",
-            "padiName": "PADI AWARE Foundation",
-            "padiDesc": "세계 최대 스쿠버 다이빙 교육기관 PADI가 후원하는 독립 비영리 재단. UN 플라스틱 조약 등 국제 정책 논의에 참여하며 정책·시민과학·커뮤니티 행동 영역에서 글로벌 리더십을 발휘합니다.",
-            "padiStats": [
-                {
-                    "value": "100+",
-                    "label": "개국 다이버 커뮤니티 · 세계 최대"
-                },
-                {
-                    "value": "2011~",
-                    "label": "Dive Against Debris® 글로벌 운영"
-                }
-            ],
             "standardsTitle": "국제 표준 — 자동 매핑되는 6가지 프레임워크",
             "standards": [
                 {
@@ -422,16 +379,12 @@
             "edgeDesc": "2026~2027년 가입 시 — 2028년 첫 공시에 2년치 정량 데이터 확보. 경쟁사가 시작할 때 우리는 검증 완료."
         },
         "pricing": {
-            "eyebrow": "MEMBERSHIP & PRICING",
-            "title": "기업 멤버십 — 투명한 가격, 명확한 산출물",
+            "title": "기업 멤버십에 포함된 내용",
             "lead": "상시 자격 보유 임직원 10명 유지가 핵심 구조. 추가 인원은 별도 협의로 계속 수용 가능합니다.",
             "plans": [
                 {
                     "tag": "PLAN A — YEAR 1",
                     "name": "최초 가입",
-                    "price": "2,000",
-                    "unit": "만원",
-                    "note": "1년차 / 부가세 별도",
                     "features": [
                         "PADI 프리다이버 Level 2 — 6명",
                         "PADI 스쿠버 오픈워터 — 4명",
@@ -445,9 +398,6 @@
                 {
                     "tag": "PLAN B — YEAR 2+",
                     "name": "갱신 (2년차부터)",
-                    "price": "1,000",
-                    "unit": "만원/년",
-                    "note": "2년차 이후 / 부가세 별도",
                     "badge": "RENEWAL",
                     "highlight": true,
                     "features": [
@@ -456,15 +406,12 @@
                         "1년차 운영 항목 모두 동일",
                         "미사용 활동 차년도 1회 이월 가능",
                         "분기 + 연말 통합 ESG 보고서",
-                        "PADI AWARE 검증 등재 갱신"
+                        "Dive Against Debris®에 수중 조사 기록 제출"
                     ]
                 },
                 {
                     "tag": "PILOT — LIMITED 2 COMPANIES",
                     "name": "시범 기업 특전",
-                    "price": "실비",
-                    "unit": "정산",
-                    "note": "가입비 면제 또는 협의 · 원가 + 실비로 1년 운영",
                     "accent": true,
                     "features": [
                         "효과성 검증 후 정식 멤버십 전환",
@@ -499,8 +446,7 @@
             ],
             "buttonPrimary": "시범기업 참여 문의",
             "buttonSecondary": "멤버십 자세히 보기",
-            "contact": "MOBA · Make Ocean Blue Again — 시범 기업 2곳 선착순 모집 중",
-            "partner": "PADI AWARE Foundation · 국제 정책 논의 참여 · Dive Against Debris®"
+            "contact": "MOBA · Make Ocean Blue Again — 시범 기업 2곳 선착순 모집 중"
         },
         "features": {
             "title": "MOBA의 핵심 가치",
@@ -515,7 +461,7 @@
             },
             "community": {
                 "title": "G (Governance) 구조",
-                "description": "PADI AWARE Foundation과의 국제 표준 연계를 통한 투명한 데이터 관리 및 검증 체계"
+                "description": "기록자와 검수자가 조사 자료를 대조합니다."
             },
             "action": {
                 "title": "실행 플랫폼",
@@ -553,7 +499,7 @@
     },
     "about": {
         "title": "MOBA 소개",
-        "description": "MOBA는 PADI AWARE Foundation과의 파트너십을 통해 기업의 ESG 경영과 해양보호를 연결하는 혁신적인 플랫폼입니다. 임직원의 다이빙 자격증 취득과 분기별 수중 정화 활동을 통해 검증 가능한 ESG 성과를 창출합니다.",
+        "description": "MOBA는 임직원의 다이빙 교육과 수중 정화 활동을 지원하고 조사 결과를 기업의 ESG 보고 자료로 정리합니다.",
         "mission": {
             "title": "우리의 미션",
             "description": "MOBA는 기업과 임직원이 해양정화를 정례화하고 그 결과를 검증 가능한 데이터로 전환해 ESG 지표로 반영하게 하는 통합 실행 프로그램입니다."
@@ -583,14 +529,8 @@
             }
         },
         "team": {
-            "title": "MOBA 파트너십",
-            "subtitle": "PADI AWARE Foundation과의 국제 파트너십을 중심으로 한 해양보호 생태계",
+            "title": "MOBA 참여자",
             "members": {
-                "padiPartnership": {
-                    "name": "PADI AWARE Foundation",
-                    "position": "핵심 국제 파트너",
-                    "description": "전 세계 6,600개 다이빙 센터와 180개국에서 활동하는 해양보호 전문기관. Dive Against Debris® 프로그램을 통해 국제 표준 데이터 수집 및 검증 체계 제공"
-                },
                 "mobaCore": {
                     "name": "MOBA 코어팀",
                     "position": "플랫폼 운영",
@@ -644,7 +584,7 @@
         "overview": {
             "title": "프로젝트 개요",
             "description": "MOBA의 기업 ESG 연계 해양보호 사업계획과 전략을 소개합니다.",
-            "detailedDescription": "MOBA 프로젝트는 PADI AWARE Foundation과의 파트너십을 통해 기업이 임직원의 다이빙 자격증 취득을 지원하고, 연 4회(분기 1회) 수중 정화(플로빙) 활동을 정례화하여 검증 가능한 ESG 성과를 창출하는 통합 실행 프로그램입니다."
+            "detailedDescription": "MOBA는 임직원의 다이빙 교육과 수중 정화 활동을 지원하고 조사 결과를 기업의 ESG 보고 자료로 정리합니다."
         },
         "phases": {
             "title": "단계별 계획",
@@ -686,7 +626,7 @@
                 "activities": [
                     "환경(E): 수거량, 품목별 비중, 탄소 저감",
                     "사회(S): 참여 인원, 봉사시간, 지역 협력",
-                    "거버넌스(G): 안전 교육, 보험, 제3자 검증",
+                    "거버넌스(G): 안전 교육, 보험, 조사 기록 검수",
                     "GRI 306, SDG 14, ISO 14001 기준 연계",
                     "연말 MOBA 성과 보고서 발간"
                 ]
@@ -740,19 +680,19 @@
             "subtitle": "각 멤버십 유형별로 최적화된 혜택을 제공합니다.",
             "education": {
                 "title": "전문 교육 및 자격증",
-                "description": "PADI AWARE Foundation과 연계한 다이빙 자격증 취득 지원 및 전문 교육 프로그램"
+                "description": "임직원의 다이빙 자격증 취득과 교육을 지원합니다."
             },
             "events": {
                 "title": "정기 수중 정화 활동",
                 "description": "연 4회(분기 1회) 정기 수중 정화 활동 참여 및 안전한 환경에서의 해양보호 실천"
             },
             "network": {
-                "title": "글로벌 파트너십 네트워크",
-                "description": "PADI AWARE Foundation과의 국제 파트너십을 통한 글로벌 해양보호 네트워크 참여"
+                "title": "해양보전 활동 참여",
+                "description": "다이버들과 함께 해양쓰레기를 조사합니다."
             },
             "resources": {
                 "title": "ESG 데이터 및 보고",
-                "description": "Dive Against Debris® 국제 DB 연계를 통한 검증 가능한 ESG 성과 데이터 제공"
+                "description": "수중 조사 기록을 ESG 보고용으로 정리합니다."
             }
         },
         "plans": {
@@ -760,26 +700,22 @@
             "subtitle": "기업·강사·다이버 3계층 멤버십으로 구성된 해양보호 생태계",
             "corporate": {
                 "title": "기업 멤버십",
-                "price": "최초 2,000만원 / 갱신 1,000만원/년",
                 "description": "상시 10명 유지, ESG 성과 창출",
                 "buttonText": "문의하기",
                 "features": [
                     "최초 가입: PADI 프리다이버 6명 + PADI 스쿠버 4명 자격증 지원",
                     "갱신(2년차~): PADI 프리다이버 4명 + PADI 스쿠버 2명 자격증 지원",
                     "연 4회 정기 수중 정화 활동 (분기 1회)",
-                    "PADI AWARE Foundation 국제 DB 연계",
+                    "Dive Against Debris®에 수중 조사 기록 제출",
                     "ESG 리포트용 데이터 제공 (GRI, SDG 14, ISO 14001)",
                     "전담 운영팀 배정 및 안전 보험"
                 ]
             },
             "pilot": {
                 "title": "시범 기업 (2곳 한정)",
-                "price": "가입비 면제/할인",
-                "description": "실비 정산으로 1년간 효과성 검증",
+                "description": "1년간 활동 결과를 확인합니다.",
                 "buttonText": "문의하기",
                 "features": [
-                    "가입비 면제 또는 대폭 할인",
-                    "원가+실비 기준 투명 정산",
                     "첫 성공 사례 브랜딩 기회",
                     "맞춤형 ESG 컨설팅",
                     "우선 홍보 및 언론 노출"
@@ -787,7 +723,6 @@
             },
             "instructor": {
                 "title": "강사 멤버십",
-                "price": "문의",
                 "description": "활동 리더십·안전관리·교육 품질 담보",
                 "buttonText": "문의하기",
                 "features": [
@@ -801,7 +736,6 @@
             },
             "diver": {
                 "title": "다이버 멤버십",
-                "price": "문의",
                 "description": "참여·시민과학 중심의 개인 멤버십",
                 "buttonText": "문의하기",
                 "features": [
@@ -880,13 +814,6 @@
                 "location": "온라인",
                 "description": "지속가능한 해양관리와 정책 개발에 대한 온라인 세미나"
             },
-            "padiPartnership": {
-                "title": "PADI AWARE Foundation 파트너십 체결",
-                "date": "2024년 1월 15일",
-                "time": "완료",
-                "location": "글로벌",
-                "description": "전 세계 6,600개 다이빙 센터와 180개국에서 활동하는 PADI AWARE Foundation과의 공식 파트너십 체결"
-            },
             "platformLaunch": {
                 "title": "MOBA 플랫폼 정식 출시",
                 "date": "2024년 2월 1일",
@@ -906,7 +833,7 @@
                 "date": "2024년 3월 15일",
                 "time": "예정",
                 "location": "전 세계 25개국",
-                "description": "PADI AWARE Foundation과 협력한 전 세계 동시 해양정화 캠페인"
+                "description": "세계 각지에서 동시에 진행하는 해양 정화 캠페인"
             },
             "esgReporting": {
                 "title": "Q1 ESG 보고서 발표",
@@ -1160,9 +1087,8 @@
             ]
         },
         "verify": {
-            "eyebrow": "VERIFICATION",
-            "title": "PADI AWARE Foundation 국제 검증",
-            "desc": "모든 수거 데이터는 Dive Against Debris® 글로벌 DB에 등재되어 GRI 306 · ISO 14001 · SDG 14에 자동 매핑됩니다. 자체 보고가 아닌 국제 DB 등재·검증으로 그린워싱 리스크를 크게 낮춥니다."
+            "title": "수중 조사 기록",
+            "desc": "수중 조사 기록은 PADI AWARE 재단의 시민과학 프로그램인 Dive Against Debris®에 제출합니다."
         }
     },
     "impact": {

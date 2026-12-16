@@ -2,7 +2,7 @@
     "home": {
         "title": "Make the Ocean Blue Again",
         "subtitle": "Make Ocean Blue Again",
-        "description": "A corporate ESG membership in which employees earn international diving certifications, carry out quarterly underwater cleanups, and have their results internationally verified by the PADI AWARE Foundation. We create verifiable, quantitative ocean conservation data.",
+        "description": "MOBA supports employee dive training and underwater cleanups and prepares survey data for corporate ESG reports.",
         "hero": {
             "eyebrow": "CORPORATE MEMBERSHIP · ESG IMPACT",
             "title": "Make the Ocean Blue Again.",
@@ -12,7 +12,6 @@
             "scrollHint": "SCROLL",
             "trust": [
                 "Verifiable, quantitative ocean conservation results",
-                "Internationally verified by the PADI AWARE Foundation",
                 "Four regular cycles per year"
             ],
             "cta": "Inquire About Pilot Participation",
@@ -32,7 +31,6 @@
         "stats": {
             "eyebrow": "AT A GLANCE",
             "title": "Ocean conservation ESG proven by facts, not words",
-            "subtitle": "Four concrete deliverables that start the moment you join.",
             "items": [
                 {
                     "value": "10",
@@ -45,24 +43,11 @@
                     "unit": "times / yr",
                     "label": "Regular underwater cleanup cycles",
                     "sub": "Operated quarterly: spring · summer · fall · winter"
-                },
-                {
-                    "value": "100",
-                    "unit": "%",
-                    "label": "Third-party verification coverage",
-                    "sub": "PADI AWARE Foundation international verification"
-                },
-                {
-                    "value": "100",
-                    "unit": "%",
-                    "label": "Data in international DB",
-                    "sub": "Tamper-resistant · GPS, photos, weight logged"
                 }
             ],
             "members": "Recruiting pilot companies",
             "projects": "4 regular activities per year",
-            "countries": "South Sea · East Sea · Jeju",
-            "impact": "PADI AWARE partner"
+            "countries": "South Sea · East Sea · Jeju"
         },
         "crisis": {
             "eyebrow": "WHY NOW · GLOBAL OCEAN CRISIS",
@@ -108,7 +93,7 @@
                 {
                     "q": "Q3.",
                     "text": "How can you prove this objectively?",
-                    "desc": "Third-party verification — international NGOs and standards mapping."
+                    "desc": "Compare the survey records with site photos."
                 }
             ],
             "warn": "If you cannot answer clearly, you face accusations of greenwashing. Both the EU CSRD and ISSB specify verifiable data as a core requirement.",
@@ -124,8 +109,8 @@
                     "desc": "Underwater cameras · GPS · on-site weight and count measurement"
                 },
                 {
-                    "title": "International NGO verification",
-                    "desc": "Registered in the PADI AWARE Foundation official database"
+                    "title": "Underwater survey records",
+                    "desc": "Underwater survey submissions to Dive Against Debris®"
                 },
                 {
                     "title": "Reflected in UN policy",
@@ -154,7 +139,7 @@
                     "no": "03",
                     "tag": "UPLOAD",
                     "title": "Data upload",
-                    "desc": "Item, weight, GPS, and timestamp data are registered in the Dive Against Debris® global database. Used as policy material by international organizations."
+                    "desc": "We submit debris types, weight, GPS coordinates and survey time to Dive Against Debris®."
                 },
                 {
                     "no": "04",
@@ -177,11 +162,6 @@
                     "label": "Activity results",
                     "generic": "Qualitative, anecdote-driven — \"We ran a volunteer event N times\"",
                     "moba": "Quantified data down to waste weight (kg), item, and GPS coordinates"
-                },
-                {
-                    "label": "Verifier",
-                    "generic": "Self-reported",
-                    "moba": "PADI AWARE Foundation (a PADI-backed international nonprofit)"
                 },
                 {
                     "label": "Employee benefits",
@@ -214,17 +194,17 @@
                 {
                     "no": "01",
                     "title": "Verifiable ESG data — speaking in numbers",
-                    "desc": "Waste type, weight, and count, along with precise GPS coordinates and collection times, are all captured as data. Registered in the PADI AWARE Foundation global database and automatically mapped to GRI 306, ISO 14001, and UN SDG 14."
+                    "desc": "We record the type, count and weight of debris along with the survey location and time."
                 },
                 {
                     "no": "02",
                     "title": "Substantially reducing greenwashing risk",
-                    "desc": "Aligned with the verifiability requirements of the EU CSRD and ISSB. A participation attestation from an international NGO plus an audit letter back the claim \"We contribute to ocean conservation\" with official documentation."
+                    "desc": "Companies can check the figures in their reports against collection records and site photos."
                 },
                 {
                     "no": "03",
                     "title": "Rising brand value and social trust",
-                    "desc": "Delivering an 'action, not words' message to the market. Regular cleanups near your sites naturally generate letters of appreciation from local governments and press coverage. Media exposure on ICC Day and AWARE Week."
+                    "desc": "Companies can share the results of regular cleanups near their sites with the local community."
                 },
                 {
                     "no": "04",
@@ -234,7 +214,7 @@
                 {
                     "no": "05",
                     "title": "Stronger benefits and organizational culture",
-                    "desc": "Your membership fee funds international certifications of lifelong value for employees. Can be classified as an HR/benefits investment rather than an ESG cost — same budget, twice the value.",
+                    "desc": "We support employees in training for diving certifications.",
                     "tag": "UNIQUE · Same budget, twice the value"
                 }
             ]
@@ -242,7 +222,7 @@
         "metrics": {
             "eyebrow": "QUANTIFIED IMPACT",
             "title": "E · S · G — every metric in numbers",
-            "lead": "Example headline metrics measured, verified, and registered per quarterly activity. All figures are recorded in the PADI AWARE Foundation global database.",
+            "lead": "Examples of metrics recorded during quarterly activities.",
             "groups": [
                 {
                     "key": "E",
@@ -318,11 +298,6 @@
                         {
                             "value": "100",
                             "unit": "%",
-                            "label": "Third-party (PADI) verification coverage"
-                        },
-                        {
-                            "value": "100",
-                            "unit": "%",
                             "label": "Insurance and safety training completion rate"
                         },
                         {
@@ -341,35 +316,17 @@
             "costs": [
                 {
                     "name": "PADI Open Water (Scuba)",
-                    "price": "KRW 600K~900K",
                     "dur": "2–3 day course"
                 },
                 {
                     "name": "PADI Freediver Level 2",
-                    "price": "KRW 500K~700K",
                     "dur": "2–3 day course"
                 }
             ],
-            "free": "With MOBA, earned free of charge, fully sponsored by the company",
             "quote": "\"The kg I collected are clearly documented.\"",
             "quoteSub": "PROFESSIONAL — NOT JUST VOLUNTEER"
         },
         "partners": {
-            "eyebrow": "INTERNATIONAL PARTNERS",
-            "title": "MOBA's international partnerships",
-            "lead": "Not self-verification — we establish credibility through official data registration with a global NGO.",
-            "padiName": "PADI AWARE Foundation",
-            "padiDesc": "An independent nonprofit foundation backed by PADI, the world's largest scuba diving training organization. It participates in international policy discussions such as the UN Plastics Treaty and provides global leadership in policy, citizen science, and community action.",
-            "padiStats": [
-                {
-                    "value": "100+",
-                    "label": "countries in its diver community · the world's largest"
-                },
-                {
-                    "value": "2011~",
-                    "label": "Dive Against Debris® operated globally since"
-                }
-            ],
             "standardsTitle": "International standards — 6 frameworks mapped automatically",
             "standards": [
                 {
@@ -422,16 +379,12 @@
             "edgeDesc": "Join in 2026–2027 and secure two years of quantitative data for the first disclosure in 2028. By the time competitors are starting, you are already verified."
         },
         "pricing": {
-            "eyebrow": "MEMBERSHIP & PRICING",
-            "title": "Corporate membership — transparent pricing, clear deliverables",
+            "title": "What corporate membership includes",
             "lead": "The core structure is maintaining 10 employees with active certifications. Additional participants can be accommodated on an ongoing basis by separate arrangement.",
             "plans": [
                 {
                     "tag": "PLAN A — YEAR 1",
                     "name": "Initial enrollment",
-                    "price": "KRW 20M",
-                    "unit": "",
-                    "note": "Year 1 / VAT not included",
                     "features": [
                         "PADI Freediver Level 2 — 6 people",
                         "PADI Scuba Open Water — 4 people",
@@ -445,9 +398,6 @@
                 {
                     "tag": "PLAN B — YEAR 2+",
                     "name": "Renewal (from Year 2)",
-                    "price": "KRW 10M",
-                    "unit": "/yr",
-                    "note": "Year 2 onward / VAT not included",
                     "badge": "RENEWAL",
                     "highlight": true,
                     "features": [
@@ -456,15 +406,12 @@
                         "All Year 1 operational items included",
                         "Unused activities may be carried over once to the next year",
                         "Quarterly + year-end integrated ESG report",
-                        "PADI AWARE verification-registration renewal"
+                        "Underwater survey submissions to Dive Against Debris®"
                     ]
                 },
                 {
                     "tag": "PILOT — LIMITED 2 COMPANIES",
                     "name": "Pilot company benefits",
-                    "price": "At cost",
-                    "unit": "",
-                    "note": "Membership fee waived or negotiated · operated for one year at cost plus expenses",
                     "accent": true,
                     "features": [
                         "Convert to full membership after effectiveness validation",
@@ -499,8 +446,7 @@
             ],
             "buttonPrimary": "Inquire About Pilot Participation",
             "buttonSecondary": "Explore the Membership",
-            "contact": "MOBA · Make Ocean Blue Again — recruiting 2 pilot companies on a first-come, first-served basis",
-            "partner": "PADI AWARE Foundation · participating in international policy discussions · Dive Against Debris®"
+            "contact": "MOBA · Make Ocean Blue Again — recruiting 2 pilot companies on a first-come, first-served basis"
         },
         "features": {
             "title": "MOBA's core values",
@@ -515,7 +461,7 @@
             },
             "community": {
                 "title": "G (Governance)",
-                "description": "Transparent data management and verification through international standard linkage with the PADI AWARE Foundation"
+                "description": "A separate reviewer checks the survey records."
             },
             "action": {
                 "title": "Execution platform",
@@ -553,7 +499,7 @@
     },
     "about": {
         "title": "About MOBA",
-        "description": "MOBA is an innovative platform that connects corporate ESG management with ocean conservation through partnership with PADI AWARE Foundation. We help companies achieve verifiable ESG outcomes through employee diving certification and quarterly underwater cleanup activities.",
+        "description": "MOBA supports employee dive training and underwater cleanups and prepares survey data for corporate ESG reports.",
         "mission": {
             "title": "Our Mission",
             "description": "MOBA is an integrated execution program that enables companies and employees to regularize ocean cleanup and convert the results into verifiable data that map to ESG indicators."
@@ -686,7 +632,7 @@
                 "activities": [
                     "Environment: volumes, item ratios, carbon reduction",
                     "Social: participants, volunteer hours, local cooperation",
-                    "Governance: safety training, insurance, third-party verification",
+                    "Governance: safety training, insurance, survey record review",
                     "GRI 306, SDG 14, ISO 14001 linkage",
                     "Annual MOBA performance report"
                 ]
@@ -736,19 +682,19 @@
             "subtitle": "Optimized benefits for each membership type.",
             "education": {
                 "title": "Professional Education & Certification",
-                "description": "Diving certification support and professional education programs linked with PADI AWARE Foundation"
+                "description": "We support employees in training for diving certifications."
             },
             "events": {
                 "title": "Regular Underwater Cleanup Activities",
                 "description": "Participation in regular underwater cleanup activities (4 times a year, quarterly) and ocean conservation practice in a safe environment"
             },
             "network": {
-                "title": "Global Partnership Network",
-                "description": "Participation in global ocean conservation network through international partnership with PADI AWARE Foundation"
+                "title": "Marine conservation activities",
+                "description": "Join other divers in documenting marine debris."
             },
             "resources": {
                 "title": "ESG Data & Reporting",
-                "description": "Provision of verifiable ESG performance data through Dive Against Debris® international database linkage"
+                "description": "We organize underwater survey records for ESG reporting."
             }
         },
         "plans": {
@@ -756,13 +702,12 @@
             "subtitle": "Ocean conservation ecosystem consisting of three-tier membership: Corporate, Instructor, and Diver",
             "corporate": {
                 "title": "Corporate Membership",
-                "price": "Contact",
                 "description": "ESG-focused corporate-tailored ocean conservation program",
                 "buttonText": "Contact Us",
                 "features": [
                     "Priority for 4 annual regular underwater cleanup activities",
                     "Employee diving certification support",
-                    "PADI AWARE Foundation international database linkage",
+                    "Underwater survey submissions to Dive Against Debris®",
                     "ESG report data provision",
                     "Joint branding and promotional support",
                     "Dedicated operations team assignment"
@@ -770,7 +715,6 @@
             },
             "instructor": {
                 "title": "Instructor Membership",
-                "price": "Contact",
                 "description": "Activity leadership, safety management, and education quality assurance",
                 "buttonText": "Contact Us",
                 "features": [
@@ -784,7 +728,6 @@
             },
             "diver": {
                 "title": "Diver Membership",
-                "price": "Contact",
                 "description": "Participation and citizen science-focused individual membership",
                 "buttonText": "Contact Us",
                 "features": [
@@ -1116,9 +1059,8 @@
             ]
         },
         "verify": {
-            "eyebrow": "VERIFICATION",
-            "title": "International verification by the PADI AWARE Foundation",
-            "desc": "All collection data is registered in the Dive Against Debris® global database and automatically mapped to GRI 306 · ISO 14001 · SDG 14. Registration and verification in an international database — not self-reporting — substantially reduces greenwashing risk."
+            "title": "Underwater survey records",
+            "desc": "We submit underwater survey records to Dive Against Debris®, a citizen science program run by the PADI AWARE Foundation."
         }
     },
     "impact": {

@@ -2,7 +2,7 @@
     "home": {
         "title": "让海洋再次蔚蓝",
         "subtitle": "Make Ocean Blue Again",
-        "description": "员工取得国际潜水资格证并开展季度水下清洁，其成果由PADI AWARE Foundation进行国际验证的企业ESG会员计划。我们创造可验证的量化海洋保护数据。",
+        "description": "MOBA 支持企业员工参加潜水培训和水下清理活动，并将调查结果整理成企业 ESG 报告资料。",
         "hero": {
             "eyebrow": "CORPORATE MEMBERSHIP · ESG IMPACT",
             "title": "让海洋再次蔚蓝。",
@@ -12,7 +12,6 @@
             "scrollHint": "SCROLL",
             "trust": [
                 "可验证的量化海洋保护成果",
-                "PADI AWARE Foundation 国际验证",
                 "每年4次定期循环"
             ],
             "cta": "试点企业参与咨询",
@@ -32,7 +31,6 @@
         "stats": {
             "eyebrow": "AT A GLANCE",
             "title": "以事实而非言辞证明的海洋保护ESG",
-            "subtitle": "加入即刻启动的4项确定产出。",
             "items": [
                 {
                     "value": "10",
@@ -45,24 +43,11 @@
                     "unit": "次 / 年",
                     "label": "定期水下清洁循环",
                     "sub": "春·夏·秋·冬 按季度运营"
-                },
-                {
-                    "value": "100",
-                    "unit": "%",
-                    "label": "第三方验证覆盖率",
-                    "sub": "PADI AWARE Foundation 国际验证"
-                },
-                {
-                    "value": "100",
-                    "unit": "%",
-                    "label": "数据录入国际数据库",
-                    "sub": "无法篡改 · GPS·照片·重量记录"
                 }
             ],
             "members": "试点企业招募中",
             "projects": "每年4次定期活动",
-            "countries": "南海·东海·济州",
-            "impact": "PADI AWARE 合作伙伴"
+            "countries": "南海·东海·济州"
         },
         "crisis": {
             "eyebrow": "WHY NOW · GLOBAL OCEAN CRISIS",
@@ -108,7 +93,7 @@
                 {
                     "q": "Q3.",
                     "text": "如何客观地证明这一点？",
-                    "desc": "第三方验证 — 国际NGO·标准映射。"
+                    "desc": "将调查记录与现场照片进行核对。"
                 }
             ],
             "warn": "若无法明确回答，将面临漂绿（greenwashing）的批评。EU CSRD·ISSB 均将可验证数据明确列为核心要求。",
@@ -124,8 +109,8 @@
                     "desc": "水下摄像 · GPS · 重量·数量现场计量"
                 },
                 {
-                    "title": "国际NGO验证",
-                    "desc": "录入PADI AWARE Foundation 官方数据库"
+                    "title": "水下调查记录",
+                    "desc": "向 Dive Against Debris® 提交水下调查记录"
                 },
                 {
                     "title": "纳入UN政策",
@@ -154,7 +139,7 @@
                     "no": "03",
                     "tag": "UPLOAD",
                     "title": "数据上传",
-                    "desc": "将品目·重量·GPS·时间数据录入 Dive Against Debris® 全球数据库。用作国际机构政策资料。"
+                    "desc": "向 Dive Against Debris® 提交回收物品的种类、重量、GPS 坐标和调查时间。"
                 },
                 {
                     "no": "04",
@@ -177,11 +162,6 @@
                     "label": "活动结果",
                     "generic": "以定性案例为主 — “进行了○○次志愿活动”",
                     "moba": "将废弃物重量(kg)·品目·GPS坐标全部量化为数据"
-                },
-                {
-                    "label": "验证主体",
-                    "generic": "自我报告",
-                    "moba": "PADI AWARE Foundation（PADI资助的国际非营利组织）"
                 },
                 {
                     "label": "员工福利",
@@ -214,17 +194,17 @@
                 {
                     "no": "01",
                     "title": "可验证的ESG数据 — 用量化数据说话",
-                    "desc": "将废弃物的种类·重量·数量、精确的GPS坐标与收集时间全部数据化。录入PADI AWARE Foundation 全球数据库，并自动映射到 GRI 306、ISO 14001、UN SDG 14。"
+                    "desc": "记录回收垃圾的种类、数量和重量，以及调查地点和时间。"
                 },
                 {
                     "no": "02",
                     "title": "大幅降低漂绿风险",
-                    "desc": "符合EU CSRD·ISSB的可验证性要求。以国际NGO的参与证明 + 审计函，为“我们为海洋保护作出贡献”的主张附上正式文件。"
+                    "desc": "企业可对照回收记录和现场照片，核实报告中使用的数据。"
                 },
                 {
                     "no": "03",
                     "title": "品牌价值与社会信任提升",
-                    "desc": "向市场传递“行动胜于言辞”的讯息。在营业场所周边的定期清洁自然带来地方政府感谢状·媒体报道。ICC Day·AWARE Week 媒体曝光。"
+                    "desc": "企业可向当地社区介绍在办公场所附近定期开展清理活动的成果。"
                 },
                 {
                     "no": "04",
@@ -234,7 +214,7 @@
                 {
                     "no": "05",
                     "title": "福利·组织文化强化效应",
-                    "desc": "以会员费为员工支持具有终身价值的国际资格证。可归类为人事·福利投资而非ESG成本 — 相同预算，2倍价值。",
+                    "desc": "支持员工参加潜水培训并取得潜水证书。",
                     "tag": "UNIQUE · 相同预算，2倍价值"
                 }
             ]
@@ -242,7 +222,7 @@
         "metrics": {
             "eyebrow": "QUANTIFIED IMPACT",
             "title": "E · S · G — 所有指标皆以数字呈现",
-            "lead": "每次季度活动测量·验证·录入的代表性指标示例。所有数值均记录于 PADI AWARE Foundation 全球数据库。",
+            "lead": "以下是每季度活动中记录的指标示例。",
             "groups": [
                 {
                     "key": "E",
@@ -318,11 +298,6 @@
                         {
                             "value": "100",
                             "unit": "%",
-                            "label": "第三方(PADI)验证覆盖率"
-                        },
-                        {
-                            "value": "100",
-                            "unit": "%",
                             "label": "保险·安全教育完成率"
                         },
                         {
@@ -341,35 +316,17 @@
             "costs": [
                 {
                     "name": "PADI Open Water（水肺）",
-                    "price": "60~90万韩元",
                     "dur": "培训周期2~3天"
                 },
                 {
                     "name": "PADI Freediver Level 2",
-                    "price": "50~70万韩元",
                     "dur": "培训周期2~3天"
                 }
             ],
-            "free": "在MOBA由公司全额支持，免费取得",
             "quote": "“我收集了多少kg，一清二楚。”",
             "quoteSub": "PROFESSIONAL — NOT JUST VOLUNTEER"
         },
         "partners": {
-            "eyebrow": "INTERNATIONAL PARTNERS",
-            "title": "MOBA的国际合作伙伴关系",
-            "lead": "并非自我验证 — 而是通过全球NGO的官方数据录入来确保可信度。",
-            "padiName": "PADI AWARE Foundation",
-            "padiDesc": "由全球最大的水肺潜水培训机构PADI资助的独立非营利基金会。参与UN塑料公约等国际政策讨论，在政策·公民科学·社区行动领域发挥全球领导力。",
-            "padiStats": [
-                {
-                    "value": "100+",
-                    "label": "个国家的潜水员社区 · 全球最大"
-                },
-                {
-                    "value": "2011~",
-                    "label": "Dive Against Debris® 全球运营"
-                }
-            ],
             "standardsTitle": "国际标准 — 自动映射的6大框架",
             "standards": [
                 {
@@ -422,16 +379,12 @@
             "edgeDesc": "在2026~2027年加入 — 到2028年首次披露即拥有2年的量化数据。当竞争对手才起步时，我们已完成验证。"
         },
         "pricing": {
-            "eyebrow": "MEMBERSHIP & PRICING",
-            "title": "企业会员计划 — 透明的价格，明确的产出",
+            "title": "企业会员服务内容",
             "lead": "维持常备持证员工10名是核心结构。额外人员可通过另行协商持续接纳。",
             "plans": [
                 {
                     "tag": "PLAN A — YEAR 1",
                     "name": "首次加入",
-                    "price": "2,000",
-                    "unit": "万韩元",
-                    "note": "第1年 / 增值税另计",
                     "features": [
                         "PADI 自由潜水 Level 2 — 6名",
                         "PADI 水肺开放水域 — 4名",
@@ -445,9 +398,6 @@
                 {
                     "tag": "PLAN B — YEAR 2+",
                     "name": "续费（自第2年起）",
-                    "price": "1,000",
-                    "unit": "万韩元/年",
-                    "note": "第2年以后 / 增值税另计",
                     "badge": "RENEWAL",
                     "highlight": true,
                     "features": [
@@ -456,15 +406,12 @@
                         "第1年运营项目全部相同",
                         "未使用的活动可结转至次年1次",
                         "季度 + 年末综合ESG报告",
-                        "PADI AWARE 验证录入续期"
+                        "向 Dive Against Debris® 提交水下调查记录"
                     ]
                 },
                 {
                     "tag": "PILOT — LIMITED 2 COMPANIES",
                     "name": "试点企业专属优惠",
-                    "price": "按成本",
-                    "unit": "结算",
-                    "note": "会员费免除或协商 · 以原价 + 实费运营1年",
                     "accent": true,
                     "features": [
                         "效果验证后转为正式会员",
@@ -499,8 +446,7 @@
             ],
             "buttonPrimary": "试点企业参与咨询",
             "buttonSecondary": "了解会员计划详情",
-            "contact": "MOBA · Make Ocean Blue Again — 试点企业2家先到先得招募中",
-            "partner": "PADI AWARE Foundation · 参与国际政策讨论 · Dive Against Debris®"
+            "contact": "MOBA · Make Ocean Blue Again — 试点企业2家先到先得招募中"
         },
         "features": {
             "title": "MOBA的核心价值",
@@ -515,7 +461,7 @@
             },
             "community": {
                 "title": "G (Governance) 治理",
-                "description": "通过与PADI AWARE Foundation的国际标准衔接，实现透明的数据管理与验证体系"
+                "description": "由记录人员以外的人员复核调查资料。"
             },
             "action": {
                 "title": "执行平台",
@@ -685,7 +631,7 @@
                 "activities": [
                     "环境：收集量、品目比重、碳减排",
                     "社会：参与人数、志愿时数、地方协作",
-                    "治理：安全教育、保险、第三方验证",
+                    "治理：安全培训、保险、调查记录复核",
                     "GRI 306、SDG 14、ISO 14001 联动",
                     "年度MOBA成果报告"
                 ]
@@ -747,7 +693,6 @@
             "subtitle": "选择适合您的会员计划。",
             "basic": {
                 "title": "基础会员",
-                "price": "免费",
                 "description": "加入MOBA社区，享受基础福利",
                 "buttonText": "免费注册",
                 "features": [
@@ -758,7 +703,6 @@
             },
             "premium": {
                 "title": "高级会员",
-                "price": "月费$9.99",
                 "description": "所有基础福利加额外高级福利",
                 "buttonText": "注册高级会员",
                 "features": [
@@ -770,7 +714,6 @@
             },
             "corporate": {
                 "title": "企业会员",
-                "price": "咨询",
                 "description": "为企业定制的项目和品牌机会",
                 "buttonText": "联系我们",
                 "features": [
@@ -1100,9 +1043,8 @@
             ]
         },
         "verify": {
-            "eyebrow": "VERIFICATION",
-            "title": "PADI AWARE Foundation 国际验证",
-            "desc": "所有收集数据均录入 Dive Against Debris® 全球数据库，并自动映射到 GRI 306 · ISO 14001 · SDG 14。以国际数据库录入·验证而非自我报告，大幅降低漂绿风险。"
+            "title": "水下调查记录",
+            "desc": "我们将水下调查记录提交至 PADI AWARE 基金会的公众科学项目 Dive Against Debris®。"
         }
     },
     "impact": {

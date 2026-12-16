@@ -84,7 +84,6 @@ const Footer = () => {
                             © 2026 MOBA · Make Ocean Blue Again. All rights reserved.
                         </p>
                         <div className="flex items-center gap-6 text-sm text-sky-100/60">
-                            <span>PADI AWARE Foundation · Dive Against Debris®</span>
                             <Link to="/privacy-policy" className="hover:text-aqua-light transition-colors">
                                 {t('common.footer.privacy')}
                             </Link>

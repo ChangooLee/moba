@@ -1,0 +1,250 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["fonttools==4.69.1", "brotli==1.2.1"]
+# ///
+"""Build or verify the self-hosted MOBA fonts against every translated string."""
+
+import argparse
+import hashlib
+import json
+import sys
+from collections.abc import Iterator
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from typing import NamedTuple
+from urllib.parse import quote
+from urllib.request import urlopen
+
+from fontTools import subset
+from fontTools.pens.recordingPen import DecomposingRecordingPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.ttLib import TTFont
+from fontTools.varLib.instancer import instantiateVariableFont
+
+ROOT = Path(__file__).resolve().parents[1]
+LOCALES = ROOT / "src/locales"
+DEST = ROOT / "public/fonts"
+REVISION = "99c71a05dd6b9e1224bd42d3ecef52ad91f72f65"
+UPSTREAM = f"https://raw.githubusercontent.com/google/fonts/{REVISION}/"
+
+
+class Source(NamedTuple):
+    path: str
+    digest: str
+    languages: tuple[str, ...]
+
+
+FACES = {
+    "shore-ko": Source(
+        "ofl/nanummyeongjo/NanumMyeongjo-Bold.ttf",
+        "bc9ed8e60d93fe6db054b8fb988481b625f2eef8cb2317ad0e9834681b8fe3f3",
+        ("ko",),
+    ),
+    "shore-en": Source(
+        "ofl/librebaskerville/LibreBaskerville[wght].ttf",
+        "05a95421961341c5b2556285e8415df9db27dab4f4abe22b446b3c6a8b916c5d",
+        ("en",),
+    ),
+    "shore-ja": Source(
+        "ofl/notoserifjp/NotoSerifJP[wght].ttf",
+        "2fd527ba12b6a44ec30d796d633360da0aeba6c5d4af1304ce12bb4dc15a7dfc",
+        ("ja",),
+    ),
+    "shore-zh": Source(
+        "ofl/notoserifsc/NotoSerifSC[wght].ttf",
+        "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
+        ("zh",),
+    ),
+    "text-ko": Source(
+        "ofl/notosanskr/NotoSansKR[wght].ttf",
+        "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252",
+        ("ko", "en"),
+    ),
+    "text-ja": Source(
+        "ofl/notosansjp/NotoSansJP[wght].ttf",
+        "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f",
+        ("ja",),
+    ),
+    "text-zh": Source(
+        "ofl/notosanssc/NotoSansSC[wght].ttf",
+        "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+        ("zh",),
+    ),
+}
+
+
+def strings(value: object) -> Iterator[str]:
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, (dict, list)):
+        for child in value.values() if isinstance(value, dict) else value:
+            yield from strings(child)
+
+
+def locale_chars(lang: str) -> set[int]:
+    required: set[int] = set()
+    for file in (LOCALES / lang).rglob("*.json"):
+        for text in strings(json.loads(file.read_text(encoding="utf-8"))):
+            required.update(map(ord, text))
+    required.difference_update(map(ord, "\n\t\r"))
+    if not required:
+        raise ValueError(f"No locale strings found for {lang}")
+    return required
+
+
+def coverage(font: TTFont) -> set[int]:
+    return {cp for cp, glyph in font.getBestCmap().items() if font.getGlyphID(glyph)}
+
+
+def check(directory: Path, required: dict[str, set[int]]) -> bool:
+    complete = True
+    for face, src in FACES.items():
+        file = directory / f"{face}.woff2"
+        with TTFont(file) as font:
+            available = coverage(font)
+        for lang in src.languages:
+            missing = required[lang] - available
+            if missing:
+                complete = False
+                details = ", ".join(f"U+{cp:04X} {chr(cp)!r}" for cp in sorted(missing))
+                print(f"{file.name} [{lang}] missing {details}", file=sys.stderr)
+    return complete
+
+
+def original(src: Source, local: Path | None, scratch: Path) -> Path:
+    if local:
+        path = local / src.path
+    else:
+        path = scratch / Path(src.path).name
+        with urlopen(UPSTREAM + quote(src.path), timeout=120) as response:
+            path.write_bytes(response.read())
+    if hashlib.sha256(path.read_bytes()).hexdigest() != src.digest:
+        raise ValueError(f"Unexpected source checksum for {src.path} at {REVISION}")
+    return path
+
+
+def subset_face(path: Path, face: str, chars: set[int]) -> TTFont:
+    font = TTFont(path, recalcTimestamp=False)
+    options = subset.Options()
+    options.hinting = False
+    options.name_IDs = ["*"]
+    options.name_languages = [0x409]
+    sub = subset.Subsetter(options)
+    # Include generated dates, units and language menu text in addition to JSON.
+    extra = set(range(32, 127)) | set(range(160, 256))
+    extra.update(map(ord, "한국어日本語中文®㎡²³…–“”‘’年月日년월일星期上午下午오후"))
+    sub.populate(unicodes=chars | extra)
+    sub.subset(font)
+    heading = face.startswith("shore-")
+    if "fvar" in font:
+        instantiateVariableFont(
+            font, {"wght": 700 if heading else (400, 700)}, inplace=True
+        )
+    # Rename derivatives and keep the source copyright and license records.
+    family = "MOBA " + face.replace("-", " ").title()
+    style = "Bold" if heading else "Regular"
+    postscript = family.replace(" ", "") + "-" + style
+    names = font["name"]
+    for record in list(names.names):
+        if record.nameID in {1, 2, 3, 4, 6, 16, 17, 21, 22, 25}:
+            names.names.remove(record)
+    for key, value in {
+        1: family,
+        2: style,
+        3: postscript,
+        4: family + " " + style,
+        6: postscript,
+        16: family,
+        17: style,
+        25: family.replace(" ", ""),
+    }.items():
+        names.setName(value, key, 3, 1, 0x409)
+    font.flavor = "woff2"
+    return font
+
+
+def supplement(target: TTFont, donor: TTFont, cp: int) -> None:
+    """Copy a static, decomposed outline for mixed-script text such as CO₂."""
+    glyphs = donor.getGlyphSet()
+    glyph = glyphs[donor.getBestCmap()[cp]]
+    outline = DecomposingRecordingPen(glyphs)
+    glyph.draw(outline)
+    scale = target["head"].unitsPerEm / donor["head"].unitsPerEm
+    pen = TTGlyphPen(None)
+    outline.replay(TransformPen(pen, (scale, 0, 0, scale, 0, 0)))
+    key = f"moba{cp:04X}"
+    shape = pen.glyph()
+    target["glyf"][key] = shape
+    shape.recalcBounds(target["glyf"])
+    target["hmtx"][key] = (round(glyph.width * scale), shape.xMin)
+    if "vmtx" in target:
+        target["vmtx"][key] = (target["head"].unitsPerEm, 0)
+    if "gvar" in target:
+        target["gvar"].variations[key] = []
+    for table in target["cmap"].tables:
+        if table.isUnicode() and table.format in (4, 12):
+            table.cmap[cp] = key
+
+
+def build(directory: Path, local: Path | None, required: dict[str, set[int]]) -> None:
+    fonts = {}
+    all_chars = set.union(*required.values())
+    for face, src in FACES.items():
+        chars = set.union(*(required[lang] for lang in src.languages))
+        if face in {"shore-ko", "text-ko"}:
+            chars.update(cp for cp in all_chars if 0xAC00 <= cp <= 0xD7A3)
+        if face == "shore-en" and ord("₂") in all_chars:
+            chars.add(ord("₂"))
+        fonts[face] = subset_face(original(src, local, directory), face, chars)
+    # The CJK sources lack subscript two. Other locales also contain Korean names.
+    for face, font in fonts.items():
+        chars = set.union(*(required[lang] for lang in FACES[face].languages))
+        korean = fonts["shore-ko" if face.startswith("shore-") else "text-ko"]
+        for cp in sorted(chars - coverage(font)):
+            if cp == ord("₂") and cp in coverage(fonts["shore-en"]):
+                supplement(font, fonts["shore-en"], cp)
+            elif 0xAC00 <= cp <= 0xD7A3 and cp in coverage(korean):
+                supplement(font, korean, cp)
+        font.save(directory / f"{face}.woff2")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument(
+        "--check", action="store_true", help="Check shipped WOFF2 files offline"
+    )
+    mode.add_argument(
+        "--build", action="store_true", help="Rebuild, verify and install the subsets"
+    )
+    parser.add_argument(
+        "--sources", type=Path, help="Local google/fonts checkout for an offline build"
+    )
+    args = parser.parse_args()
+    if args.sources and not args.build:
+        parser.error("--sources requires --build")
+    langs = {lang for src in FACES.values() for lang in src.languages}
+    unmapped = {p.parent.name for p in LOCALES.glob("*/*.json")} - langs
+    if unmapped:
+        parser.error(f"No font mapping for {sorted(unmapped)}")
+    required = {lang: locale_chars(lang) for lang in sorted(langs)}
+    if args.build:
+        DEST.mkdir(parents=True, exist_ok=True)
+        with TemporaryDirectory(prefix=".font-build-", dir=ROOT) as temp:
+            stage = Path(temp)
+            build(stage, args.sources, required)
+            if not check(stage, required):
+                return 1
+            for font in stage.glob("*.woff2"):
+                font.replace(DEST / font.name)
+    elif not check(DEST, required):
+        return 1
+    counts = ", ".join(f"{lang} {len(chars)}" for lang, chars in required.items())
+    print(f"Checked {len(FACES)} WOFF2 subsets. Covered characters by locale: {counts}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

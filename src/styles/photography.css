@@ -1,0 +1,578 @@
+.photo-lead {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  min-height: clamp(485px, 44vw, 790px);
+  padding-block: clamp(66px, 6vw, 120px);
+  background: var(--tide-900);
+  color: var(--paper);
+}
+.photo-lead .shot,
+.photo-lead::after {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: -1;
+}
+.photo-lead::after {
+  content: '';
+  background:
+    linear-gradient(
+      90deg,
+      rgb(2 21 30 / 0.79),
+      rgb(2 23 30 / 0.32) 56%,
+      transparent 86%
+    ),
+    linear-gradient(0deg, rgb(0 20 25 /0.45), transparent 68%);
+}
+.photo-lead h1 {
+  max-width: 13em;
+  text-align: left;
+  text-wrap: balance;
+  font-size: clamp(48px, 5.15vw, 90px);
+}
+.photo-lead p {
+  max-width: min(53%, 29em);
+  color: inherit;
+  font-size: clamp(18px, 1.36vw, 23px);
+  line-height: 1.64;
+}
+.photo-lead .cta {
+  background: var(--paper);
+  color: var(--ink);
+}
+.photo-lead .cta:hover {
+  background: var(--tint);
+}
+.photo-lead .cta:focus-visible {
+  outline-color: var(--paper);
+}
+.scene-classroom .shot {
+  object-position: center 39%;
+}
+.scene-children {
+  min-height: clamp(430px, min(44vw, 74svh), 790px);
+  height: auto;
+  padding-block: clamp(50px, 7svh, 95px);
+}
+.scene-classroom h1,
+.scene-shoal h1 {
+  max-width: 11em;
+}
+.scene-children .shot {
+  object-position: center 40%;
+}
+.scene-silver {
+  min-height: clamp(220px, 24vw, 480px);
+  padding-block: clamp(46px, 4vw, 70px);
+}
+.scene-silver .shot {
+  object-position: center 48%;
+}
+.scene-silver h1 {
+  font-size: clamp(36px, 4.2vw, 74px);
+}
+.scene-silver::after {
+  background: linear-gradient(90deg, rgb(0 17 28 / 0.76), transparent 75%);
+}
+.photo-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 63fr) minmax(0, 37fr);
+  height: clamp(284px, 33vw, 690px);
+  gap: clamp(5px, 0.7vw, 14px);
+}
+.photo-pair.reversed {
+  grid-template-columns: minmax(0, 37fr) minmax(0, 63fr);
+}
+.photo-pair img.shot {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+.photo-pair .shot-bags {
+  object-position: 50% 63%;
+}
+.photo-pair .shot-boat {
+  object-position: 50% 74%;
+}
+.photo-pair .shot-camera {
+  object-position: center 50%;
+}
+.photo-pair .shot-coach {
+  object-position: 66% center;
+}
+.photo-pair .shot-orange {
+  object-position: center 44%;
+}
+.photo-pair .shot-guidance {
+  object-position: 62% 45%;
+}
+.photo-pair .shot-openwater {
+  object-position: 50% 52%;
+}
+.photo-pair .shot-notes {
+  object-position: 50% 49%;
+}
+.photo-pair .shot-turtle {
+  object-position: 23% center;
+}
+.photo-pair .shot-studentreef {
+  object-position: 40% 52%;
+}
+.photo-pair .shot-surface {
+  object-position: 35% 50%;
+}
+.photo-pair .shot-net {
+  object-position: 43% 54%;
+}
+.photo-pair .shot-mermaid {
+  object-position: 50% 44%;
+}
+.photo-pair .shot-gear {
+  object-position: center 43%;
+}
+.photo-pair .shot-letters {
+  object-position: center 55%;
+}
+.report-image .photo-pair {
+  height: clamp(240px, 30vw, 535px);
+}
+.member-opening .lead {
+  width: 100%;
+  max-width: none;
+  padding-block: clamp(32px, 3vw, 64px) clamp(48px, 5vw, 88px);
+  grid-template-columns: 46% 51%;
+  gap: 3%;
+}
+.member-opening .illustrated > div:first-child {
+  padding-left: max(var(--gutter), calc(50vw - 630px));
+  padding-right: 2vw;
+}
+.member-opening .illustrated img.shot {
+  width: 100%;
+  height: clamp(425px, 37.5vw, 840px);
+  aspect-ratio: auto;
+}
+.site-visit,
+.notebook,
+.dive-journal {
+  display: grid;
+  grid-template-columns: minmax(0, 44fr) minmax(0, 48fr);
+  column-gap: 8%;
+  padding-block: clamp(56px, 6.6vw, 120px);
+  border-top: 1px solid var(--line);
+  align-items: center;
+}
+.site-visit h2,
+.notebook h2,
+.dive-journal h2 {
+  font-size: clamp(30px, 3.2vw, 58px);
+}
+.site-visit .field-notes + .cta {
+  margin-top: 0;
+}
+.field-prints {
+  display: grid;
+  justify-items: end;
+  gap: 24px;
+}
+.field-prints figure:first-child {
+  width: 79%;
+  justify-self: start;
+}
+.field-prints figure:last-child {
+  width: 71%;
+}
+.field-prints img {
+  aspect-ratio: 1.8;
+}
+.notebook {
+  align-items: start;
+  border: none;
+}
+.notebook figure,
+.dive-journal figure {
+  margin-top: 30px;
+}
+.notebook p:first-child {
+  margin-top: 0;
+}
+.guardian-note > figure {
+  grid-row: 1;
+  grid-column: 1;
+}
+.guardian-note .shot-pool {
+  aspect-ratio: 1.26;
+  object-position: center 47%;
+}
+.dive-journal {
+  align-items: start;
+  border: 0;
+}
+.dive-journal ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.dive-journal li {
+  border-top: 1px solid var(--line);
+  padding-block: 26px;
+}
+.dive-journal h3 {
+  font: 700 clamp(23px, 2vw, 37px) / 1.3 var(--type);
+}
+.dive-journal p {
+  margin-top: 14px;
+}
+.dive-journal .shot {
+  aspect-ratio: 1.99;
+}
+.dive-journal .cta {
+  grid-column: 2;
+  justify-self: start;
+}
+.dive-journal > div {
+  position: sticky;
+  top: 36px;
+}
+.lesson .field-notes dt {
+  font: 600 clamp(21px, 2.2vw, 34px) / 1.3 var(--sans);
+  color: var(--tide-700);
+}
+.lesson .field-notes > div {
+  align-items: center;
+}
+.support-total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 14px;
+}
+.support-total span:first-child {
+  flex-basis: 100%;
+  font-weight: 600;
+}
+.support-total strong {
+  font: 700 clamp(64px, 6vw, 100px) / 1.2 var(--type);
+  letter-spacing: -0.06em;
+}
+.support-total span:last-child {
+  font: 700 clamp(22px, 2.2vw, 36px) / 1.2 var(--type);
+}
+@media (max-width: 700px) {
+  .site-visit,
+  .notebook,
+  .dive-journal {
+    display: block;
+    padding-block: 45px;
+  }
+  .site-visit h2,
+  .notebook h2,
+  .dive-journal h2 {
+    font-size: 27px;
+  }
+  .field-prints {
+    margin-top: 36px;
+    gap: 20px;
+  }
+  .field-prints figure:first-child {
+    width: 92%;
+  }
+  .field-prints figure:last-child {
+    width: 82%;
+  }
+  .guardian-note > figure,
+  .notebook .journal,
+  .dive-journal ol {
+    margin-top: 30px;
+  }
+  .dive-journal > div {
+    position: static;
+  }
+  .dive-journal .cta {
+    margin-top: 6px;
+  }
+  .scene-freedive .shot {
+    object-position: 64% center;
+  }
+  .scene-signals .shot {
+    object-position: 57% center;
+  }
+  .scene-freedive::after,
+  .scene-signals::after {
+    background: linear-gradient(
+      0deg,
+      #031820eb,
+      #03182077 55%,
+      transparent 83%
+    );
+  }
+}
+.member-opening .illustrated h1 {
+  font-size: clamp(36px, 3.53vw, 68px);
+}
+.member-opening .illustrated h1:lang(ko) {
+  font-size: clamp(34px, 3.35vw, 64px);
+}
+.member-opening .illustrated p {
+  max-width: 24em;
+}
+.member-index.frame {
+  padding-top: clamp(70px, 8vw, 142px);
+}
+.member-photos {
+  position: relative;
+  padding: 0 0 17% 0;
+}
+.member-photos .shot-team {
+  width: 85%;
+  aspect-ratio: 0.79;
+}
+.member-photos .shot-meadow {
+  width: 66%;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  aspect-ratio: 1.38;
+  border: clamp(6px, 0.75vw, 14px) solid var(--paper);
+}
+.contact-photo img {
+  margin-top: 30px;
+  aspect-ratio: 2.15;
+  object-position: 60% 70%;
+}
+.youth-example {
+  margin-top: 30px;
+}
+.youth-example .shot {
+  aspect-ratio: 1179/663;
+}
+.film.habitat {
+  padding-bottom: 0;
+}
+.film.habitat video {
+  aspect-ratio: 2.25;
+  object-position: center 52%;
+}
+.film.habitat + .passage,
+.photo-pair + .passage {
+  border-top: 0;
+}
+.policy > p:first-child {
+  margin-top: 0;
+}
+.field-gallery {
+  padding-bottom: clamp(60px, 8vw, 132px);
+}
+.field-gallery h2 {
+  font-size: clamp(27px, 2.8vw, 52px);
+  margin-bottom: clamp(22px, 3vw, 52px);
+}
+.contact-print {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr) 1.65fr;
+  grid-template-rows: repeat(2, clamp(180px, 15vw, 360px));
+  gap: clamp(6px, 0.86vw, 14px);
+}
+.contact-print button {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.contact-print button:nth-child(-n + 2) {
+  grid-row: span 2;
+}
+.contact-print .shot {
+  width: 100%;
+  height: 100%;
+}
+.contact-print button svg {
+  position: absolute;
+  inset: auto 12px 12px auto;
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  color: #fff;
+  background: rgb(3 29 38 / 0.72);
+}
+.contact-print button:hover svg {
+  background: var(--ink);
+}
+.field-gallery dialog {
+  width: min(1120px, 100%);
+  max-width: 100%;
+  max-height: 100dvh;
+  border: 0;
+  padding: 0;
+  background: #061e23;
+  color: white;
+  margin: auto;
+  overscroll-behavior: contain;
+}
+.field-gallery dialog::backdrop {
+  background: rgb(6 19 26 / 0.88);
+}
+.field-gallery dialog .shot {
+  width: 100%;
+  height: min(72dvh, 830px);
+  object-fit: contain;
+}
+.viewer-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 18px;
+  font-size: 15px;
+  text-align: center;
+}
+.viewer-tools button {
+  flex: 0 0 var(--hit-size);
+  height: var(--hit-size);
+}
+.viewer-tools svg {
+  width: 23px;
+  height: 23px;
+}
+html:has(.field-gallery dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 950px) {
+  .photo-lead p {
+    max-width: 65%;
+  }
+  .photo-lead h1 {
+    font-size: clamp(40px, 5.1vw, 55px);
+  }
+  .member-opening .lead.illustrated img.shot {
+    height: 390px;
+  }
+}
+@media (max-width: 700px) {
+  .photo-lead {
+    min-height: clamp(470px, 135vw, 655px);
+    padding-block: 50px 42px;
+  }
+  .photo-lead::after {
+    background: linear-gradient(
+      0deg,
+      rgb(1 18 27/0.91),
+      rgb(1 20 30/0.52) 47%,
+      transparent 83%
+    );
+  }
+  .photo-lead h1 {
+    font-size: clamp(34px, 9.2vw, 50px);
+  }
+  .photo-lead h1:lang(en) {
+    white-space: normal;
+  }
+  .photo-lead p {
+    max-width: 30em;
+    font-size: 16px;
+    line-height: 1.64;
+    margin-top: 17px;
+  }
+  .scene-arch .shot {
+    object-position: 74% center;
+  }
+  .scene-shoal .shot {
+    object-position: 66% center;
+  }
+  .scene-classroom .shot {
+    object-position: 33% center;
+  }
+  .closing-photos .photo-pair {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .closing-photos .photo-pair .shot {
+    height: auto;
+    aspect-ratio: auto;
+  }
+  .scene-children .shot {
+    object-position: 67% center;
+  }
+  .scene-silver {
+    min-height: 238px;
+    padding-block: 40px;
+  }
+  .scene-silver .shot {
+    object-position: 35% center;
+  }
+  .scene-silver h1 {
+    font-size: clamp(30px, 8vw, 44px);
+  }
+  .scene-classroom::after,
+  .scene-children::after {
+    background: linear-gradient(0deg, #011820ef, #01182091 46%, #01182000 80%);
+  }
+  .member-opening .lead {
+    padding-block: 21px 42px;
+    gap: 32px;
+  }
+  .member-opening .lead.illustrated > div:first-child {
+    padding: 0 var(--gutter);
+  }
+  .member-opening .lead.illustrated img.shot {
+    order: -1;
+    aspect-ratio: 1.43;
+    height: auto;
+  }
+  .member-opening .lead.illustrated h1,
+  .member-opening .lead.illustrated h1:lang(ko) {
+    font-size: clamp(31px, 8.45vw, 44px);
+  }
+  .photo-pair,
+  .report-image .photo-pair {
+    height: clamp(206px, 61vw, 360px);
+    gap: 5px;
+  }
+  .member-index.frame {
+    padding-top: 50px;
+  }
+  .member-photos .shot-team {
+    aspect-ratio: 1.24;
+    width: 82%;
+  }
+  .member-photos .shot-meadow {
+    aspect-ratio: 1.55;
+    width: 57%;
+  }
+  .photo-pair:has(.shot-letters) {
+    height: 35vw;
+  }
+  .photo-pair:has(.shot-mermaid) {
+    height: 48vw;
+  }
+  .contact-print {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 57vw 50vw 50vw;
+  }
+  .contact-print button:nth-child(-n + 2) {
+    grid-row: auto;
+  }
+  .contact-print button:nth-child(n + 3) {
+    grid-column: 1 / -1;
+  }
+  .contact-photo img {
+    margin-top: 22px;
+    aspect-ratio: 2.35;
+  }
+  .film.habitat video {
+    aspect-ratio: 1.4;
+  }
+  .write.frame {
+    padding-top: 46px;
+    gap: 28px;
+  }
+  .viewer-tools {
+    padding: 8px;
+    font-size: 14px;
+  }
+}

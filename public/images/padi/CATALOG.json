@@ -1593,56 +1593,6 @@
         "size": "15917"
       },
       {
-        "name": "PADI AWARE Foundation Horizontal White 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Rev.png",
-        "size": "37004"
-      },
-      {
-        "name": "PADI AWARE Foundation Horizontal Black 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Mono.png",
-        "size": "39329"
-      },
-      {
-        "name": "PADI AWARE Foundation Horizontal Colour + Black 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Full.png",
-        "size": "50488"
-      },
-      {
-        "name": "PADI AWARE Foundation Horizontal Colour + White 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Full_Rev (1).png",
-        "size": "49080"
-      },
-      {
-        "name": "PADI AWARE Foundation Horizontal Blue 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Blue.png",
-        "size": "39443"
-      },
-      {
-        "name": "PADI AWARE Foundation Vertical White 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Rev.png",
-        "size": "37213"
-      },
-      {
-        "name": "PADI AWARE Foundation Vertical Black 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Mono.png",
-        "size": "38342"
-      },
-      {
-        "name": "PADI AWARE Foundation Vertical Colour + Black 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Full.png",
-        "size": "51883"
-      },
-      {
-        "name": "PADI AWARE Foundation Vertical Colour + White 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Full_Rev.png",
-        "size": "51123"
-      },
-      {
-        "name": "PADI AWARE Foundation Vertical Blue 300dpi",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Blue.png",
-        "size": "39560"
-      },
-      {
         "name": "PADI TecRec White",
         "file": "TecRecLogo®White_09-PADI-RGB (1)_0.png",
         "size": "40252"
@@ -1723,36 +1673,6 @@
         "size": "9066"
       },
       {
-        "name": "padi_club_logo_300dpi_hor_mono_RGB",
-        "file": "padi_club_logo_300dpi_hor_mono_RGB.png",
-        "size": "32180"
-      },
-      {
-        "name": "padi_club_logo_300dpi_hor_rev_RGB",
-        "file": "padi_club_logo_300dpi_hor_rev_RGB.png",
-        "size": "29118"
-      },
-      {
-        "name": "padi_club_logo_300dpi_hor_full_RGB",
-        "file": "padi_club_logo_300dpi_hor_full_RGB.png",
-        "size": "43148"
-      },
-      {
-        "name": "padi_club_logo_300dpi_hor_full_rev_RGB",
-        "file": "padi_club_logo_300dpi_hor_full_rev_RGB.png",
-        "size": "42197"
-      },
-      {
-        "name": "padi_club_logo_300dpi_hor_50%_RGB",
-        "file": "padi_club_logo_300dpi_hor_50%_RGB.png",
-        "size": "33270"
-      },
-      {
-        "name": "padi_club_logo_300dpi_hor_50%_rev_RGB",
-        "file": "padi_club_logo_300dpi_hor_50%_rev_RGB.png",
-        "size": "31275"
-      },
-      {
         "name": "ReActivate-Full-RGB",
         "file": "ReActivate-Full-RGB.png",
         "size": "21410"
@@ -1761,26 +1681,6 @@
         "name": "ReActivate-Full-Rev-RGB",
         "file": "ReActivate-Full-Rev-RGB.png",
         "size": "20481"
-      },
-      {
-        "name": "padi_club_logo_hor_full_rev_tag_RGB",
-        "file": "padi_club_logo_hor_full_rev_tag_RGB.png",
-        "size": "56939"
-      },
-      {
-        "name": "padi_club_logo_hor_full_tag_RGB",
-        "file": "padi_club_logo_hor_full_tag_RGB.png",
-        "size": "58709"
-      },
-      {
-        "name": "padi_club_logo_hor_mono_tag_RGB",
-        "file": "padi_club_logo_hor_mono_tag_RGB.png",
-        "size": "45431"
-      },
-      {
-        "name": "padi_club_logo_hor_rev_tag_RGB",
-        "file": "padi_club_logo_hor_rev_tag_RGB.png",
-        "size": "42272"
       },
       {
         "name": "PADI_Logo_SASO_Hor_Rev_RGB",
@@ -2098,106 +1998,6 @@
         "size": "30275"
       },
       {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Mono",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Mono.png",
-        "size": "60959"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Rev.png",
-        "size": "57148"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Full",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Full.png",
-        "size": "74489"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Full_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Full_Rev.png",
-        "size": "71532"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Blue",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Hor_Tag_Blue.png",
-        "size": "61633"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Rev.png",
-        "size": "60217"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Mono",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Mono.png",
-        "size": "64416"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Full",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Full.png",
-        "size": "79132"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Full_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Full_Rev.png",
-        "size": "77087"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Blue",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Sq_Tag_Blue.png",
-        "size": "65014"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Rev.png",
-        "size": "49440"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Mono",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Mono.png",
-        "size": "52227"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Full",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Full.png",
-        "size": "63649"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Full_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Full_Rev.png",
-        "size": "61585"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Blue",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Stack_Tag_Blue.png",
-        "size": "52567"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Rev.png",
-        "size": "45089"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Full",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Full.png",
-        "size": "60554"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Mono",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Mono.png",
-        "size": "46858"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Full_Rev",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Full_Rev.png",
-        "size": "59407"
-      },
-      {
-        "name": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Blue",
-        "file": "PADI_AWARE_Foundation_Logo_RGB_Vert_Tag_Blue.png",
-        "size": "48361"
-      },
-      {
         "name": "Adopt the Blue logo A blue",
         "file": "A blue.png",
         "size": "21198"
@@ -2301,21 +2101,6 @@
         "name": "PADI-SASO-TOGETHER-LOGO-RGB_Full-Rev",
         "file": "PADI-SASO-TOGETHER-LOGO-RGB_Full-Rev.png",
         "size": "19744"
-      },
-      {
-        "name": "AWARE-30Years_Logo_RGB_Blue",
-        "file": "AWARE-30Years_Logo_RGB_Blue.png",
-        "size": "32710"
-      },
-      {
-        "name": "AWARE-30Years_Logo_RGB_Mono",
-        "file": "AWARE-30Years_Logo_RGB_Mono.png",
-        "size": "32397"
-      },
-      {
-        "name": "AWARE-30Years_Logo_RGB_Rev",
-        "file": "AWARE-30Years_Logo_RGB_Rev.png",
-        "size": "29550"
       },
       {
         "name": "Women's Dive Day Logo Black",

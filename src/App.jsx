@@ -1,43 +1,61 @@
-import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/layout/Layout';
 import Home from './pages/Home';
 import About from './pages/About';
-import HowItWorks from './pages/HowItWorks';
+import Activity from './pages/HowItWorks';
 import Impact from './pages/Impact';
-import Join from './pages/Join';
-import JoinBusiness from './pages/JoinBusiness';
+import Members from './pages/Join';
+import MemberProfile from './pages/MemberProfile';
 import News from './pages/News';
 import Contact from './pages/Contact';
 import PrivacyPolicy from './pages/PrivacyPolicy';
-import './i18n';
+import Education from './pages/Education';
+import Youth from './pages/Youth';
+import Report from './pages/Report';
+import { memberTypes } from './components/ui/primitives';
 
-function App() {
-    return (
-        <BrowserRouter>
-            <Layout>
-                <Routes>
-                    <Route path="/" element={<Home />} />
-                    <Route path="/about" element={<About />} />
-                    <Route path="/how-it-works" element={<HowItWorks />} />
-                    <Route path="/impact" element={<Impact />} />
-                    <Route path="/join" element={<Join />} />
-                    <Route path="/join/business" element={<JoinBusiness />} />
-                    <Route path="/news" element={<News />} />
-                    <Route path="/contact" element={<Contact />} />
-                    <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+const aliases = {
+  '/how-it-works': '/activity',
+  '/plan': '/activity',
+  '/join': '/members',
+  '/membership': '/members',
+  '/join/business': '/members/business',
+  '/schedule': '/news',
+};
 
-                    {/* 구 라우트 → 신 라우트 리다이렉트 (링크 보존) */}
-                    <Route path="/plan" element={<Navigate to="/how-it-works" replace />} />
-                    <Route path="/membership" element={<Navigate to="/join" replace />} />
-                    <Route path="/schedule" element={<Navigate to="/news" replace />} />
-
-                    {/* 알 수 없는 경로 → 홈 */}
-                    <Route path="*" element={<Navigate to="/" replace />} />
-                </Routes>
-            </Layout>
-        </BrowserRouter>
-    );
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Layout>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/activity" element={<Activity />} />
+          <Route path="/members" element={<Members />} />
+          {memberTypes.map(type => (
+            <Route
+              key={type}
+              path={'/members/' + type}
+              element={<MemberProfile type={type} />}
+            />
+          ))}
+          <Route path="/education" element={<Education />} />
+          <Route path="/youth" element={<Youth />} />
+          <Route path="/esg" element={<Report />} />
+          <Route path="/impact" element={<Impact />} />
+          <Route path="/news" element={<News />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          {Object.entries(aliases).map(([old, to]) => (
+            <Route
+              key={old}
+              path={old}
+              element={<Navigate to={to} replace />}
+            />
+          ))}
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </Layout>
+    </BrowserRouter>
+  );
 }
-
-export default App;

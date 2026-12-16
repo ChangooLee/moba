@@ -1,0 +1,41 @@
+:root {
+  --ivory: #fbfaf5;
+  --kelp-950: #103230;
+  --kelp-900: #142f2d;
+  --kelp-800: #0c4544;
+  --kelp-700: #40534d;
+  --kelp-200: #c6d2cb;
+  --kelp-100: #e4eee9;
+  --tide-900: #0b2233;
+  --tide-700: #146b77;
+  --tide-200: #d5dee2;
+  --tide-100: #e1edef;
+  --paper: var(--ivory);
+  --ink: var(--kelp-900);
+  --body: var(--kelp-700);
+  --line: var(--kelp-200);
+  --deep: var(--kelp-800);
+  --tint: var(--kelp-100);
+  --action: var(--deep);
+  --footer: var(--kelp-950);
+  --hit-size: 44px;
+  --gutter: clamp(26px, 6.25vw, 116px);
+  --type: 'MOBA Shore KO', serif;
+  --sans: 'MOBA Text KO', sans-serif;
+}
+:root:lang(en) {
+  --type: 'MOBA Shore EN', serif;
+}
+:root:lang(ja) {
+  --type: 'MOBA Shore JA', serif;
+  --sans: 'MOBA Text JA', 'MOBA Text KO', sans-serif;
+}
+:root:lang(zh) {
+  --type: 'MOBA Shore ZH', serif;
+  --sans: 'MOBA Text ZH', 'MOBA Text KO', sans-serif;
+}
+@media (max-width: 700px) {
+  :root {
+    --gutter: 6.16vw;
+  }
+}

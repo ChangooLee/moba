@@ -1,878 +1,595 @@
 {
     "home": {
-        "title": "Make the Ocean Blue Again",
-        "subtitle": "Make Ocean Blue Again",
-        "description": "MOBA supports employee dive training and underwater cleanups and prepares survey data for corporate ESG reports.",
-        "hero": {
-            "eyebrow": "CORPORATE MEMBERSHIP · ESG IMPACT",
-            "title": "Make the Ocean Blue Again.",
-            "subtitle": "A corporate ocean conservation membership that delivers ESG performance\nand employee benefits at the same time.",
-            "ctaPrimary": "Inquire About Pilot Participation",
-            "ctaSecondary": "Explore the Membership",
-            "scrollHint": "SCROLL",
-            "trust": [
-                "Verifiable, quantitative ocean conservation results",
-                "Four regular cycles per year"
-            ],
-            "cta": "Inquire About Pilot Participation",
-            "ctaSecondary_legacy": "Explore the Membership"
-        },
-        "definition": {
-            "eyebrow": "ONE-LINE DEFINITION",
-            "lead": "MOBA in a single sentence",
-            "steps": [
-                "Education (Certification)",
-                "Underwater cleanup",
-                "Data upload",
-                "ESG reporting"
-            ],
-            "note": "First we train and certify divers — then Underwater Cleanup → Data Upload → ESG Reporting repeats every quarter (4× a year)."
-        },
+        "title": "Notes from\nthe shoreline",
+        "read": "Read the Pohang story",
+        "place": "Pohang, Korea",
+        "field": "On a shore strewn with nets and line",
+        "story": "When the weather ruled out diving, volunteers walked the shore at Guryongso. Fishing debris such as line and discarded nets accounted for about 70% of what they collected.",
+        "credit": "MOBA took part in the 2025 joint shoreline cleanup in Pohang. The 52 participants and about 3,100 litres of debris are totals for the entire event, separate from the proposed corporate programme.",
+        "quarterly": "From field notes to quarterly reports",
+        "summary": "Each survey ID connects field photos to item counts and weights. The quarterly report shows where the evidence fits within the GRI Standards.",
+        "people": "Find your role at MOBA",
         "stats": {
-            "eyebrow": "AT A GLANCE",
-            "title": "Ocean conservation ESG proven by facts, not words",
             "items": [
                 {
                     "value": "10",
-                    "unit": "people",
-                    "label": "Employees with active certifications",
-                    "sub": "6 freedivers + 4 scuba divers at initial enrollment"
-                },
-                {
-                    "value": "4",
-                    "unit": "times / yr",
-                    "label": "Regular underwater cleanup cycles",
-                    "sub": "Operated quarterly: spring · summer · fall · winter"
-                }
-            ],
-            "members": "Recruiting pilot companies",
-            "projects": "4 regular activities per year",
-            "countries": "South Sea · East Sea · Jeju"
-        },
-        "crisis": {
-            "eyebrow": "WHY NOW · GLOBAL OCEAN CRISIS",
-            "title": "The ocean has already passed its limits.",
-            "lead": "Ocean pollution is no longer an issue for environmental groups alone; it is a business risk that extends to supply chains, brands, investor ratings, and regulation.",
-            "items": [
-                {
-                    "value": "480~1,270",
-                    "unit": "10K tons / yr",
-                    "label": "Plastic entering the ocean each year",
-                    "desc": "In the North Pacific, a giant garbage patch roughly 16 times the size of South Korea has formed."
-                },
-                {
-                    "value": "14~17",
-                    "unit": "10K tons / yr",
-                    "label": "Marine debris generated along Korea's coasts",
-                    "desc": "More than half goes uncollected, threatening ecosystems as it sinks to the seabed or drifts."
-                },
-                {
-                    "value": "3,787",
-                    "unit": "100M KRW",
-                    "label": "Annual losses from ghost fishing",
-                    "desc": "Fishing losses caused by abandoned ghost nets. Microplastics ultimately return to our dinner tables."
-                }
-            ],
-            "note": "Since 2024, the government has been tightening regulations aimed at reducing the net generation of marine debris (Net Negative). Companies that participate now secure an advantageous position as environmental leaders."
-        },
-        "standard": {
-            "eyebrow": "THE NEW STANDARD",
-            "title": "ESG reporting now has to prove 'action.'",
-            "lead": "Investors, consumers, and regulators now demand answers to the following questions, not declarations.",
-            "questions": [
-                {
-                    "q": "Q1.",
-                    "text": "What specifically did you do last year?",
-                    "desc": "Evidence of action — not declarations or plans."
-                },
-                {
-                    "q": "Q2.",
-                    "text": "How much did your environmental metrics improve?",
-                    "desc": "Quantitative figures — kg, count, time, coordinates."
-                },
-                {
-                    "q": "Q3.",
-                    "text": "How can you prove this objectively?",
-                    "desc": "Compare the survey records with site photos."
-                }
-            ],
-            "warn": "If you cannot answer clearly, you face accusations of greenwashing. Both the EU CSRD and ISSB specify verifiable data as a core requirement.",
-            "answerEyebrow": "MOBA · HOW WE PROVE IT",
-            "answer": "MOBA answers with tamper-proof evidence.",
-            "proofs": [
-                {
-                    "title": "Real action",
-                    "desc": "Employees enter the ocean and collect debris themselves"
-                },
-                {
-                    "title": "Physical evidence",
-                    "desc": "Underwater cameras · GPS · on-site weight and count measurement"
-                },
-                {
-                    "title": "Underwater survey records",
-                    "desc": "Underwater survey submissions to Dive Against Debris®"
-                },
-                {
-                    "title": "Reflected in UN policy",
-                    "desc": "Can be used as policy material by international organizations"
+                    "unit": "employees",
+                    "label": "Employees in the annual training plan",
+                    "sub": "The plan covers six PADI Freediver trainees and four PADI Open Water Diver trainees."
                 }
             ]
         },
-        "cycle": {
-            "eyebrow": "OUR APPROACH · THE OPERATING CYCLE",
-            "title": "A simple but powerful 4-step cycle",
-            "lead": "Once divers are certified, it's the quarterly cleanup activities that generate the quantitative results in your ESG report.",
-            "steps": [
-                {
-                    "no": "01",
-                    "tag": "EDUCATE",
-                    "title": "Education (Certification)",
-                    "desc": "Support for earning PADI scuba / freediver international certifications. Certified members take the additional Dive Against Debris® Specialty course."
-                },
-                {
-                    "no": "02",
-                    "tag": "CLEAN UP",
-                    "title": "Underwater cleanup",
-                    "desc": "Teams of 2–3 conduct buddy dives to collect ghost nets, plastic, metal, glass, and more. Accompanied by professional guides and operated within a safe depth range of 2–10m."
-                },
-                {
-                    "no": "03",
-                    "tag": "UPLOAD",
-                    "title": "Data upload",
-                    "desc": "We submit debris types, weight, GPS coordinates and survey time to Dive Against Debris®."
-                },
-                {
-                    "no": "04",
-                    "tag": "REPORT",
-                    "title": "ESG reporting",
-                    "desc": "Quarterly summaries → a year-end integrated report. Automatically mapped to GRI 306 · ISO 14001 · SDG 14. Immediately reflected in your sustainability report."
-                }
-            ],
-            "freq": "Certification is a one-time onboarding — the cleanup then repeats every quarter (4× a year) as a sustainable process."
-        },
-        "difference": {
-            "eyebrow": "WHAT MAKES MOBA DIFFERENT",
-            "title": "What decisively sets MOBA apart from typical ESG activities",
-            "lead": "On the left, typical ESG activities in the market; on the right, MOBA. Compare each row.",
-            "colLabel": "Criteria",
-            "colGeneric": "Typical ESG activities",
-            "colMoba": "MOBA",
-            "rows": [
-                {
-                    "label": "Activity results",
-                    "generic": "Qualitative, anecdote-driven — \"We ran a volunteer event N times\"",
-                    "moba": "Quantified data down to waste weight (kg), item, and GPS coordinates"
-                },
-                {
-                    "label": "Employee benefits",
-                    "generic": "One-time volunteer hours credited",
-                    "moba": "A lifelong international certification + a leisure hobby + a global certification card"
-                },
-                {
-                    "label": "International standards",
-                    "generic": "Requires separate mapping",
-                    "moba": "Automatically mapped to GRI 306 · ISO 14001 · SDG 14"
-                },
-                {
-                    "label": "Greenwashing risk",
-                    "generic": "High (photos and plans alone are not enough)",
-                    "moba": "Low (physical evidence: GPS, photos, international database)"
-                },
-                {
-                    "label": "Continuity",
-                    "generic": "Often ends as a single event",
-                    "moba": "Four times a year with quarterly reports → embedded into corporate culture"
-                }
-            ],
-            "footnote": "With the same ESG budget, you secure verifiable results and lifelong employee assets at the same time."
-        },
-        "value": {
-            "eyebrow": "CORPORATE VALUE",
-            "title": "Five essential benefits for your company",
-            "lead": "Not just a cost for your ESG report — a two-for-one investment funded together with your HR and employee-benefits budget.",
-            "items": [
-                {
-                    "no": "01",
-                    "title": "Verifiable ESG data — speaking in numbers",
-                    "desc": "We record the type, count and weight of debris along with the survey location and time."
-                },
-                {
-                    "no": "02",
-                    "title": "Substantially reducing greenwashing risk",
-                    "desc": "Companies can check the figures in their reports against collection records and site photos."
-                },
-                {
-                    "no": "03",
-                    "title": "Rising brand value and social trust",
-                    "desc": "Companies can share the results of regular cleanups near their sites with the local community."
-                },
-                {
-                    "no": "04",
-                    "title": "Proactive regulatory readiness + higher ratings",
-                    "desc": "Secure data for ISSB, EU CSRD, and domestic ESG disclosure. Expect improved environmental (E) ratings from KCGS, Sustainalytics, and MSCI. Usable for DJSI assessment."
-                },
-                {
-                    "no": "05",
-                    "title": "Stronger benefits and organizational culture",
-                    "desc": "We support employees in training for diving certifications.",
-                    "tag": "UNIQUE · Same budget, twice the value"
-                }
-            ]
-        },
-        "metrics": {
-            "eyebrow": "QUANTIFIED IMPACT",
-            "title": "E · S · G — every metric in numbers",
-            "lead": "Examples of metrics recorded during quarterly activities.",
-            "groups": [
-                {
-                    "key": "E",
-                    "name": "Quantitative environmental metrics",
-                    "items": [
-                        {
-                            "value": "600",
-                            "unit": "kg",
-                            "label": "Waste plastic collected"
-                        },
-                        {
-                            "value": "80",
-                            "unit": "items",
-                            "label": "Ghost nets removed"
-                        },
-                        {
-                            "value": "20",
-                            "unit": "sites",
-                            "label": "Pollution hotspots cleaned"
-                        },
-                        {
-                            "value": "65",
-                            "unit": "%",
-                            "label": "Recycling conversion rate"
-                        }
-                    ]
-                },
-                {
-                    "key": "S",
-                    "name": "Quantitative social metrics",
-                    "items": [
-                        {
-                            "value": "100",
-                            "unit": "people",
-                            "label": "Cumulative employee participation"
-                        },
-                        {
-                            "value": "800",
-                            "unit": "h",
-                            "label": "Total volunteer hours"
-                        },
-                        {
-                            "value": "5",
-                            "unit": "orgs",
-                            "label": "Community partner organizations"
-                        },
-                        {
-                            "value": "72",
-                            "unit": "%",
-                            "label": "Return participation rate"
-                        },
-                        {
-                            "value": "3",
-                            "unit": "cases",
-                            "label": "Public visualization cases"
-                        }
-                    ]
-                },
-                {
-                    "key": "G",
-                    "name": "Quantitative governance metrics",
-                    "items": [
-                        {
-                            "value": "4",
-                            "unit": "times",
-                            "label": "ESG committee agenda adoptions"
-                        },
-                        {
-                            "value": "100",
-                            "unit": "%",
-                            "label": "Data quality coverage"
-                        },
-                        {
-                            "value": "100",
-                            "unit": "%",
-                            "label": "Insurance and safety training completion rate"
-                        },
-                        {
-                            "value": "100",
-                            "unit": "%",
-                            "label": "Budget settlement disclosure rate"
-                        }
-                    ]
-                }
-            ]
-        },
-        "employee": {
-            "eyebrow": "EMPLOYEE VALUE",
-            "title": "The company sponsors an international certification that lasts a lifetime.",
-            "lead": "Certifications earned are held for life and usable worldwide — for diving on business trips and vacations, a new hobby with family, and building personal career assets.",
-            "costs": [
-                {
-                    "name": "PADI Open Water (Scuba)",
-                    "dur": "2–3 day course"
-                },
-                {
-                    "name": "PADI Freediver Level 2",
-                    "dur": "2–3 day course"
-                }
-            ],
-            "quote": "\"The kg I collected are clearly documented.\"",
-            "quoteSub": "PROFESSIONAL — NOT JUST VOLUNTEER"
-        },
-        "partners": {
-            "standardsTitle": "International standards — 6 frameworks mapped automatically",
-            "standards": [
-                {
-                    "org": "UNITED NATIONS",
-                    "name": "SDG 14",
-                    "desc": "Marine ecosystem conservation"
-                },
-                {
-                    "org": "GLOBAL REPORTING",
-                    "name": "GRI 306",
-                    "desc": "Waste management"
-                },
-                {
-                    "org": "INTERNATIONAL STD",
-                    "name": "ISO 14001",
-                    "desc": "Environmental management systems"
-                },
-                {
-                    "org": "INTERNATIONAL STD",
-                    "name": "ISO 26000",
-                    "desc": "Social responsibility guidance"
-                },
-                {
-                    "org": "GLOBAL DISCLOSURE",
-                    "name": "ISSB · CSRD",
-                    "desc": "IFRS S1·S2 · EU disclosure"
-                },
-                {
-                    "org": "NATURE DISCLOSURE",
-                    "name": "TNFD · CDP",
-                    "desc": "Natural capital · carbon disclosure"
-                }
-            ],
-            "agencies": [
-                "DJSI",
-                "MSCI ESG",
-                "Sustainalytics",
-                "KCGS",
-                "CDP"
-            ],
-            "agenciesNote": "5 global ESG rating agencies · 100% data coverage"
-        },
-        "disclosure": {
-            "eyebrow": "KOREA ESG DISCLOSURE",
-            "title": "Mandatory ESG disclosure in Korea — 2028 is D-Day.",
-            "lead": "With the FSC's phased mandate roadmap and the finalization of the KSSB disclosure standards, the deadline is drawing near.",
-            "warning": "For the first disclosure in 2028, FY27 (fiscal year 2027) data is essential. If you do not have a complete data collection system in place by the end of 2026, preparing that first disclosure report will be impossible.",
-            "edgeValue": "2 years",
-            "edgeLabel": "Head start",
-            "edgeDesc": "Join in 2026–2027 and secure two years of quantitative data for the first disclosure in 2028. By the time competitors are starting, you are already verified."
-        },
-        "pricing": {
-            "title": "What corporate membership includes",
-            "lead": "The core structure is maintaining 10 employees with active certifications. Additional participants can be accommodated on an ongoing basis by separate arrangement.",
-            "plans": [
-                {
-                    "tag": "PLAN A — YEAR 1",
-                    "name": "Initial enrollment",
-                    "features": [
-                        "PADI Freediver Level 2 — 6 people",
-                        "PADI Scuba Open Water — 4 people",
-                        "All operations for 4 regular activities per year",
-                        "All equipment, insurance, transportation, and meals",
-                        "Dive Against Debris® Specialty training",
-                        "ESG consulting + year-end integrated report",
-                        "PR and content package"
-                    ]
-                },
-                {
-                    "tag": "PLAN B — YEAR 2+",
-                    "name": "Renewal (from Year 2)",
-                    "badge": "RENEWAL",
-                    "highlight": true,
-                    "features": [
-                        "PADI Freediver Level 2 — 4 new people",
-                        "PADI Scuba Open Water — 2 new people",
-                        "All Year 1 operational items included",
-                        "Unused activities may be carried over once to the next year",
-                        "Quarterly + year-end integrated ESG report",
-                        "Underwater survey submissions to Dive Against Debris®"
-                    ]
-                },
-                {
-                    "tag": "PILOT — LIMITED 2 COMPANIES",
-                    "name": "Pilot company benefits",
-                    "accent": true,
-                    "features": [
-                        "Convert to full membership after effectiveness validation",
-                        "Joint press release rights",
-                        "Co-produced case study",
-                        "Priority renewal rights for the following year",
-                        "Priority input on operational improvements"
-                    ]
-                }
-            ]
-        },
-        "cta": {
-            "eyebrow": "NEXT STEP",
-            "title": "Make the Ocean Blue Again.",
-            "subtitle": "From here to your first MOBA regular activity — it starts with a 60-minute kickoff meeting.",
-            "steps": [
-                {
-                    "no": "01",
-                    "title": "Kickoff meeting (60 min)",
-                    "desc": "Current-state assessment · membership design · schedule confirmation"
-                },
-                {
-                    "no": "02",
-                    "title": "Tailored proposal + contract",
-                    "desc": "An operating plan tailored to your company · contract signing · pilot discussion"
-                },
-                {
-                    "no": "03",
-                    "title": "First regular activity (M2)",
-                    "desc": "About 8 weeks from kickoff — your employees enter the ocean."
-                }
-            ],
-            "buttonPrimary": "Inquire About Pilot Participation",
-            "buttonSecondary": "Explore the Membership",
-            "contact": "MOBA · Make Ocean Blue Again — recruiting 2 pilot companies on a first-come, first-served basis"
-        },
-        "features": {
-            "title": "MOBA's core values",
-            "subtitle": "Realizing sustainable corporate ocean conservation through the three E-S-G pillars",
-            "conservation": {
-                "title": "E (Environment)",
-                "description": "Restoring marine ecosystems by collecting real ocean waste through quarterly underwater cleanup activities"
-            },
-            "education": {
-                "title": "S (Social)",
-                "description": "Strengthening organizational culture and building cooperation networks with local communities through employee participation"
-            },
-            "community": {
-                "title": "G (Governance)",
-                "description": "A separate reviewer checks the survey records."
-            },
-            "action": {
-                "title": "Execution platform",
-                "description": "A standard process of Education (Certification) → Ploving (underwater cleanup) → Data upload → ESG reporting"
-            }
-        },
-        "audiences": {
-            "eyebrow": "WHO IT'S FOR",
-            "title": "Who we work with",
-            "lead": "Businesses, instructors, and divers each play their part to build one verified ESG outcome together.",
-            "items": [
-                {
-                    "tag": "FOR BUSINESS",
-                    "title": "Business partners",
-                    "desc": "Employee benefits and verifiable ESG results at the same time. Start with a 60-minute kickoff and a tailored proposal.",
-                    "cta": "Get in touch",
-                    "to": "/join/business"
-                },
-                {
-                    "tag": "FOR INSTRUCTORS",
-                    "title": "Diving instructors",
-                    "desc": "The experts who lead in the field. Participate by leading activities, issuing certifications, and managing safety, and receive partner benefits.",
-                    "cta": "Join as an instructor",
-                    "to": "/join"
-                },
-                {
-                    "tag": "FOR DIVERS",
-                    "title": "Individual divers",
-                    "desc": "A member who protects the ocean together with an international certification. Join the community now with priority for regular activities.",
-                    "cta": "Join as a diver",
-                    "to": "/join"
-                }
-            ]
-        }
+        "mission": "MOBA plans to train employees in Korea to dive and survey the same stretches of coast and seabed each year. Their employers could then report how marine debris changes over time.",
+        "launch": "A corporate survey programme is planned for Korea in 2027.",
+        "training": "Each company would support training for 10 employees a year, six on the PADI Freediver course and four on the PADI Open Water Diver course. Certification depends on meeting the course requirements."
+    },
+    "photos": {
+        "shorework": "Volunteers sort debris collected on the shore at Guryongso, Pohang",
+        "gear": "Fishing gear recovered at Guryongso, Pohang",
+        "bags": "Volunteers with the waste collected on the shore",
+        "letters": "MOBA spelled out in recovered debris",
+        "team": "Volunteers bring their litter pickers together before the cleanup",
+        "coast": "A team collects debris from a pebble beach with litter pickers",
+        "descent": "Two divers beneath a sunlit surface",
+        "light": "Divers descend above a reef",
+        "seabed": "Divers examine discarded gear on the seabed",
+        "company": "Four divers walk ashore after a dive",
+        "training": "Two people prepare their dive gear by the shore",
+        "signals": "Divers use hand signals below the surface",
+        "freedive": "A freediver glides above a bed of seaweed",
+        "sheet": "Recording the types of debris collected on a survey sheet",
+        "reef": "A diver fills out a slate beside a reef",
+        "surface": "Freedivers check on each other near the surface",
+        "arch": "Two divers silhouetted against light filtering through a reef",
+        "shoal": "A pair of divers passes through a shoal of fish",
+        "notes": "Two divers review a writing slate on a boat",
+        "camera": "A diver photographs coral at close range",
+        "boat": "Checking cylinders aboard a dive boat",
+        "buddy": "Checking equipment together before entering the water",
+        "meadow": "Two divers check on each other above a seagrass meadow",
+        "net": "Two divers place recovered line in a mesh bag",
+        "orange": "Divers watch orange fish gather beside the reef",
+        "turtle": "A diver observes a sea turtle from a distance",
+        "studentreef": "A sea turtle and divers swim above the seabed",
+        "collection": "A diver with a collection bag above the seabed",
+        "sponges": "Yellow tube sponges growing on a reef",
+        "pier": "A boat beside a small pier in the evening sun",
+        "silver": "A freediver passes through a school of silvery fish",
+        "coral": "Small fish above a sunlit coral reef",
+        "openwater": "A freediver descends above a sandy bottom",
+        "seateam": "Three divers swim together above a reef",
+        "sunset": "Two divers share a high five at the surface",
+        "classroom": "An instructor uses an illustrated chart to explain how to behave underwater",
+        "coach": "An instructor briefs a group by the water",
+        "children": "Students prepare with an instructor in shallow water",
+        "pool": "Two students check equipment with an instructor in a pool",
+        "mermaid": "Mermaid divers practise in pairs in a swimming pool",
+        "guidance": "A diver and an instructor check direction underwater using hand signals",
+        "sorting": "A team examines recovered fishing gear and fills out a survey sheet"
     },
     "about": {
-        "title": "About MOBA",
-        "description": "MOBA supports employee dive training and underwater cleanups and prepares survey data for corporate ESG reports.",
-        "mission": {
-            "title": "Our Mission",
-            "description": "MOBA is an integrated execution program that enables companies and employees to regularize ocean cleanup and convert the results into verifiable data that map to ESG indicators."
+        "title": "Why we return to the same stretch of sea",
+        "intro": "MOBA (Make Ocean Blue Again) is preparing an annual programme for companies in Korea, planned for 2027. Employees would learn to dive and survey marine debris, giving their employers evidence for ESG reports.",
+        "why": "You can’t survey last year’s sea today",
+        "reason": "A bag of litter tells us little about change. To find out what changed, teams would return in the same month, cover the same area and compare items per unit of seabed or length of shore. The first survey sets a baseline.",
+        "team": "Who looks after the records",
+        "teamText": "MOBA’s three founders are diving instructors. They divide responsibility for field training, survey design and statistics, and marine life observations. Local centres and instructors check the sites and safety conditions together.",
+        "film": "A sea turtle and a ray near a reef in Egypt illustrate the kinds of observations a dive team can record.",
+        "future": "Where the programme could grow",
+        "regions": [
+            "South Korea",
+            "Japan and China",
+            "Southeast Asia",
+            "Europe and the Americas"
+        ],
+        "condition": "Expansion depends on finding local partner centers and instructors who can return to the same sites. Teams would use comparable underwater measures and document local shoreline methods and coverage."
+    },
+    "activity": {
+        "title": "Revisiting the shore and seabed",
+        "intro": "The plan calls for one shore survey from March to May and one underwater survey from June to October each year. GPS coordinates let teams return to the same place in the same month next year.",
+        "coast": "On shore, March to May",
+        "coastText": "Divide a fixed 100 m reach into 5 m sections and select four at random. Multiply the count and net weight from the 20 m sample by five to express each per 100 m. Debris outside the sample goes only into the handover total.",
+        "dive": "Underwater from June to October",
+        "diveText": "Record depth, survey area, seabed type and wildlife caught in fishing gear. If conditions prevent a dive, try again that season. An uncompleted survey is marked missing, never counted as zero debris.",
+        "records": "Recording and review",
+        "review": "Under the MOBA Marine Debris Survey and Classification Standard v2.0, each survey ID links counts to photos. A second person checks the record. MOBA keeps source data and photos for five years.",
+        "routing": "Shore teams submit records to Ocean Conservancy through Clean Swell. Scuba, freediving and mermaid surveys go to the Dive Against Debris® (DAD) database via the PADI AWARE app. For each dive and area, one leader combines all teams’ records, removes duplicates and submits one report covering seabed debris only.",
+        "caveat": "Acceptance and publication of freediving and mermaid records require PADI AWARE confirmation.",
+        "effort": "Log the team size and time. Count items by code. Weigh each material separately and subtract the weight of the bags. Compare shore results by length and seabed results by area in separate series.",
+        "basis": "Comparing repeat surveys",
+        "units": [
+            "Shore sample, count and net weight per 100 m",
+            "Seabed count and net weight per 100 m²"
+        ],
+        "quality": "PADI AWARE reviews the quality of survey data submitted to DAD. External assurance of a company’s ESG report is a separate process.",
+        "labels": "In Additional Information, enter “freediver”, “mermaid” or both, as applicable."
+    },
+    "members": {
+        "title": "Five ways to take part",
+        "intro": "Companies set goals. Local centres and instructors prepare training and surveys. Divers record what they find, and MOBA reviews the records and prepares reports.",
+        "business": {
+            "name": "Company",
+            "role": "The proposed 2027 programme in Korea would help employers support diver training and regular surveys, then use the records in ESG reports.",
+            "title": "A field record for your ESG team",
+            "benefit": "The survey ID would link to a summary, photos and original records. Quarterly and year-end reports would compare results with targets and explain gaps and changes at repeat sites.",
+            "first": "Have your reporting and training leads agree on indicators and timing. Choose an underwater site and a stretch of coast with a local centre that you can revisit next year.",
+            "plan": "Annual training plan per company",
+            "certification": "PADI instructors teach to PADI standards. PADI issues the diving certifications once participants meet the course requirements.",
+            "teams": "ESG teams can trace debris density and habitat observations back to field sheets. HR teams can check training hours and qualifications earned. Employees and relatives without a dive certification can take part on shore.",
+            "record": "One survey for two departments"
         },
-        "visualization": {
-            "title": "Impact Communication: Post-Collection Visualization",
-            "description": "Expand social impact through the flow of Collect → Collaborate → Visualize → Share.",
-            "subtitle": "Turn cleanup outcomes into local cultural assets",
-            "process": {
-                "title": "Visualization Process",
-                "items": [
-                    {
-                        "title": "Murals & Sculptures",
-                        "description": "Create public art using collected debris"
-                    },
-                    {
-                        "title": "Boat Painting",
-                        "description": "Eco-friendly paint for local boats"
-                    },
-                    {
-                        "title": "QR Code Linking",
-                        "description": "Display cleanup data on-site via signage"
-                    },
-                    {
-                        "title": "Local Collaboration",
-                        "description": "Co-create with artists, youth and fishers"
-                    }
+        "centers": {
+            "name": "Partner Center",
+            "role": "Run diver training and regular surveys at a local dive centre.",
+            "title": "Choose a site the team can revisit",
+            "benefit": "Use MOBA’s survey forms and Marine Debris Survey and Classification Standard v2.0 to compare recovery figures across sites in the same units.",
+            "first": "Check site access, equipment, insurance coverage and the emergency plan with the instructor. Suggest dates that fit local conditions.",
+            "ready": "Site readiness check",
+            "list": [
+                [
+                    "Location",
+                    "Save GPS coordinates at both ends so the team can find the site again."
+                ],
+                [
+                    "Timing",
+                    "Check whether a return in the same month is feasible and choose a backup date."
+                ],
+                [
+                    "Access",
+                    "Walk through entry points and evacuation routes with the instructor."
                 ]
-            }
+            ]
         },
-        "vision": {
-            "title": "Our Vision",
-            "description": "A world where all companies participate in ESG value realization through ocean conservation and work together to protect sustainable marine ecosystems."
+        "instructors": {
+            "name": "Instructor",
+            "role": "Check eligibility, teach survey methods and guide the team in the field.",
+            "title": "Teach safe surveys and accurate recording",
+            "benefit": "Use the classification guide and field forms to teach collection and review. The MOBA ESG Specialty has a dedicated instructor designation.",
+            "first": "Tell us your instructor rating and region. Agree on roles, survey boundaries and backup dates with the centre.",
+            "lesson": "Two caps, two codes",
+            "codes": [
+                [
+                    "PH02",
+                    "Plastic bottle cap or lid"
+                ],
+                [
+                    "ME04",
+                    "Metal cap or pull tab"
+                ]
+            ],
+            "demo": "A cap’s material determines its code. Count the two types separately, then weigh the recovered items by material."
         },
-        "values": {
-            "title": "Core Values",
-            "subtitle": "These are the core values that MOBA pursues.",
-            "sustainability": {
-                "title": "Sustainability",
-                "description": "We approach with a long-term perspective for sustainable marine environments."
-            },
-            "collaboration": {
-                "title": "Collaboration",
-                "description": "We believe in the power of working together for greater impact."
-            },
-            "innovation": {
-                "title": "Innovation",
-                "description": "We continuously seek new and creative solutions to environmental challenges."
-            },
-            "transparency": {
-                "title": "Transparency",
-                "description": "We maintain transparency in all our activities and decision-making processes."
-            }
+        "divers": {
+            "name": "Diver",
+            "role": "Collect debris underwater and on shore, recording what you found, how many and where.",
+            "title": "Give the next dive a point of comparison",
+            "benefit": "Keep a personal record of the date, location, your role and the team survey ID. On your return, see which items have changed in the same area.",
+            "first": "Share your location and diving qualifications. Before entering the water, confirm your buddy, survey area and what to leave in place with your instructor.",
+            "log": "A log for the next visit",
+            "entries": [
+                [
+                    "Before entry",
+                    "Note the date, site and team survey ID."
+                ],
+                [
+                    "Underwater",
+                    "Record depth, area covered and seabed conditions."
+                ],
+                [
+                    "Back on land",
+                    "Link your role and photographs to the survey sheet."
+                ]
+            ]
         },
-        "team": {
-            "title": "Our Team",
-            "subtitle": "Experts dedicated to marine conservation",
-            "members": {
-                "kimBada": {
-                    "name": "Kim Bada",
-                    "position": "Marine Biologist",
-                    "description": "Expert in marine ecosystem research and conservation"
-                },
-                "parkGreen": {
-                    "name": "Park Green",
-                    "position": "Environmental Activist",
-                    "description": "Passionate about environmental protection and community building"
-                },
-                "leeBlue": {
-                    "name": "Lee Blue",
-                    "position": "Marine Technologist",
-                    "description": "Specialist in marine technology and innovation"
-                },
-                "choiOcean": {
-                    "name": "Choi Ocean",
-                    "position": "Marine Designer",
-                    "description": "Creative designer focused on marine environment awareness"
-                }
-            }
-        },
-        "cta": {
-            "title": "Join MOBA",
-            "description": "If you are interested in marine environment protection, join us now."
+        "students": {
+            "name": "Youth Diver",
+            "role": "Sort marine debris and write up your observations with MOBA Youth.",
+            "title": "Start a field journal on the shore",
+            "benefit": "Your log records the date, location, role and team survey ID. Build a portfolio with your classification sheets and observations.",
+            "first": "Students aged 10–18 sort debris on shore and keep a journal of their own observations with a guardian’s consent. Those who meet the age and diving requirements can also survey underwater."
         }
     },
-    "plan": {
-        "title": "Business Plan",
-        "overview": {
-            "title": "Project Overview",
-            "description": "Introduction to MOBA's phased business plan and strategy.",
-            "detailedDescription": "The MOBA project achieves its goals of marine environment protection through a systematic 4-phase approach. Each phase builds upon the achievements of the previous phase, and our ultimate goal is to create a sustainable marine protection ecosystem."
+    "education": {
+        "title": "MOBA ESG Specialty",
+        "intro": "A classroom course on marine debris surveys and ESG reporting. It involves no in-water training.",
+        "stages": [
+            "On completion",
+            "Teaching role",
+            "In preparation"
+        ],
+        "path": [
+            "MOBA ESG Diver",
+            "MOBA ESG Specialty Instructor",
+            "MOBA ESG Instructor Trainer"
+        ],
+        "training": "What will you learn?",
+        "topics": "What should you collect, classify or leave in place? Use a survey sheet to practise sorting debris, preparing an underwater report and selecting indicators for ESG reporting.",
+        "entry": "Who can enrol",
+        "conditions": "You must be at least 10 and hold a PADI (Junior) Open Water Diver, PADI Freediver or PADI Mermaid certification. Minors need a guardian’s consent.",
+        "teachers": "Teaching and instructor development",
+        "prereq": "To train as a MOBA ESG Specialty Instructor, you must already hold a PADI Open Water Scuba Instructor, PADI Freediver Instructor or PADI Mermaid Instructor rating.",
+        "trainer": "The instructor trainer role is in development at MOBA. It is not a PADI rating.",
+        "model": "MOBA is developing a pathway for experienced specialty instructors to observe lessons, mentor new instructors and assess their teaching. Australia’s PADI RTO Trainer programme is a reference for this design.",
+        "status": "MOBA is preparing the MOBA ESG Specialty for review as a PADI Distinctive Specialty.",
+        "progression": "From student to trainer",
+        "instructorCTA": "Ask about teaching",
+        "studentCTA": "Ask about eligibility"
+    },
+    "youth": {
+        "title": "Where do you record a bottle cap?",
+        "intro": "A cap found in the sand and one on the seabed belong on different survey sheets. Put them in the same bag and the weight alone can’t tell you where they came from.",
+        "shore": "What you can do on land",
+        "tasks": "In spring, count only items you can safely pick up on shore. Point out sharp or unfamiliar objects to the leader. On land, check the sheets with a teammate for missing units and double counts.",
+        "safety": "A guide for guardians",
+        "guardian": "From June to October, eligible students aged 12 and up may survey underwater under direct instructor supervision, to a maximum depth of 10 m. Junior Open Water Divers aged 12–14 must buddy with a certified adult diver.",
+        "checks": "The centre checks age, qualifications, health questionnaire and insurance coverage. Guardians should confirm the instructor, buddy, depth limit and backup plan. Students may stop at any time.",
+        "portfolio": "Your own field record",
+        "optional": "Optional course completion is recorded separately from survey participation. PADI Mermaid meets the mermaid prerequisite for MOBA ESG theory. The DAD specialty requires PADI Advanced Mermaid for mermaid divers.",
+        "school": "Schools and service records",
+        "service": "In Korea, only public-benefit shore cleanups, sorting and sheet checks announced in advance and supervised by the host can qualify for service hours. Training, time underwater, corporate reporting and work for a business are excluded.",
+        "link": "Korean school record guidance",
+        "course": "The optional DAD scuba course requires an Open Water Diver or Junior Open Water Diver certification. PADI issues the card once the instructor verifies the knowledge assessment, one open water dive, the survey and report, and all other requirements.",
+        "volunteer": "Dates and a host are still pending. A nonprofit or public host registered with 1365, VMS or DOVOL must verify and record the work and hours before students can obtain a certificate from that portal.",
+        "schoolRecord": "Schools decide how many hours to recognise, which may differ from the portal record. Since Korea’s 2024 admissions cycle, universities receive only school-planned service records. Individually arranged activities are excluded even if recorded by the school.",
+        "example": "Illustrative journal entry",
+        "log": [
+            [
+                "Role",
+                "Cross-checking shore sorting sheets"
+            ],
+            [
+                "Time",
+                "09:00–10:00"
+            ],
+            [
+                "Team survey ID",
+                "PH-2027-Q2-03"
+            ],
+            [
+                "Status",
+                "Under review"
+            ]
+        ],
+        "application": "An application could say, “I found the same bag number on two sheets and corrected the total. I suggested marking each bag after weighing it so we wouldn’t count it twice.”",
+        "evidence": "The log includes a redacted receipt or review status. Map links appear only for published surveys. This log is separate from a course card or service certificate. Universities decide on credit. Individual recognition by PADI AWARE is unconfirmed.",
+        "courseTitle": "What the DAD card requires",
+        "teaser": "With a guardian’s consent, students aged 10–18 sort debris on shore and keep a field journal. Ages 10–11 take part on land only.",
+        "landOnly": "At ages 10–11, even certified divers may only attend classes, survey the shore and check data. These activities alone cannot earn a Dive Against Debris® (DAD) card."
+    },
+    "esg": {
+        "title": "Quarterly ESG reports from the field",
+        "intro": "We organise debris and habitat observations for corporate ESG reporting. Each survey ID leads back to the photos, measurements and review history.",
+        "sample": "Sample report",
+        "cover": "Marine debris\nESG report",
+        "observations": "Observations and actions",
+        "recorder": "Recorder",
+        "reviewer": "Reviewer",
+        "view": "View report template",
+        "heading": "Inside each quarter",
+        "note": "These are simplified templates. Use the quarter of the actual activity. For a missed survey, give a reason and leave the result blank. Enter zero if a completed survey found nothing.",
+        "headings": [
+            "Indicator",
+            "Unit",
+            "Source"
+        ],
+        "labels": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+        ],
+        "tabs": [
+            "Training",
+            "Shore",
+            "Underwater",
+            "Review"
+        ],
+        "titles": [
+            "Training and survey plans",
+            "Course completion and shore surveys",
+            "Underwater cleanup and habitat observations",
+            "Annual review and next year’s plan"
+        ],
+        "details": [
+            "Ask why employees took part and how they plan to use what they learned in the field.",
+            "Compare equivalent lengths of shore. Note the roles of local authorities and fishing communities.",
+            "Compare recovery by area surveyed. Record animals entangled in gear and the condition of nearby habitats.",
+            "Compare repeat sites and staff feedback. Explain missing records and set priorities for the next survey."
+        ],
+        "standards": "Reporting standards",
+        "mapping": "GRI Standards guide the report. Recovered marine debris is kept separate from waste generated by the company. MOBA provides source records and the company determines what to disclose.",
+        "fields": [
+            "Use this format for recovered weight, materials and disposal routes.",
+            "Describe lost gear, entangled animals and habitat observations.",
+            "Record community participation and volunteer hours.",
+            "Summarise training hours and certifications earned.",
+            "Document who records and reviews the data and how evidence is kept."
+        ],
+        "supplemental": "We refer to the environmental and social areas of Korea’s K-ESG Guidelines v1.0. Counts, survey area and units accompany plastic debris density for comparison with UN SDG indicator 14.1.1(b).",
+        "rows": [
+            [
+                [
+                    "Distinct trainees",
+                    "people",
+                    "Attendance"
+                ],
+                [
+                    "Total training time",
+                    "person-hours",
+                    "Training logs"
+                ],
+                [
+                    "Hours per trainee",
+                    "h/person",
+                    "Logs and register",
+                    "person-hours",
+                    "people",
+                    "1"
+                ],
+                [
+                    "Course completers",
+                    "people",
+                    "Completion list"
+                ],
+                [
+                    "Freediver certifications earned",
+                    "people",
+                    "Certification records"
+                ],
+                [
+                    "Open Water Diver certifications earned",
+                    "people",
+                    "Certification records"
+                ],
+                [
+                    "Registered sites",
+                    "sites",
+                    "Site maps"
+                ],
+                [
+                    "Safety plan reviews",
+                    "checks",
+                    "Emergency plans"
+                ]
+            ],
+            [
+                [
+                    "Distinct trainees",
+                    "people",
+                    "Attendance"
+                ],
+                [
+                    "Total training time",
+                    "person-hours",
+                    "Training logs"
+                ],
+                [
+                    "Course completers",
+                    "people",
+                    "Completion list"
+                ],
+                [
+                    "Freediver certifications earned",
+                    "people",
+                    "Certification records"
+                ],
+                [
+                    "Open Water Diver certifications earned",
+                    "people",
+                    "Certification records"
+                ],
+                [
+                    "Shore sample density",
+                    "items/100 m",
+                    "Sample sheets",
+                    "Sample items",
+                    "Sample length (m)",
+                    "100"
+                ],
+                [
+                    "Plastic share by count",
+                    "%",
+                    "Item tally",
+                    "Plastic items",
+                    "All sample items",
+                    "100"
+                ],
+                [
+                    "Total shore handover",
+                    "kg",
+                    "Handover receipt"
+                ]
+            ],
+            [
+                [
+                    "Area surveyed",
+                    "m²",
+                    "Area map"
+                ],
+                [
+                    "Survey duration",
+                    "min",
+                    "Field log"
+                ],
+                [
+                    "Underwater participants",
+                    "people",
+                    "Leader’s roster"
+                ],
+                [
+                    "Net seabed recovery",
+                    "kg",
+                    "Material weights"
+                ],
+                [
+                    "Seabed item density",
+                    "items/100 m²",
+                    "Underwater sheet",
+                    "Seabed items",
+                    "m²",
+                    "100"
+                ],
+                [
+                    "Seabed plastic density",
+                    "items/100 m²",
+                    "Item tally",
+                    "Seabed plastic items",
+                    "m²",
+                    "100"
+                ],
+                [
+                    "Discarded gear removed",
+                    "items",
+                    "Photos and sheet"
+                ],
+                [
+                    "Distinct entangled animals",
+                    "animals",
+                    "Wildlife log"
+                ]
+            ],
+            [
+                [
+                    "Distinct trainees",
+                    "people",
+                    "Attendance"
+                ],
+                [
+                    "Total training time",
+                    "person-hours",
+                    "Training logs"
+                ],
+                [
+                    "Course completers",
+                    "people",
+                    "Completion list"
+                ],
+                [
+                    "Distinct certified trainees",
+                    "people",
+                    "Certification records"
+                ],
+                [
+                    "Distinct survey participants",
+                    "people",
+                    "Individual logs"
+                ],
+                [
+                    "Service during work",
+                    "person-hours",
+                    "Work logs"
+                ],
+                [
+                    "Service outside work",
+                    "person-hours",
+                    "Off-duty logs"
+                ],
+                [
+                    "Board or ESG committee reports",
+                    "meetings",
+                    "Minutes"
+                ]
+            ]
+        ],
+        "worksheet": "Download this quarter’s sheet (CSV)",
+        "columns": {
+            "numeratorUnit": "Numerator unit",
+            "denominatorUnit": "Denominator unit",
+            "multiplier": "Multiplier",
+            "numerator": "Numerator",
+            "denominator": "Denominator",
+            "company": "Company",
+            "year": "Year",
+            "quarter": "Quarter",
+            "site": "Site ID",
+            "activity": "Activity ID",
+            "date": "Activity date",
+            "kind": "Activity type",
+            "status": "Status",
+            "evidence": "Evidence ID",
+            "target": "Quarter target",
+            "actual": "Quarter actual",
+            "reason": "Reason if missing",
+            "observation": "Observation",
+            "action": "Action",
+            "formula": "Calculation (numerator ÷ denominator × multiplier)"
         },
-        "phases": {
-            "title": "Execution Process",
-            "subtitle": "Education (Certification) → Ploving (Underwater Cleanup) → Data Upload → ESG Reporting",
-            "phase1": {
-                "title": "Phase 1: Education & Certification",
-                "description": "Support for scuba/freediving international certifications",
-                "activities": [
-                    "Open Water (Scuba) or Freediver training",
-                    "Dive Against Debris® training (collection, safety, data)",
-                    "Safety equipment and collection tools provision",
-                    "Mandatory pre-activity safety briefing"
-                ]
+        "checks": "Use the survey ID to locate the original sheet and photos. A second person checks units and missing entries. The log distinguishes submission, review and publication in an external database.",
+        "community": "For community work we use B4SI to distinguish inputs such as staff time, outputs such as participation, and changes observed at the same site over successive years.",
+        "annual": [
+            "Annual target",
+            "Annual actual"
+        ],
+        "delivery": "Each quarter, your company receives a report with training results, survey findings, field photos and review records.",
+        "recalculateRule": "Numerator ÷ denominator × multiplier. Recalculate rates and densities instead of adding them."
+    },
+    "impact": {
+        "title": "On the shore at Guryongso",
+        "scope": "These figures cover the entire joint event. They are separate from MOBA’s regular surveys. Volume alone cannot tell us weight or density per unit area.",
+        "table": "What did the team collect?",
+        "labels": [
+            "Participants",
+            "Volume collected",
+            "Debris category",
+            "Share"
+        ],
+        "people": "52 people",
+        "source": "Source",
+        "gallery": "Photographs from Pohang",
+        "close": "Close photo",
+        "expand": "Enlarge photo"
+    },
+    "news": {
+        "title": "News from Pohang",
+        "headline": "A change of plan on cleanup day",
+        "body": "The team met at Guryongso in Pohang for International Coastal Cleanup Day. When conditions ruled out diving, they collected fishing line, floats and discarded nets along the shore.",
+        "film": "At Guryongso, participants arranged the items they collected to spell MOBA.",
+        "play": "Play video",
+        "pause": "Pause video"
+    },
+    "contact": {
+        "title": "How would you like to take part?",
+        "intro": "Choose your role and tell us your location and questions. Review and send the message in your email app.",
+        "type": "I’m interested as",
+        "other": "General enquiry",
+        "name": "Name",
+        "email": "Reply email",
+        "message": "Message",
+        "submit": "Open email draft",
+        "alternative": "If no email app opens, write to us directly.",
+        "contactMethods": {
+            "email": {
+                "value": "make.ocean.blue.again.project@gmail.com"
             },
-            "phase2": {
-                "title": "Phase 2: Underwater Cleanup (Ploving)",
-                "description": "4 annual regular cleanup activities (quarterly)",
-                "activities": [
-                    "2-10m coastal dives in 2-3 person teams",
-                    "Professional dive leader guidance",
-                    "Removal of ghost nets and plastics",
-                    "Precise GPS, item, weight, count, photo logging",
-                    "Buddy diving and checklist compliance"
-                ]
-            },
-            "phase3": {
-                "title": "Phase 3: Data Upload & Processing",
-                "description": "Upload to international DB and legal waste processing",
-                "activities": [
-                    "Upload to Dive Against Debris® platform",
-                    "Use as reference for international policy discussions",
-                    "Legal processing with local authorities",
-                    "Maximize recycling of recyclables"
-                ]
-            },
-            "phase4": {
-                "title": "Phase 4: ESG Reporting",
-                "description": "Create verifiable ESG performance reports",
-                "activities": [
-                    "Environment: volumes, item ratios, carbon reduction",
-                    "Social: participants, volunteer hours, local cooperation",
-                    "Governance: safety training, insurance, survey record review",
-                    "GRI 306, SDG 14, ISO 14001 linkage",
-                    "Annual MOBA performance report"
-                ]
-            },
-            "phase5": {
-                "title": "Phase 5: Visualization Project",
-                "description": "Transform collection outcomes into local cultural assets",
-                "activities": [
-                    "Create murals, sculptures, and boat paintings using collected debris",
-                    "Co-create with local artists, youth, and fishers",
-                    "Display cleanup data on-site via signage and QR codes",
-                    "Publish annual ESG Art Report",
-                    "Preserve as permanent local cultural assets"
-                ]
-            }
-        },
-        "status": {
-            "completed": "Completed",
-            "inProgress": "In Progress",
-            "planned": "Planned"
-        },
-        "activities": {
-            "title": "Key Activities"
-        },
-        "expectedResults": {
-            "title": "Expected Results",
-            "subtitle": "Specific performance indicators that can be achieved at each stage.",
-            "community": {
-                "title": "Community Building",
-                "description": "Secure 50,000 active members worldwide by 2025"
-            },
-            "cleanup": {
-                "title": "Ocean Cleanup",
-                "description": "Collect and recycle more than 100 tons of marine debris"
-            },
-            "education": {
-                "title": "Education Expansion",
-                "description": "Build partnerships with more than 1,000 educational institutions"
+            "phone": {
+                "value": "+82 10 8947 1464",
+                "international": "+821089471464"
             }
         }
     },
-    "membership": {
-        "title": "Membership Information",
-        "description": "MOBA operates a three-tier membership system where companies, instructors, and divers each have their own roles and responsibilities to perform regular ocean cleanup activities (4 times a year) and jointly create measurable ESG outcomes.",
-        "benefits": {
-            "title": "Membership Benefits",
-            "subtitle": "Optimized benefits for each membership type.",
-            "education": {
-                "title": "Professional Education & Certification",
-                "description": "We support employees in training for diving certifications."
-            },
-            "events": {
-                "title": "Regular Underwater Cleanup Activities",
-                "description": "Participation in regular underwater cleanup activities (4 times a year, quarterly) and ocean conservation practice in a safe environment"
-            },
-            "network": {
-                "title": "Marine conservation activities",
-                "description": "Join other divers in documenting marine debris."
-            },
-            "resources": {
-                "title": "ESG Data & Reporting",
-                "description": "We organize underwater survey records for ESG reporting."
-            }
-        },
-        "plans": {
-            "title": "Membership Types",
-            "subtitle": "Ocean conservation ecosystem consisting of three-tier membership: Corporate, Instructor, and Diver",
-            "corporate": {
-                "title": "Corporate Membership",
-                "description": "ESG-focused corporate-tailored ocean conservation program",
-                "buttonText": "Contact Us",
-                "features": [
-                    "Priority for 4 annual regular underwater cleanup activities",
-                    "Employee diving certification support",
-                    "Underwater survey submissions to Dive Against Debris®",
-                    "ESG report data provision",
-                    "Joint branding and promotional support",
-                    "Dedicated operations team assignment"
-                ]
-            },
-            "instructor": {
-                "title": "Instructor Membership",
-                "description": "Activity leadership, safety management, and education quality assurance",
-                "buttonText": "Contact Us",
-                "features": [
-                    "Priority assignment for Lead and Sub-Lead positions",
-                    "Leader compensation and incentives",
-                    "Equipment and insurance support",
-                    "Regular update training provision",
-                    "Safety management specialized training",
-                    "Data standard training"
-                ]
-            },
-            "diver": {
-                "title": "Diver Membership",
-                "description": "Participation and citizen science-focused individual membership",
-                "buttonText": "Contact Us",
-                "features": [
-                    "Activity priority application rights",
-                    "Education/certification discount benefits",
-                    "Point and level system",
-                    "Right to participate 2+ times annually",
-                    "Activity log and data management",
-                    "Local partner collaboration opportunities"
-                ]
-            }
-        },
-        "testimonials": {
-            "title": "Member Testimonials",
-            "subtitle": "Hear from our MOBA members",
-            "members": {
-                "kimBada": {
-                    "name": "Kim Bada",
-                    "role": "Marine Biologist",
-                    "content": "Through MOBA membership, I was able to communicate with colleagues worldwide and create greater impact."
-                },
-                "parkGreen": {
-                    "name": "Park Green",
-                    "role": "Environmental Activist",
-                    "content": "The educational materials and networking opportunities are really helpful. Highly recommended!"
-                },
-                "leeBlue": {
-                    "name": "Lee Blue",
-                    "role": "Marine Technologist",
-                    "content": "Thanks to the premium membership's project support, I was able to turn my ideas into reality."
-                }
-            }
-        },
-        "cta": {
-            "title": "Become a MOBA Member",
-            "subtitle": "Join MOBA to participate in ocean conservation and create a better future with colleagues worldwide."
-        }
+    "privacy": {
+        "title": "Privacy policy",
+        "intro": "This policy applies to the freedive chanssem training app by Chanssem (이찬구). It was first issued and last updated on 8 December 2025.",
+        "sections": [
+            "Personal information",
+            "Use and storage",
+            "Third parties",
+            "Children",
+            "Changes",
+            "App enquiries"
+        ],
+        "text": [
+            "The app does not collect or use names, contact details, location, device IDs, account or payment data, health information or training records. There is no registration, login or server connection.",
+            "The CO₂, O₂ and one-breath table timers work offline. Settings such as breath-hold time and round count may stay on the device. They do not identify you and are never sent to a server.",
+            "The app does not share personal data or outsource processing. It uses no advertising SDKs, analytics, social login or server-based notifications.",
+            "Designed for adult freedivers and trainees, the app does not separately collect personal information from children under 14.",
+            "Changes in features or applicable law may lead to revisions. Significant changes appear in the app release notes or on this page and apply from the update date."
+        ]
     },
     "schedule": {
-        "title": "Schedule",
-        "description": "Check out MOBA's major events and project timeline",
-        "upcoming": {
-            "title": "Upcoming Events",
-            "subtitle": "Check out MOBA's major events and activities"
-        },
-        "events": {
-            "globalCampaign": {
-                "title": "Global Ocean Cleanup Campaign",
-                "date": "September 19, 2026",
-                "time": "10:00 AM - 6:00 PM",
-                "location": "Worldwide",
-                "description": "A global campaign to clean up marine debris and raise awareness about ocean pollution"
-            },
-            "workshop": {
-                "title": "Marine Conservation Workshop",
-                "date": "August 22, 2026",
-                "time": "2:00 PM - 5:00 PM",
-                "location": "Seoul, South Korea",
-                "description": "Educational workshop on marine conservation techniques and best practices"
-            },
-            "conference": {
-                "title": "International Ocean Protection Conference",
-                "date": "October 16-18, 2026",
-                "time": "9:00 AM - 6:00 PM",
-                "location": "Tokyo, Japan",
-                "description": "International conference bringing together experts and activists for ocean protection"
-            },
-            "seminar": {
-                "title": "Sustainable Ocean Management Seminar",
-                "date": "November 14, 2026",
-                "time": "1:00 PM - 4:00 PM",
-                "location": "Online",
-                "description": "Online seminar on sustainable ocean management and policy development"
-            }
-        },
-        "timeline": {
-            "title": "Project Timeline",
-            "subtitle": "Major milestones and achievements of the MOBA project"
-        },
-        "milestones": {
-            "launch": {
-                "title": "Project Launch",
-                "description": "Official launch of the MOBA project with initial team formation",
-                "activities": [
-                    "Project team assembly",
-                    "Initial funding secured",
-                    "Website and platform development"
-                ]
-            },
-            "expansion": {
-                "title": "Global Expansion",
-                "description": "Expanding project activities to multiple countries and regions",
-                "activities": [
-                    "International partnerships established",
-                    "Regional chapters opened",
-                    "Multi-language platform launched"
-                ]
-            },
-            "community": {
-                "title": "Community Building",
-                "description": "Building a strong global community of environmental activists",
-                "activities": [
-                    "Member recruitment campaigns",
-                    "Community events organized",
-                    "Social media presence expanded"
-                ]
-            },
-            "impact": {
-                "title": "Measurable Impact",
-                "description": "Achieving significant environmental impact through collective action",
-                "activities": [
-                    "Ocean cleanup operations completed",
-                    "Educational programs delivered",
-                    "Policy recommendations submitted"
-                ]
-            }
-        },
-        "status": {
-            "completed": "Completed",
-            "inProgress": "In Progress",
-            "upcoming": "Upcoming",
-            "planned": "Planned",
-            "scheduled": "Scheduled"
-        },
-        "achievements": {
-            "title": "Key Achievements"
-        },
         "pastEvents": {
-            "title": "Past Activities",
-            "subtitle": "Records of ocean cleanup activities with MOBA",
             "pohang20250920": {
-                "id": "pohang-20250920",
-                "title": "Bubbly 6th Sea Cleanup Joint Ocean Cleanup Activity",
-                "host": "Bubbly",
-                "participants": [
-                    "Bubbly",
-                    "MOBA",
-                    "L&F",
-                    "Green Foundation Korea"
-                ],
                 "date": "September 20, 2025",
-                "time": "10:00 ~ 13:00",
-                "location": "Guryongso, Daedongbae-ri, Homigot-myeon, Pohang-si, Gyeongbuk (UNESCO Global Geopark)",
-                "attendees": 52,
-                "description": "International Coastal Cleanup Day (ICC Day) linked ocean cleanup activity",
                 "results": {
                     "totalVolume": "Approx. 3,100L",
                     "categories": [
@@ -888,227 +605,8 @@
                         }
                     ]
                 },
-                "notes": "Changed from ploving to plogging due to weather conditions. Fishing waste accounts for 70% of total collection, posing risks to marine life.",
-                "press": "https://edu.donga.com/news/articleView.html?idxno=95539",
-                "detailedResults": {
-                    "title": "Detailed Collection Items",
-                    "weather": "Cloudy morning / Clear afternoon",
-                    "totalCollected": "Approx. 3,100L",
-                    "items": [
-                        {
-                            "name": "Cigarette butts",
-                            "count": "20 items"
-                        },
-                        {
-                            "name": "Beverage bottles & caps",
-                            "count": "Approx. 300 items (3+ bags)"
-                        },
-                        {
-                            "name": "Disposable food containers",
-                            "count": "15 items"
-                        },
-                        {
-                            "name": "Ties & ropes",
-                            "count": "10 items"
-                        },
-                        {
-                            "name": "Plastic fragments",
-                            "count": "100 items"
-                        },
-                        {
-                            "name": "Glass fragments",
-                            "count": "10 items"
-                        },
-                        {
-                            "name": "Cans",
-                            "count": "30 items"
-                        },
-                        {
-                            "name": "Fishing waste",
-                            "count": "50 items (floats, lures, fishing lines, rods, safety hazard exists)"
-                        },
-                        {
-                            "name": "Styrofoam buoys",
-                            "count": "11 items (including large round buoys)"
-                        },
-                        {
-                            "name": "Fish traps & nets",
-                            "count": "Multiple"
-                        }
-                    ],
-                    "summary": "Fishing waste (floats, lures, fishing lines, etc.) accounts for approximately 70% of the total, while household waste (cigarette butts, beverage bottles, glass fragments, etc.) accounts for approximately 30%"
-                },
-                "images": [
-                    "/images/20250920_pohang/1761035795110.jpg",
-                    "/images/20250920_pohang/1761035808196.jpg",
-                    "/images/20250920_pohang/1761035808451.jpg",
-                    "/images/20250920_pohang/1761035808525.jpg",
-                    "/images/20250920_pohang/1761035808556.jpg"
-                ]
+                "press": "https://edu.donga.com/news/articleView.html?idxno=95539"
             }
-        },
-        "cta": {
-            "title": "Want to participate in events?",
-            "description": "Become a MOBA member to get priority access to all events.",
-            "membershipButton": "Join Membership",
-            "notificationButton": "Get Event Notifications"
         }
-    },
-    "contact": {
-        "title": "Contact Us",
-        "description": "If you have any questions about MOBA or want to participate, please contact us anytime",
-        "form": {
-            "title": "Send us a message",
-            "name": "Name",
-            "email": "Email",
-            "subject": "Subject",
-            "message": "Message",
-            "send": "Send Message",
-            "successMessage": "Message sent successfully!"
-        },
-        "contactMethods": {
-            "email": {
-                "title": "Email",
-                "value": "make.ocean.blue.again.project@gmail.com",
-                "description": "General inquiries and information requests"
-            },
-            "phone": {
-                "title": "Phone",
-                "value": "010-8947-1464",
-                "description": "Monday to Friday, 9 AM - 6 PM"
-            },
-            "website": {
-                "title": "Website",
-                "value": "www.moba-project.org",
-                "description": "Official website (in progress)"
-            },
-            "kakao": {
-                "title": "KakaoTalk",
-                "value": "@MOBA",
-                "description": "Real-time consultation and inquiries"
-            }
-        },
-        "info": {
-            "title": "Contact Information",
-            "email": "Email",
-            "phone": "Phone",
-            "address": "Address"
-        },
-        "faq": {
-            "title": "Frequently Asked Questions",
-            "subtitle": "Common questions about MOBA",
-            "questions": {
-                "membership": {
-                    "question": "Can I start without certification?",
-                    "answer": "Yes. We support international certification after training."
-                },
-                "activities": {
-                    "question": "How is safety guaranteed?",
-                    "answer": "We apply instructor guidance, buddy diving, checklists, and professional insurance."
-                },
-                "corporate": {
-                    "question": "What depth do you work at?",
-                    "answer": "Usually 2-10m range."
-                },
-                "funding": {
-                    "question": "Where is data recorded?",
-                    "answer": "Uploaded to external DBs like Dive Against Debris®."
-                },
-                "diving": {
-                    "question": "Is it connected to welfare?",
-                    "answer": "Experience leisure and volunteer work through certification."
-                },
-                "waste": {
-                    "question": "How is collected waste processed?",
-                    "answer": "Legal processing and recycling through cooperation with local authorities and specialized institutions."
-                },
-                "visualization": {
-                    "question": "Is the visualization project mandatory?",
-                    "answer": "It's optional. An effective way to expand environmental performance into social value."
-                }
-            }
-        },
-        "cta": {
-            "title": "Contact Us",
-            "subtitle": "Learn More"
-        }
-    },
-    "howItWorks": {
-        "title": "How It Works",
-        "subtitle": "First we train and certify divers.\nThen Underwater Cleanup → Data Verification → ESG Impact repeats every quarter (4× a year).",
-        "roles": {
-            "eyebrow": "WHO DOES WHAT",
-            "title": "One outcome, built by three parties together",
-            "lead": "The verifiable, quantitative ESG results of a single cycle are completed when all three parties fulfill their responsibilities.",
-            "items": [
-                {
-                    "who": "Business",
-                    "role": "Resources · governance · receiving results",
-                    "desc": "Responsible for employee participation, budget, and insurance, and receives the results as an ESG committee agenda item."
-                },
-                {
-                    "who": "Instructor",
-                    "role": "Field lead · safety · data quality",
-                    "desc": "Manages safety through professional guidance and guarantees the accuracy of collection data."
-                },
-                {
-                    "who": "Diver",
-                    "role": "Execution · citizen science data",
-                    "desc": "Enters the ocean to collect debris and records items, weight, and GPS."
-                }
-            ]
-        },
-        "verify": {
-            "title": "Underwater survey records",
-            "desc": "We submit underwater survey records to Dive Against Debris®, a citizen science program run by the PADI AWARE Foundation."
-        }
-    },
-    "impact": {
-        "title": "Impact",
-        "subtitle": "Proven with data, not words.\nFrom the Pohang field study to international standards mapping.",
-        "standardsNote": "A single data collection addresses six international frameworks at once."
-    },
-    "join": {
-        "title": "Get Involved",
-        "subtitle": "Choose your place. Businesses, instructors, and divers each reclaim the ocean in their own way.",
-        "lanes": {
-            "eyebrow": "CHOOSE YOUR LANE",
-            "items": [
-                {
-                    "tag": "FOR BUSINESS",
-                    "title": "Business partners",
-                    "desc": "Verifiable ESG results and employee benefits at the same time. Instead of a public price list, start with a proposal tailored to your company.",
-                    "cta": "Get in touch · Request a Proposal",
-                    "to": "/join/business"
-                },
-                {
-                    "tag": "FOR INSTRUCTORS",
-                    "title": "Diving instructors",
-                    "desc": "Participate as an expert responsible for leading activities, managing safety, and issuing certifications. Lead compensation, insurance, and regular update training provided.",
-                    "cta": "Join as an instructor",
-                    "to": "/contact"
-                },
-                {
-                    "tag": "FOR DIVERS",
-                    "title": "Individual divers",
-                    "desc": "Participate in regular activities as an internationally certified diver or a new trainee. Activity priority, training discounts, and a points program.",
-                    "cta": "Join as a diver",
-                    "to": "/contact"
-                }
-            ]
-        },
-        "benefitsTitle": "Benefits you receive when you participate"
-    },
-    "business": {
-        "eyebrow": "FOR BUSINESS",
-        "title": "Prove your corporate ESG in the ocean",
-        "subtitle": "With the same budget, verifiable ESG results and lifelong employee assets at the same time.\nStart with a 60-minute kickoff meeting.",
-        "cta": {
-            "eyebrow": "NEXT STEP",
-            "title": "Request a proposal",
-            "subtitle": "We'll send you a tailored proposal with an operating plan and quote suited to your company. Recruiting 2 pilot companies on a first-come, first-served basis.",
-            "button": "Request a Proposal · Get in touch"
-        },
-        "membershipNote": "The core structure is maintaining 10 employees with active certifications. We'll provide an exact quote in the proposal."
     }
 }

@@ -1,65 +1,124 @@
 <!doctype html>
 <html lang="ko">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
-    
+    <script>
+      (() => {
+        let language = new URLSearchParams(location.search).get('lang');
+        if (!language) {
+          try { language = localStorage.getItem('i18nextLng'); } catch { /* Storage may be disabled. */ }
+        }
+        const locale = language?.split('-')[0];
+        const active = ['en', 'ja', 'zh'].includes(locale) ? locale : 'ko';
+        const font = document.createElement('link');
+        font.rel = 'preload';
+        font.as = 'font';
+        font.type = 'font/woff2';
+        font.crossOrigin = 'anonymous';
+        font.href = '/fonts/shore-' + active + '.woff2';
+        document.head.append(font);
+      })();
+    </script>
+
     <!-- Favicon 설정 (투명 배경) -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16-transparent.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32-transparent.png" />
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicons/favicon-48x48-transparent.png" />
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicons/favicon-64x64-transparent.png" />
-    <link rel="icon" type="image/png" sizes="96x96" href="/favicons/favicon-96x96-transparent.png" />
-    <link rel="icon" type="image/png" sizes="128x128" href="/favicons/favicon-128x128-transparent.png" />
-    
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/favicons/favicon-16x16-transparent.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicons/favicon-32x32-transparent.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="48x48"
+      href="/favicons/favicon-48x48-transparent.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="64x64"
+      href="/favicons/favicon-64x64-transparent.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="/favicons/favicon-96x96-transparent.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="128x128"
+      href="/favicons/favicon-128x128-transparent.png"
+    />
+
     <!-- Apple Touch Icon (투명 배경) -->
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon-transparent.png" />
-    
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/favicons/apple-touch-icon-transparent.png"
+    />
+
     <!-- Android Chrome Icons (투명 배경) -->
-    <link rel="icon" type="image/png" sizes="192x192" href="/favicons/android-chrome-192x192-transparent.png" />
-    <link rel="icon" type="image/png" sizes="512x512" href="/favicons/android-chrome-512x512-transparent.png" />
-    
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/favicons/android-chrome-192x192-transparent.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="512x512"
+      href="/favicons/android-chrome-512x512-transparent.png"
+    />
+
     <!-- Web App Manifest -->
     <link rel="manifest" href="/site.webmanifest" />
-    
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <!-- Google Fonts - 다국어 지원 -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;800;900&family=Noto+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-    <meta name="description" content="MOBA(Make Ocean Blue Again) — 임직원이 국제 다이빙 자격증을 취득해 분기별 수중 정화를 수행하고, 수중 조사 기록을 Dive Against Debris®에 제출하는 기업 ESG 멤버십. 검증 가능한 정량 해양보전 데이터를 만듭니다." />
-    <meta name="keywords" content="MOBA, Make Ocean Blue Again, 기업 ESG, 해양정화, 수중 정화, ESG 멤버십, PADI AWARE, Dive Against Debris, GRI 306, ISO 14001, SDG 14, ESG 공시, 임직원 복지" />
+
+    <meta name="theme-color" content="#103230" />
+    <!-- Static metadata -->
+    <title>바다에서 건져 올린 기록 | MOBA</title>
+    <link rel="canonical" href="https://moba-project.org/?lang=ko" />
     <meta name="author" content="MOBA" />
-
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://moba-project.org/" />
-    <meta property="og:title" content="MOBA — 바다를 다시 푸르게. ESG 성과와 임직원 복지를 동시에." />
-    <meta property="og:description" content="임직원이 국제 다이빙 자격증을 취득해 분기별 수중 정화를 수행하고, 수중 조사 기록을 Dive Against Debris®에 제출하는 기업 ESG 멤버십. 검증 가능한 정량 해양보전 데이터." />
-    <meta property="og:image" content="https://moba-project.org/og-image-v2.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:alt" content="MOBA — 바다를 다시 푸르게. 기업 ESG 해양보전 멤버십" />
     <meta property="og:site_name" content="MOBA" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="description" content="MOBA는 한국에서 임직원이 다이빙을 배워 해마다 같은 해안과 해저를 조사하는 프로그램을 준비하고 있습니다. 기업은 이 기록으로 해양쓰레기의 변화를 보고할 수 있습니다." />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="바다에서 건져 올린 기록 | MOBA" />
+    <meta property="og:description" content="MOBA는 한국에서 임직원이 다이빙을 배워 해마다 같은 해안과 해저를 조사하는 프로그램을 준비하고 있습니다. 기업은 이 기록으로 해양쓰레기의 변화를 보고할 수 있습니다." />
+    <meta property="og:image" content="https://moba-project.org/images/20250920_pohang/shorework.jpg" />
+    <meta property="og:image:alt" content="포항 구룡소에서 해안 수거물을 분류하는 참가자들" />
+    <meta property="og:url" content="https://moba-project.org/share/ko/home.html" />
+    <meta name="twitter:title" content="바다에서 건져 올린 기록 | MOBA" />
+    <meta name="twitter:description" content="MOBA는 한국에서 임직원이 다이빙을 배워 해마다 같은 해안과 해저를 조사하는 프로그램을 준비하고 있습니다. 기업은 이 기록으로 해양쓰레기의 변화를 보고할 수 있습니다." />
+    <meta name="twitter:image" content="https://moba-project.org/images/20250920_pohang/shorework.jpg" />
+    <meta name="twitter:image:alt" content="포항 구룡소에서 해안 수거물을 분류하는 참가자들" />
+    <meta name="twitter:url" content="https://moba-project.org/share/ko/home.html" />
+    <!-- End static metadata -->
+  </head>
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://moba-project.org/" />
-    <meta property="twitter:title" content="MOBA — 바다를 다시 푸르게. ESG 성과와 임직원 복지를 동시에." />
-    <meta property="twitter:description" content="임직원이 국제 다이빙 자격증을 취득해 분기별 수중 정화를 수행하고, 수중 조사 기록을 Dive Against Debris®에 제출하는 기업 ESG 멤버십. 검증 가능한 정량 해양보전 데이터." />
-    <meta property="twitter:image" content="https://moba-project.org/twitter-image-v2.jpg" />
-    <meta property="twitter:image:alt" content="MOBA — 바다를 다시 푸르게. 기업 ESG 해양보전 멤버십" />
-
-    <title>MOBA - Make Ocean Blue Again</title>
-</head>
-
-<body>
+  <body>
     <div id="root"></div>
+    <noscript>
+      <h1>MOBA | Make Ocean Blue Again</h1>
+      <nav>
+        <a lang="ko" href="/share/ko/home.html">한국어</a>
+        <a lang="en" href="/share/en/home.html">English</a>
+        <a lang="ja" href="/share/ja/home.html">日本語</a>
+        <a lang="zh" href="/share/zh/home.html">中文</a>
+      </nav>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
-</body>
-
+  </body>
 </html>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+  <defs>
+    <path id="fish" d="M-9 0Q-2-6 6-1l5-3-1 4 1 4-5-3Q-2 6-9 0Z"/>
+    <linearGradient id="surface" x2=".19" y2=".95">
+      <stop stop-color="#71e0e2"/><stop offset=".7" stop-color="#0286c2"/>
+    </linearGradient>
+    <linearGradient id="depth" x2=".3" y2="1">
+      <stop stop-color="#0778bd"/><stop offset="1" stop-color="#004293"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#surface)" d="M-5 74C102-33 204 198 410 35V340H-5Z"/>
+  <path fill="url(#depth)" d="M-5 212Q40 199 115 177C218 146 270 50 407 91V340H-5Z"/>
+  <g stroke="#e0fcf8" stroke-width=".9" fill="none" opacity=".85">
+      <path d="M-15 81C102 -33 204 198 415 35"/>
+      <path d="M-15 87C102 -25 204 193 415 39"/>
+      <path d="M-15 92C102 -17 204 188 415 44"/>
+      <path d="M-15 98C102 -9 204 183 415 48"/>
+      <path d="M-15 104C102 -1 204 178 415 52"/>
+      <path d="M-15 110C102 7 204 173 415 57"/>
+      <path d="M-15 115C102 15 204 168 415 61"/>
+      <path d="M-15 121C102 23 204 163 415 65"/>
+      <path d="M-15 127C102 31 204 158 415 69"/>
+      <path d="M-15 133C102 39 204 153 415 74"/>
+      <path d="M-15 138C102 47 204 148 415 78"/>
+      <path d="M-15 144C102 55 204 143 415 82"/>
+      <path d="M-15 150C102 63 204 138 415 87"/>
+      <path d="M-15 155C102 71 204 133 415 91"/>
+      <path d="M-15 161C102 79 204 128 415 95"/>
+      <path d="M-15 167C102 88 204 124 415 100"/>
+      <path d="M-15 173C102 96 204 119 415 104"/>
+      <path d="M-15 178C102 104 204 114 415 108"/>
+      <path d="M-15 184C102 112 204 109 415 113"/>
+      <path d="M-15 190C102 120 204 104 415 117"/>
+      <path d="M-15 195C102 128 204 99 415 121"/>
+      <path d="M-15 201C102 136 204 94 415 126"/>
+      <path d="M-15 207C102 144 204 89 415 130"/>
+      <path d="M-15 213C102 152 204 84 415 134"/>
+      <path d="M-15 218C102 160 204 79 415 138"/>
+      <path d="M-15 224C102 168 204 74 415 143"/>
+      <path d="M-15 230C102 176 204 69 415 147"/>
+      <path d="M-15 236C102 184 204 64 415 151"/>
+      <path d="M-15 241C102 192 204 59 415 156"/>
+      <path d="M-15 247C102 200 204 54 415 160"/>
+  </g>
+  <path fill="#013b80" d="M-5 255C121 115 303 327 410 115V340H-5Z"/>
+  <g stroke="#5ce3ed" stroke-width=".8" fill="none" opacity=".75">
+      <path d="M-15 257C121 115 303 327 415 115"/>
+      <path d="M-15 262C121 128 303 314 415 122"/>
+      <path d="M-15 267C121 141 303 302 415 129"/>
+      <path d="M-15 272C121 154 303 289 415 137"/>
+      <path d="M-15 276C121 167 303 276 415 144"/>
+      <path d="M-15 281C121 180 303 263 415 151"/>
+      <path d="M-15 286C121 193 303 251 415 158"/>
+      <path d="M-15 291C121 206 303 238 415 165"/>
+      <path d="M-15 296C121 219 303 225 415 172"/>
+      <path d="M-15 301C121 232 303 213 415 180"/>
+      <path d="M-15 305C121 244 303 200 415 187"/>
+      <path d="M-15 310C121 257 303 187 415 194"/>
+      <path d="M-15 315C121 270 303 174 415 201"/>
+      <path d="M-15 320C121 283 303 162 415 208"/>
+      <path d="M-15 325C121 296 303 149 415 215"/>
+      <path d="M-15 330C121 309 303 136 415 223"/>
+      <path d="M-15 334C121 322 303 123 415 230"/>
+      <path d="M-15 339C121 335 303 111 415 237"/>
+      <path d="M-15 344C121 348 303 98 415 244"/>
+  </g>
+  <g fill="#c4f5fb">
+    <use href="#fish" transform="translate(51 177) scale(.8)"/>
+    <use href="#fish" transform="translate(75 161) scale(.61)"/>
+    <use href="#fish" transform="translate(85 181) scale(.74)"/>
+    <use href="#fish" transform="translate(65 192) scale(.57)"/>
+    <use href="#fish" transform="translate(109 173) scale(.5)"/>
+    <use href="#fish" transform="translate(102 158) scale(.45)"/>
+  </g>
+  <g fill="#f3fffe" transform="translate(233 156) rotate(-14)">
+    <ellipse rx="10" ry="9" cx="41" cy="-1"/>
+    <path d="m42-2 11 2-1 6-7-1ZM31-4l5 3-1 10-10 4-25-2-19-6 2-12 13-1 12 2Z"/>
+    <rect x="-5" y="-17" width="35" height="9" rx="4"/>
+    <path d="M-4-5q4 13-14 13l-23-2-21-13 4-5 20 9 21-2Zm-8 9-31 12-22-4 2-6 17 1 21-11ZM-57-5l-9-7-14-4-17-11 1-4 19 5 21 15Zm-5 18-13-2-27-9 1-6 18 2 20 8ZM26 7q5 8 14 9l20 3-2 4-22-1-20-10Z"/>
+    <path d="M44 7C31 32 4 20 7-10" fill="none" stroke="#f3fffe" stroke-width="2.4"/>
+    <g stroke="#f3fffe" stroke-width="1.5" fill="none"><circle cx="55" cy="-3" r="2.1"/><circle cx="62" cy="-10" r="3.3"/><circle cx="60" cy="-22" r="4.1"/><circle cx="71" cy="-30" r="2.5"/><circle cx="64" cy="-39" r="5"/></g>
+  </g>
+</svg>

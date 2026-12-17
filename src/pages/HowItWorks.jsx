@@ -21,7 +21,6 @@ export default function Activity() {
         <Passage title={ui.submit}>
           <p>{a.routing}</p>
           <p>{a.labels}</p>
-          <p>{a.caveat}</p>
           <p>{a.quality}</p>
         </Passage>
         <Passage title={a.records}>

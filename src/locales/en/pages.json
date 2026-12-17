@@ -94,7 +94,6 @@
         "records": "Recording and review",
         "review": "Under the MOBA Marine Debris Survey and Classification Standard v2.0, each survey ID links counts to photos. A second person checks the record. MOBA keeps source data and photos for five years.",
         "routing": "Shore teams submit records to Ocean Conservancy through Clean Swell. Scuba, freediving and mermaid surveys go to the Dive Against Debris® (DAD) database via the PADI AWARE app. For each dive and area, one leader combines all teams’ records, removes duplicates and submits one report covering seabed debris only.",
-        "caveat": "Acceptance and publication of freediving and mermaid records require PADI AWARE confirmation.",
         "effort": "Log the team size and time. Count items by code. Weigh each material separately and subtract the weight of the bags. Compare shore results by length and seabed results by area in separate series.",
         "basis": "Comparing repeat surveys",
         "units": [
@@ -186,7 +185,7 @@
             "role": "Sort marine debris and write up your observations with MOBA Youth.",
             "title": "Start a field journal on the shore",
             "benefit": "Your log records the date, location, role and team survey ID. Build a portfolio with your classification sheets and observations.",
-            "first": "Students aged 10–18 sort debris on shore and keep a journal of their own observations with a guardian’s consent. Those who meet the age and diving requirements can also survey underwater."
+            "first": "Students aged 10–18 sort debris on shore and keep a journal of their own observations with a guardian’s consent. Youth Divers take part in both shore and underwater surveys."
         }
     },
     "education": {
@@ -217,20 +216,16 @@
     },
     "youth": {
         "title": "Where do you record a bottle cap?",
-        "intro": "A cap found in the sand and one on the seabed belong on different survey sheets. Put them in the same bag and the weight alone can’t tell you where they came from.",
-        "shore": "What you can do on land",
-        "tasks": "Count only items you can safely pick up on shore. Point out sharp or unfamiliar objects to the leader. On land, check the sheets with a teammate for missing units and double counts.",
+        "intro": "A cap found in the sand and one on the seabed belong on different survey sheets. Recording them by place shows where each kind of debris builds up.",
+        "shore": "Work on the shore and on land",
+        "tasks": "On the shore, count the items you collect by type. On land, check the sheets with a teammate for missing units and double counts.",
         "safety": "A guide for guardians",
-        "guardian": "Eligible students aged 12 and up may survey underwater under direct instructor supervision, to a maximum depth of 10 m. Junior Open Water Divers aged 12–14 must buddy with a certified adult diver.",
-        "checks": "The centre checks age, qualifications, health questionnaire and insurance coverage. Guardians should confirm the instructor, buddy, depth limit and backup plan. Students may stop at any time.",
         "portfolio": "Your own field record",
-        "optional": "Optional course completion is recorded separately from survey participation. PADI Mermaid meets the mermaid prerequisite for MOBA ESG theory. The DAD specialty requires PADI Advanced Mermaid for mermaid divers.",
+        "optional": "Optional course completion is recorded separately from survey participation. PADI Mermaids can join the MOBA ESG theory class.",
         "school": "Schools and service records",
-        "service": "In Korea, only public-benefit shore cleanups, sorting and sheet checks announced in advance and supervised by the host can qualify for service hours. Training, time underwater, corporate reporting and work for a business are excluded.",
-        "link": "Korean school record guidance",
-        "course": "The optional DAD scuba course requires an Open Water Diver or Junior Open Water Diver certification. PADI issues the card once the instructor verifies the knowledge assessment, one open water dive, the survey and report, and all other requirements.",
-        "volunteer": "Dates and a host are still pending. A nonprofit or public host registered with 1365, VMS or DOVOL must verify and record the work and hours before students can obtain a certificate from that portal.",
-        "schoolRecord": "Schools decide how many hours to recognise, which may differ from the portal record. Since Korea’s 2024 admissions cycle, universities receive only school-planned service records. Individually arranged activities are excluded even if recorded by the school.",
+        "service": "Public-benefit shore cleanups, debris sorting and survey sheet checks that a host announces and supervises on site can count as volunteer service.",
+        "course": "Open Water Divers and Junior Open Water Divers can take the optional DAD scuba course. PADI issues the card once the instructor verifies the knowledge assessment, one open water dive, the survey and report, and all other requirements.",
+        "volunteer": "When a nonprofit or public host registered with 1365, VMS or DOVOL verifies and records the work and hours, students can obtain a certificate from that portal.",
         "example": "Illustrative journal entry",
         "log": [
             [
@@ -247,24 +242,23 @@
             ],
             [
                 "Status",
-                "Under review"
+                "Submitted"
             ]
         ],
         "application": "An application could say, “I found the same bag number on two sheets and corrected the total. I suggested marking each bag after weighing it so we wouldn’t count it twice.”",
-        "evidence": "The log includes a redacted receipt or review status. Map links appear only for published surveys. This log is separate from a course card or service certificate. Universities decide on credit. Individual recognition by PADI AWARE is unconfirmed.",
+        "evidence": "The log includes a redacted receipt or review status. Published surveys include a map link. This log is separate from a course card or service certificate. Universities decide on credit.",
         "courseTitle": "What the DAD card requires",
-        "teaser": "With a guardian’s consent, students aged 10–18 sort debris on shore and keep a field journal. Ages 10–11 take part on land only.",
-        "landOnly": "At ages 10–11, even certified divers may only attend classes, survey the shore and check data. These activities alone cannot earn a Dive Against Debris® (DAD) card.",
+        "teaser": "With a guardian’s consent, students aged 10–18 sort debris on shore and keep a field journal.",
         "credit": {
             "title": "Credit for PADI courses at schools and universities abroad",
             "intro": [
                 "This is for students who will study at a school or university outside Korea. Education institutions and national education councils in several countries recommend PADI courses for college credit, occupational certificates or educational funding.",
-                "PADI’s list includes no Korean system. These routes do not cover Korean admissions or Korean credit, and the receiving school or university decides whether to accept them."
+                "The receiving school or university decides on recognition."
             ],
             "regions": [
                 {
                     "name": "United States",
-                    "text": "The American Council on Education (ACE) is the main coordinating body for higher education institutions across the US. Its College Credit Recommendation Service has recommended college credit for up to 31 PADI courses and the Emergency First Response Instructor course. Recommendations can change, so check your course in the ACE National Guide when you certify. An information sheet and the College Transcript Request form are available as a PDF, and PADI Americas answers questions.",
+                    "text": "The American Council on Education (ACE) is the main coordinating body for higher education institutions across the US. Its College Credit Recommendation Service has recommended college credit for up to 31 PADI courses and the Emergency First Response Instructor course. Check the current recommendation for your course in the ACE National Guide when you certify. An information sheet and the College Transcript Request form are available as a PDF, and PADI Americas answers questions.",
                     "links": [
                         [
                             "ACE National Guide",
@@ -315,7 +309,7 @@
                 },
                 {
                     "name": "Japan",
-                    "text": "To teach diving in Japanese schools such as universities and vocational schools, instructors complete general and specialised coursework and tests to be authorised by the Japan Sport Association (JSPO, formerly JASA), under the Ministry of Education, Culture, Sports, Science and Technology. PADI Open Water Scuba Instructors are exempt from the specialised course and test and need only the general course and the certification test. This concerns instructor authorisation, not student credit.",
+                    "text": "To teach diving in Japanese schools such as universities and vocational schools, instructors complete general and specialised coursework and tests to be authorised by the Japan Sport Association (JSPO, formerly JASA), under the Ministry of Education, Culture, Sports, Science and Technology. PADI Open Water Scuba Instructors are exempt from the specialised course and test and need only the general course and the certification test. This information is for instructors who want to teach diving in Japanese schools.",
                     "links": [
                         [
                             "Japan Sport Association website",

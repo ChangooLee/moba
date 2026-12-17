@@ -159,7 +159,6 @@ export function RouteNote() {
       <summary>{ui.submit}</summary>
       <p>{activity.routing}</p>
       <p>{activity.labels}</p>
-      <p>{activity.caveat}</p>
       <p>{activity.quality}</p>
     </details>
   );

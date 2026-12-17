@@ -25,9 +25,6 @@ export default function Youth() {
         </div>
       </PhotoLead>
       <Passage id="guardians" title={y.safety}>
-        <p>{y.landOnly}</p>
-        <p>{y.guardian}</p>
-        <p>{y.checks}</p>
         <div className="credit" id="college-credit">
           <h3>{y.credit.title}</h3>
           {y.credit.intro.map((text) => (
@@ -83,13 +80,6 @@ export default function Youth() {
       <Passage title={y.school}>
         <p>{y.service}</p>
         <p>{y.volunteer}</p>
-        <p>{y.schoolRecord}</p>
-        <a
-          className="under"
-          href="https://star.moe.go.kr/web/contents/m30103.do?id=110256&amp;schM=view"
-        >
-          {y.link}
-        </a>
       </Passage>
     </>
   );

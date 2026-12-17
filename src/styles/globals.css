@@ -970,3 +970,8 @@ address {
     margin-top: 4px;
   }
 }
+.credit:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}

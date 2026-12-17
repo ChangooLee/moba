@@ -26,7 +26,6 @@ export default function Youth() {
       </PhotoLead>
       <Passage id="guardians" title={y.safety}>
         <div className="credit" id="college-credit">
-          <h3>{y.credit.title}</h3>
           {y.credit.intro.map((text) => (
             <p key={text}>{text}</p>
           ))}

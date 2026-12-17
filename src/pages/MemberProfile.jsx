@@ -118,7 +118,7 @@ function Student({ item }) {
     <>
       <section className="frame site-visit guardian-note">
         <div>
-          <h2>{youth.safety}</h2>
+          <h2>{ui.first}</h2>
           <p>{item.first}</p>
           <Link className="under" to="/youth#guardians">
             {ui.students}

@@ -254,7 +254,94 @@
         "evidence": "記録には個人情報を伏せた受付控えまたは審査状況を添えます。地図へのリンクは公開された調査だけに付きます。講習の認定カードやボランティア証明書とは別の記録です。単位認定は大学が判断し、PADI AWAREによる個人の貢献認定は未確認です。",
         "courseTitle": "DAD認定カードの取得要件",
         "teaser": "保護者の同意を得た10〜18歳の生徒が海岸でごみを分別し、観察日誌をつけます。10〜11歳は陸上活動のみです。",
-        "landOnly": "10〜11歳はダイビング資格があっても、学科、海岸調査、データ整理に限ります。これだけではダイブ・アゲインスト・デブリ（Dive Against Debris®、DAD）の認定カードは取得できません。"
+        "landOnly": "10〜11歳はダイビング資格があっても、学科、海岸調査、データ整理に限ります。これだけではダイブ・アゲインスト・デブリ（Dive Against Debris®、DAD）の認定カードは取得できません。",
+        "credit": {
+            "title": "海外の学校・大学でのPADIコース単位",
+            "intro": [
+                "海外の学校や大学で学ぶ、または進学する生徒のための情報です。いくつかの国の教育機関や国の教育評議会が、PADIコースを大学の単位、職業資格、教育資金の対象として推奨しています。",
+                "PADIの一覧に韓国の制度はありません。韓国の入試や韓国での単位には該当せず、認めるかどうかは受け入れる海外の学校や大学が決めます。"
+            ],
+            "regions": [
+                {
+                    "name": "アメリカ",
+                    "text": "米国教育協議会（American Council on Education、ACE）は、米国全土の高等教育機関をつなぐ中心的な団体です。ACEの単位推薦サービス（College Credit Recommendation Service）は、最大31のPADIコースとEFRインストラクター（Emergency First Response Instructor）コースに大学単位を推薦しています。推薦内容は変わることがあるため、認定を受ける時点でACE National Guideで該当コースを確認してください。案内資料と大学成績証明の申請書（College Transcript Request）はPDFで入手でき、問い合わせはPADI Americasが受け付けます。",
+                    "links": [
+                        [
+                            "ACE National Guide",
+                            "https://www.acenet.edu/National-Guide/Pages/default.aspx?k=padi%20AND%20"
+                        ],
+                        [
+                            "案内資料と成績証明の申請書（PDF）",
+                            "https://padi.widen.net/content/dixcrzdci1/original/10313_ACE_College_Transcript_Form_v302.pdf"
+                        ],
+                        [
+                            "training@padi.com",
+                            "mailto:training@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "オーストラリア",
+                    "text": "PADIの登録訓練機関（Registered Training Organisation、RTO）で国家認定訓練（Nationally Recognised Training）を修了すると、いくつかのPADIコースが認められる場合があります。タスマニア州と西オーストラリア州でPADIコースを修了した10〜12年生は、州の修了資格（Certificate of Education）に反映される場合があります。詳細はPADIの案内（PDF）にあり、問い合わせはPADI Asia Pacificが受け付けます。",
+                    "links": [
+                        [
+                            "オーストラリアでの認定案内（PDF）",
+                            "https://padi.widen.net/content/5etvgml21q/original/NRT%20and%20Certs%20of%20Edu%20in%20ASTL%20-%20Nov%202024.pdf"
+                        ],
+                        [
+                            "rto@padi.com",
+                            "mailto:rto@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "カナダ",
+                    "text": "ブリティッシュコロンビア州教育省は、産業・職業コースの外部資格プログラム（External Credentials Program）で、PADIオープン・ウォーター・ダイバーに2単位、アドバンスド・オープン・ウォーター・ダイバーに4単位、レスキュー・ダイバーに4単位の学校単位を認めています。10〜12年生はPADI認定カードを学校の事務室に提示して申請します。カナダのダイバーは、上記の米国ACE単位推薦サービスでも単位を得られます。",
+                    "links": []
+                },
+                {
+                    "name": "ヨーロッパ・中東・アフリカ",
+                    "text": "英国政府のデータポータルにある学習目標参照サービス（Learning Aim Reference Service）で「PADI」を検索すると、学習目標や資格として登録されたPADIコースとEFR（Emergency First Response）コースを確認できます。ヨーロッパでは、学校や軍が独自の既修得学習の認定（recognition of prior learning）に基づいてPADIコースに単位を与えることがあります。単位の累積と移行の条件は、在籍する学校や所属部隊に確認してください。詳しくは下記のアドレスへお問い合わせください。",
+                    "links": [
+                        [
+                            "Learning Aim Reference Service",
+                            "https://data.gov.uk/dataset/6f979630-d806-4641-9a89-acf1d3b66a31/learning-aim-reference-service"
+                        ],
+                        [
+                            "training.emea@padi.com",
+                            "mailto:training.emea@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "日本",
+                    "text": "日本の大学や専門学校などでダイビングを指導するには、文部科学省所管の日本スポーツ協会（JSPO、旧JASA）の共通科目と専門科目の講習・試験を経て認定を受けます。PADIオープンウォーター・スクーバ・インストラクターは専門科目の講習と試験が免除され、共通科目と検定試験だけで認定を受けられます。生徒の単位ではなく、指導者の資格に関する内容です。",
+                    "links": [
+                        [
+                            "日本スポーツ協会のウェブサイト",
+                            "http://www.japan-sports.or.jp/"
+                        ]
+                    ]
+                },
+                {
+                    "name": "ニュージーランド",
+                    "text": "ニュージーランド資格庁（New Zealand Qualifications Authority、NZQA）は、国が認めるコースの認定と承認を担います。PADIオープン・ウォーター・ダイバー、アドバンスド・オープン・ウォーター・ダイバー、レスキュー・ダイバーの各コースは、National Certificate of Diving: Foundational Skillsに反映されます。PADIのプロレベルのトレーニングも、国の資格証書やディプロマの単位として認められます。詳細はPADIの案内（PDF）にあり、問い合わせはPADI Asia Pacificが受け付けます。",
+                    "links": [
+                        [
+                            "ニュージーランドでの認定案内（PDF）",
+                            "https://padi.widen.net/content/qlma7dus7k/original/2.5.21.3%20-%20recognition%20of%20padi%20and%20efr%20courses%20in%20new%20zealand%202014.pdf"
+                        ],
+                        [
+                            "training@padi.com.au",
+                            "mailto:training@padi.com.au"
+                        ]
+                    ]
+                }
+            ],
+            "source": "2026年12月17日にPADIのCollege Creditページで確認した内容です。コースと単位は各機関の最新の案内に従います。",
+            "sourceLink": "PADI College Creditページ",
+            "sourceHref": "https://www.padi.com/us/en/college-credit"
+        }
     },
     "esg": {
         "title": "海から始まる\n四半期ESGレポート",

@@ -254,7 +254,94 @@
         "evidence": "日志附有隐去个人信息的提交回执或审核状态。只有已公开的调查才附地图链接。日志与课程认证卡、志愿服务证明各自独立。学分由大学决定，PADI AWARE 是否单独认可个人贡献尚未确认。",
         "courseTitle": "DAD 认证卡的结业要求",
         "teaser": "10至18岁学生经监护人同意后，可在海岸分类垃圾并撰写观察日志。10至11岁仅参加陆上活动。",
-        "landOnly": "10至11岁即使持有潜水证，也只能参加理论课、海岸调查和数据整理。仅凭这些活动无法取得 Dive Against Debris®（DAD）认证卡。"
+        "landOnly": "10至11岁即使持有潜水证，也只能参加理论课、海岸调查和数据整理。仅凭这些活动无法取得 Dive Against Debris®（DAD）认证卡。",
+        "credit": {
+            "title": "海外学校和大学的 PADI 课程学分",
+            "intro": [
+                "本信息面向将在海外学校或大学就读或升学的学生。多个国家的教育机构和国家教育委员会推荐将 PADI 课程用于大学学分、职业证书或教育资助。",
+                "PADI 列出的制度中没有韩国。这些途径不涉及韩国的升学或韩国的学分，是否认可由接收学生的海外学校或大学决定。"
+            ],
+            "regions": [
+                {
+                    "name": "美国",
+                    "text": "美国教育理事会（American Council on Education，ACE）是协调美国各地高等教育机构的主要机构。ACE 的学分推荐服务（College Credit Recommendation Service）已为最多 31 门 PADI 课程和 EFR 教练（Emergency First Response Instructor）课程推荐大学学分。推荐内容可能变化，请在取得认证时到 ACE National Guide 确认相应课程。说明资料和大学成绩单申请表（College Transcript Request）可下载 PDF，咨询由 PADI Americas 受理。",
+                    "links": [
+                        [
+                            "ACE National Guide",
+                            "https://www.acenet.edu/National-Guide/Pages/default.aspx?k=padi%20AND%20"
+                        ],
+                        [
+                            "说明资料和成绩单申请表（PDF）",
+                            "https://padi.widen.net/content/dixcrzdci1/original/10313_ACE_College_Transcript_Form_v302.pdf"
+                        ],
+                        [
+                            "training@padi.com",
+                            "mailto:training@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "澳大利亚",
+                    "text": "在 PADI 的注册培训机构（Registered Training Organisation，RTO）完成国家认可培训（Nationally Recognised Training）后，多门 PADI 课程可获得认可。在塔斯马尼亚州和西澳大利亚州完成 PADI 课程的 10 至 12 年级学生，可在州教育证书（Certificate of Education）中获得认可。详情见 PADI 说明（PDF），咨询由 PADI Asia Pacific 受理。",
+                    "links": [
+                        [
+                            "澳大利亚认可说明（PDF）",
+                            "https://padi.widen.net/content/5etvgml21q/original/NRT%20and%20Certs%20of%20Edu%20in%20ASTL%20-%20Nov%202024.pdf"
+                        ],
+                        [
+                            "rto@padi.com",
+                            "mailto:rto@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "加拿大",
+                    "text": "不列颠哥伦比亚省教育部通过工业与职业课程外部证书项目（External Credentials Program）批准以下 PADI 课程计入学校学分：开放水域潜水员 2 学分、进阶开放水域潜水员 4 学分、救援潜水员 4 学分。10 至 12 年级学生向学校行政办公室出示 PADI 证书卡即可申请。加拿大的潜水员也可通过上文的美国 ACE 学分推荐服务获得学分。",
+                    "links": []
+                },
+                {
+                    "name": "欧洲、中东和非洲",
+                    "text": "在英国政府数据门户的学习目标参考服务（Learning Aim Reference Service）中搜索“PADI”，可以查看已登记为学习目标和资格的 PADI 课程与 EFR（Emergency First Response）课程。在欧洲，学校或军队可根据自身对先前学习的认可（recognition of prior learning）为 PADI 课程授予学分。学分累积和转移的条件请向所在学校或所属部队确认。如需了解更多，请写信至下方地址。",
+                    "links": [
+                        [
+                            "Learning Aim Reference Service",
+                            "https://data.gov.uk/dataset/6f979630-d806-4641-9a89-acf1d3b66a31/learning-aim-reference-service"
+                        ],
+                        [
+                            "training.emea@padi.com",
+                            "mailto:training.emea@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "日本",
+                    "text": "在日本的大学、专门学校等学校教授潜水，需要修完文部科学省主管的日本体育协会（JSPO，原 JASA）的通用科目和专业科目课程并通过考试，取得认定。PADI 开放水域水肺教练免修专业科目课程和考试，只需完成通用科目和认定考试。此项涉及教练资格，而非学生学分。",
+                    "links": [
+                        [
+                            "日本体育协会网站",
+                            "http://www.japan-sports.or.jp/"
+                        ]
+                    ]
+                },
+                {
+                    "name": "新西兰",
+                    "text": "新西兰学历评估局（New Zealand Qualifications Authority，NZQA）负责国家认可课程的认证和批准。PADI 开放水域潜水员、进阶开放水域潜水员和救援潜水员课程都计入 National Certificate of Diving: Foundational Skills。PADI 专业级培训也可计入国家证书或文凭的学分。详情见 PADI 说明（PDF），咨询由 PADI Asia Pacific 受理。",
+                    "links": [
+                        [
+                            "新西兰认可说明（PDF）",
+                            "https://padi.widen.net/content/qlma7dus7k/original/2.5.21.3%20-%20recognition%20of%20padi%20and%20efr%20courses%20in%20new%20zealand%202014.pdf"
+                        ],
+                        [
+                            "training@padi.com.au",
+                            "mailto:training@padi.com.au"
+                        ]
+                    ]
+                }
+            ],
+            "source": "以上内容于 2026 年 12 月 17 日在 PADI College Credit 页面确认。课程和学分以各机构的最新说明为准。",
+            "sourceLink": "PADI College Credit 页面",
+            "sourceHref": "https://www.padi.com/us/en/college-credit"
+        }
     },
     "esg": {
         "title": "源自海洋调查的\n季度 ESG 报告",

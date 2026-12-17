@@ -28,6 +28,37 @@ export default function Youth() {
         <p>{y.landOnly}</p>
         <p>{y.guardian}</p>
         <p>{y.checks}</p>
+        <div className="credit" id="college-credit">
+          <h3>{y.credit.title}</h3>
+          {y.credit.intro.map((text) => (
+            <p key={text}>{text}</p>
+          ))}
+          <dl className="field-notes">
+            {y.credit.regions.map(({ name, text, links }) => (
+              <div key={name}>
+                <dt>{name}</dt>
+                <dd>
+                  <p>{text}</p>
+                  {links.length > 0 && (
+                    <p className="credit-links">
+                      {links.map(([label, href]) => (
+                        <a key={href} className="under" href={href}>
+                          {label}
+                        </a>
+                      ))}
+                    </p>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p className="credit-source">
+            {y.credit.source}{' '}
+            <a className="under" href={y.credit.sourceHref}>
+              {y.credit.sourceLink}
+            </a>
+          </p>
+        </div>
       </Passage>
       <Passage title={y.title}>
         <p>{y.intro}</p>

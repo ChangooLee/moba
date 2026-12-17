@@ -254,7 +254,94 @@
         "evidence": "The log includes a redacted receipt or review status. Map links appear only for published surveys. This log is separate from a course card or service certificate. Universities decide on credit. Individual recognition by PADI AWARE is unconfirmed.",
         "courseTitle": "What the DAD card requires",
         "teaser": "With a guardian’s consent, students aged 10–18 sort debris on shore and keep a field journal. Ages 10–11 take part on land only.",
-        "landOnly": "At ages 10–11, even certified divers may only attend classes, survey the shore and check data. These activities alone cannot earn a Dive Against Debris® (DAD) card."
+        "landOnly": "At ages 10–11, even certified divers may only attend classes, survey the shore and check data. These activities alone cannot earn a Dive Against Debris® (DAD) card.",
+        "credit": {
+            "title": "Credit for PADI courses at schools and universities abroad",
+            "intro": [
+                "This is for students who will study at a school or university outside Korea. Education institutions and national education councils in several countries recommend PADI courses for college credit, occupational certificates or educational funding.",
+                "PADI’s list includes no Korean system. These routes do not cover Korean admissions or Korean credit, and the receiving school or university decides whether to accept them."
+            ],
+            "regions": [
+                {
+                    "name": "United States",
+                    "text": "The American Council on Education (ACE) is the main coordinating body for higher education institutions across the US. Its College Credit Recommendation Service has recommended college credit for up to 31 PADI courses and the Emergency First Response Instructor course. Recommendations can change, so check your course in the ACE National Guide when you certify. An information sheet and the College Transcript Request form are available as a PDF, and PADI Americas answers questions.",
+                    "links": [
+                        [
+                            "ACE National Guide",
+                            "https://www.acenet.edu/National-Guide/Pages/default.aspx?k=padi%20AND%20"
+                        ],
+                        [
+                            "Information sheet and transcript request (PDF)",
+                            "https://padi.widen.net/content/dixcrzdci1/original/10313_ACE_College_Transcript_Form_v302.pdf"
+                        ],
+                        [
+                            "training@padi.com",
+                            "mailto:training@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "Australia",
+                    "text": "Divers who complete Nationally Recognised Training through PADI’s Registered Training Organisation (RTO) may receive recognition for several PADI courses. Students in Years 10, 11 and 12 who complete a PADI course in Tasmania or Western Australia may receive recognition towards their Certificate of Education. PADI’s guide (PDF) has the details, and PADI Asia Pacific answers questions.",
+                    "links": [
+                        [
+                            "Recognition in Australia (PDF)",
+                            "https://padi.widen.net/content/5etvgml21q/original/NRT%20and%20Certs%20of%20Edu%20in%20ASTL%20-%20Nov%202024.pdf"
+                        ],
+                        [
+                            "rto@padi.com",
+                            "mailto:rto@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "Canada",
+                    "text": "Through its External Credentials Program for Industrial and Occupational Courses, the British Columbia Ministry of Education has approved school credit for PADI Open Water Diver (2 credits), Advanced Open Water Diver (4 credits) and Rescue Diver (4 credits). Students in grades 10 to 12 apply by showing their PADI certification card to the school administration. Divers in Canada may also receive credit through the ACE College Credit Recommendation Service described above.",
+                    "links": []
+                },
+                {
+                    "name": "Europe, Middle East and Africa",
+                    "text": "Search for “PADI” in the UK government’s Learning Aim Reference Service to see PADI and Emergency First Response courses listed as recognised learning aims and qualifications. In Europe, a school or the military may award credit for PADI courses based on its own recognition of prior learning. Ask your school or military unit about credit accumulation and transfer. For more information, write to the address below.",
+                    "links": [
+                        [
+                            "Learning Aim Reference Service",
+                            "https://data.gov.uk/dataset/6f979630-d806-4641-9a89-acf1d3b66a31/learning-aim-reference-service"
+                        ],
+                        [
+                            "training.emea@padi.com",
+                            "mailto:training.emea@padi.com"
+                        ]
+                    ]
+                },
+                {
+                    "name": "Japan",
+                    "text": "To teach diving in Japanese schools such as universities and vocational schools, instructors complete general and specialised coursework and tests to be authorised by the Japan Sport Association (JSPO, formerly JASA), under the Ministry of Education, Culture, Sports, Science and Technology. PADI Open Water Scuba Instructors are exempt from the specialised course and test and need only the general course and the certification test. This concerns instructor authorisation, not student credit.",
+                    "links": [
+                        [
+                            "Japan Sport Association website",
+                            "http://www.japan-sports.or.jp/"
+                        ]
+                    ]
+                },
+                {
+                    "name": "New Zealand",
+                    "text": "The New Zealand Qualifications Authority (NZQA) accredits and approves nationally recognised courses. PADI Open Water Diver, Advanced Open Water Diver and Rescue Diver all count toward the National Certificate of Diving: Foundational Skills. PADI professional-level training also credits toward a national certificate or diploma. PADI’s guide (PDF) has the details, and PADI Asia Pacific answers questions.",
+                    "links": [
+                        [
+                            "Recognition in New Zealand (PDF)",
+                            "https://padi.widen.net/content/qlma7dus7k/original/2.5.21.3%20-%20recognition%20of%20padi%20and%20efr%20courses%20in%20new%20zealand%202014.pdf"
+                        ],
+                        [
+                            "training@padi.com.au",
+                            "mailto:training@padi.com.au"
+                        ]
+                    ]
+                }
+            ],
+            "source": "Checked on PADI’s College Credit page on 17 December 2026. Courses and credits follow each body’s current guidance.",
+            "sourceLink": "PADI College Credit page",
+            "sourceHref": "https://www.padi.com/us/en/college-credit"
+        }
     },
     "esg": {
         "title": "Quarterly ESG reports from the field",

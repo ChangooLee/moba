@@ -4,8 +4,8 @@
         "read": "Read the Pohang story",
         "place": "Pohang, Korea",
         "field": "On a shore strewn with nets and line",
-        "story": "When the weather ruled out diving, volunteers walked the shore at Guryongso. Fishing debris such as line and discarded nets accounted for about 70% of what they collected.",
-        "credit": "MOBA took part in the 2025 joint shoreline cleanup in Pohang. The 52 participants and about 3,100 litres of debris are totals for the entire event, separate from the proposed corporate programme.",
+        "story": "When the weather turned, volunteers switched to a shore cleanup at Guryongso. Fishing debris such as line and discarded nets accounted for about 70% of what they collected.",
+        "credit": "MOBA took part in the 2025 joint shoreline cleanup in Pohang. The 52 participants and about 3,100 litres of debris are totals for the entire event.",
         "quarterly": "From field notes to quarterly reports",
         "summary": "Each survey ID connects field photos to item counts and weights. The quarterly report shows where the evidence fits within the GRI Standards. The activities shown for each quarter are examples.",
         "people": "Find your role at MOBA",
@@ -21,7 +21,7 @@
         },
         "mission": "MOBA plans to train employees in Korea to dive and survey the same stretches of coast and seabed each year. Their employers could then report how marine debris changes over time.",
         "launch": "A corporate survey programme is planned for Korea in 2027.",
-        "training": "Each company would support training for 10 employees a year, six on the PADI Freediver course and four on the PADI Open Water Diver course. Certification depends on meeting the course requirements."
+        "training": "Each company would support training for 10 employees a year, six on the PADI Freediver course and four on the PADI Open Water Diver course. Trainees who complete the course requirements earn certification."
     },
     "photos": {
         "shorework": "Volunteers sort debris collected on the shore at Guryongso, Pohang",
@@ -70,10 +70,10 @@
     "about": {
         "title": "Why we return to the same stretch of sea",
         "intro": "MOBA (Make Ocean Blue Again) is preparing an annual programme for companies in Korea, planned for 2027. Employees would learn to dive and survey marine debris, giving their employers evidence for ESG reports.",
-        "why": "You can’t survey last year’s sea today",
-        "reason": "A bag of litter tells us little about change. To find out what changed, teams would return in the same month, cover the same area and compare items per unit of seabed or length of shore. The first survey sets a baseline.",
+        "why": "Today’s survey is next year’s baseline",
+        "reason": "To find out what changed, teams would return in the same month, cover the same area and compare items per unit of seabed or length of shore. The first survey sets a baseline.",
         "team": "Who looks after the records",
-        "teamText": "MOBA’s three founders are diving instructors. They divide responsibility for field training, survey design and statistics, and marine life observations. Local centres and instructors check the sites and safety conditions together.",
+        "teamText": "MOBA’s three founders are diving instructors. They divide responsibility for field training, survey design and statistics, and marine life observations. Local centres and instructors choose the sites together.",
         "film": "A sea turtle and a ray near a reef in Egypt illustrate the kinds of observations a dive team can record.",
         "future": "Where the programme could grow",
         "regions": [
@@ -82,15 +82,15 @@
             "Southeast Asia",
             "Europe and the Americas"
         ],
-        "condition": "Expansion depends on finding local partner centers and instructors who can return to the same sites. Teams would use comparable underwater measures and document local shoreline methods and coverage."
+        "condition": "MOBA plans to expand with local partner centres and instructors who return to the same sites. Teams would use comparable underwater measures and document local shoreline methods and coverage."
     },
     "activity": {
         "title": "Revisiting the shore and seabed",
         "intro": "MOBA plans to bring member companies together for underwater and shoreline surveys. Depending on the size of the programme, MOBA will organise several to dozens of joint surveys each year. GPS coordinates let teams return to the same place in the same month next year.",
         "coast": "Shoreline surveys",
-        "coastText": "Divide a fixed 100 m reach into 5 m sections and select four at random. Multiply the count and net weight from the 20 m sample by five to express each per 100 m. Debris outside the sample goes only into the handover total.",
+        "coastText": "Divide a fixed 100 m reach into 5 m sections and select four at random. Multiply the count and net weight from the 20 m sample by five to express each per 100 m. Debris collected outside the sample is recorded in the handover total.",
         "dive": "Underwater surveys",
-        "diveText": "Record depth, survey area, seabed type and wildlife caught in fishing gear. If bad weather prevents diving, survey the shore that day and reschedule the dive for the next joint survey. If the dive still cannot go ahead, mark the planned underwater survey at that site as missing. Enter zero only if the survey took place and no debris was found.",
+        "diveText": "Record depth, survey area, seabed type and wildlife caught in fishing gear. When the weather changes, survey the shore that day and run the dive at the next joint survey. Enter zero when a surveyed area has no debris.",
         "records": "Recording and review",
         "review": "Under the MOBA Marine Debris Survey and Classification Standard v2.0, each survey ID links counts to photos. A second person checks the record. MOBA keeps source data and photos for five years.",
         "routing": "Shore teams submit records to Ocean Conservancy through Clean Swell. Scuba, freediving and mermaid surveys go to the Dive Against Debris® (DAD) database via the PADI AWARE app. For each dive and area, one leader combines all teams’ records, removes duplicates and submits one report covering seabed debris only.",
@@ -100,7 +100,7 @@
             "Shore sample, count and net weight per 100 m",
             "Seabed count and net weight per 100 m²"
         ],
-        "quality": "PADI AWARE reviews the quality of survey data submitted to DAD. External assurance of a company’s ESG report is a separate process.",
+        "quality": "PADI AWARE reviews the quality of survey data submitted to DAD.",
         "labels": "In Additional Information, enter “freediver”, “mermaid” or both, as applicable."
     },
     "members": {
@@ -110,11 +110,11 @@
             "name": "Company",
             "role": "The proposed 2027 programme in Korea would help employers support diver training and regular surveys, then use the records in ESG reports.",
             "title": "A field record for your ESG team",
-            "benefit": "The survey ID would link to a summary, photos and original records. Quarterly and year-end reports would compare results with targets and explain gaps and changes at repeat sites.",
+            "benefit": "The survey ID would link to a summary, photos and original records. Quarterly and year-end reports would compare results with targets and show changes at repeat sites.",
             "first": "Have your reporting and training leads agree on indicators and timing. Choose an underwater site and a stretch of coast with a local centre that you can revisit next year.",
             "plan": "Annual training plan per company",
             "certification": "PADI instructors teach to PADI standards. PADI issues the diving certifications once participants meet the course requirements.",
-            "teams": "ESG teams can trace debris density and habitat observations back to field sheets. HR teams can check training hours and qualifications earned. Employees and relatives without a dive certification can take part on shore.",
+            "teams": "ESG teams can trace debris density and habitat observations back to field sheets. HR teams can check training hours and qualifications earned. Employees and relatives can join shore surveys with or without a dive certification, and relatives of any age can join shore plogging.",
             "record": "One survey for two departments"
         },
         "centers": {
@@ -122,7 +122,7 @@
             "role": "Run diver training and regular surveys at a local dive centre.",
             "title": "Choose a site the team can revisit",
             "benefit": "Use MOBA’s survey forms and Marine Debris Survey and Classification Standard v2.0 to compare recovery figures across sites in the same units.",
-            "first": "Check site access, equipment, insurance coverage and the emergency plan with the instructor. Suggest dates that fit local conditions.",
+            "first": "Check site access and equipment with the instructor. Suggest dates that fit local conditions.",
             "ready": "Site readiness check",
             "list": [
                 [
@@ -131,18 +131,18 @@
                 ],
                 [
                     "Timing",
-                    "Check whether a return in the same month is feasible and choose a backup date."
+                    "Choose a return date in the same month and a backup date."
                 ],
                 [
                     "Access",
-                    "Walk through entry points and evacuation routes with the instructor."
+                    "Choose entry points with the instructor."
                 ]
             ]
         },
         "instructors": {
             "name": "Instructor",
             "role": "Check eligibility, teach survey methods and guide the team in the field.",
-            "title": "Teach safe surveys and accurate recording",
+            "title": "Teach survey methods and lead the team",
             "benefit": "Use the classification guide and field forms to teach collection and review. The MOBA ESG Specialty has a dedicated instructor designation.",
             "first": "Tell us your instructor rating and region. Agree on roles, survey boundaries and backup dates with the centre.",
             "lesson": "Two caps, two codes",
@@ -163,7 +163,7 @@
             "role": "Collect debris underwater and on shore, recording what you found, how many and where.",
             "title": "Give the next dive a point of comparison",
             "benefit": "Keep a personal record of the date, location, your role and the team survey ID. On your return, see which items have changed in the same area.",
-            "first": "Share your location and diving qualifications. Before entering the water, confirm your buddy, survey area and what to leave in place with your instructor.",
+            "first": "Share your location and diving qualifications. Before entering the water, confirm your survey area and what to leave in place with your instructor.",
             "log": "A log for the next visit",
             "entries": [
                 [
@@ -185,12 +185,12 @@
             "role": "Sort marine debris and write up your observations with MOBA Youth.",
             "title": "Start a field journal on the shore",
             "benefit": "Your log records the date, location, role and team survey ID. Build a portfolio with your classification sheets and observations.",
-            "first": "Students aged 10–18 sort debris on shore and keep a journal of their own observations with a guardian’s consent. Youth Divers take part in both shore and underwater surveys."
+            "first": "Students aged 10–18 sort debris on shore and keep a journal of their own observations with a guardian’s consent. Youth Divers take part in both shore and underwater surveys. Students of any age, with or without a dive certification, can join shore plogging."
         }
     },
     "education": {
         "title": "MOBA ESG Specialty",
-        "intro": "A classroom course on marine debris surveys and ESG reporting. It involves no in-water training.",
+        "intro": "A classroom course on marine debris surveys and ESG reporting.",
         "stages": [
             "On completion",
             "Teaching role",
@@ -204,10 +204,10 @@
         "training": "What will you learn?",
         "topics": "What should you collect, classify or leave in place? Use a survey sheet to practise sorting debris, preparing an underwater report and selecting indicators for ESG reporting.",
         "entry": "Who can enrol",
-        "conditions": "You must be at least 10 and hold a PADI (Junior) Open Water Diver, PADI Freediver or PADI Mermaid certification. Minors need a guardian’s consent.",
+        "conditions": "Holders of a PADI (Junior) Open Water Diver, PADI Freediver or PADI Mermaid certification can enrol from age 10. Minors join with a guardian’s consent.",
         "teachers": "Teaching and instructor development",
-        "prereq": "To train as a MOBA ESG Specialty Instructor, you must already hold a PADI Open Water Scuba Instructor, PADI Freediver Instructor or PADI Mermaid Instructor rating.",
-        "trainer": "The instructor trainer role is in development at MOBA. It is not a PADI rating.",
+        "prereq": "PADI Open Water Scuba Instructors, PADI Freediver Instructors and PADI Mermaid Instructors can train as MOBA ESG Specialty Instructors.",
+        "trainer": "The instructor trainer role is in development at MOBA.",
         "model": "MOBA is developing a pathway for experienced specialty instructors to observe lessons, mentor new instructors and assess their teaching. Australia’s PADI RTO Trainer programme is a reference for this design.",
         "status": "MOBA is preparing the MOBA ESG Specialty for review as a PADI Distinctive Specialty.",
         "progression": "From student to trainer",
@@ -246,9 +246,9 @@
             ]
         ],
         "application": "An application could say, “I found the same bag number on two sheets and corrected the total. I suggested marking each bag after weighing it so we wouldn’t count it twice.”",
-        "evidence": "The log includes a redacted receipt or review status. Published surveys include a map link. This log is separate from a course card or service certificate. Universities decide on credit.",
+        "evidence": "The log includes a redacted receipt or review status. Published surveys include a map link. Universities decide on credit.",
         "courseTitle": "What the DAD card requires",
-        "teaser": "With a guardian’s consent, students aged 10–18 sort debris on shore and keep a field journal.",
+        "teaser": "With a guardian’s consent, students aged 10–18 sort debris on shore and keep a field journal. Students of any age, with or without a dive certification, can join shore plogging.",
         "credit": {
             "title": "Credit for PADI courses at schools and universities abroad",
             "intro": [
@@ -347,7 +347,7 @@
         "reviewer": "Reviewer",
         "view": "View report template",
         "heading": "Examples by quarter",
-        "note": "These are simplified templates. Use the quarter of the actual activity. For a missed survey, give a reason and leave the result blank. Enter zero if a completed survey found nothing.",
+        "note": "These are simplified templates. Use the quarter of the actual activity. Enter zero when a surveyed area has no debris.",
         "headings": [
             "Indicator",
             "Unit",
@@ -375,7 +375,7 @@
             "Ask why employees took part and how they plan to use what they learned in the field.",
             "Compare equivalent lengths of shore. Note the roles of local authorities and fishing communities.",
             "Compare recovery by area surveyed. Record animals entangled in gear and the condition of nearby habitats.",
-            "Compare repeat sites and staff feedback. Explain missing records and set priorities for the next survey."
+            "Compare repeat sites and staff feedback. Note improvements and set priorities for the next survey."
         ],
         "standards": "Reporting standards",
         "mapping": "GRI Standards guide the report. Recovered marine debris is kept separate from waste generated by the company. MOBA provides source records and the company determines what to disclose.",
@@ -426,11 +426,6 @@
                     "Registered sites",
                     "sites",
                     "Site maps"
-                ],
-                [
-                    "Safety plan reviews",
-                    "checks",
-                    "Emergency plans"
                 ]
             ],
             [
@@ -590,23 +585,23 @@
             "evidence": "Evidence ID",
             "target": "Quarter target",
             "actual": "Quarter actual",
-            "reason": "Reason if missing",
+            "reason": "Notes",
             "observation": "Observation",
             "action": "Action",
             "formula": "Calculation (numerator ÷ denominator × multiplier)"
         },
-        "checks": "Use the survey ID to locate the original sheet and photos. A second person checks units and missing entries. The log distinguishes submission, review and publication in an external database.",
+        "checks": "Use the survey ID to locate the original sheet and photos. A second person checks units and entries. The log distinguishes submission, review and publication in an external database.",
         "community": "For community work we use B4SI to distinguish inputs such as staff time, outputs such as participation, and changes observed at the same site over successive years.",
         "annual": [
             "Annual target",
             "Annual actual"
         ],
         "delivery": "Each quarter, your company receives a report with training results, survey findings, field photos and review records.",
-        "recalculateRule": "Numerator ÷ denominator × multiplier. Recalculate rates and densities instead of adding them."
+        "recalculateRule": "Numerator ÷ denominator × multiplier. Recalculate rates and densities."
     },
     "impact": {
         "title": "On the shore at Guryongso",
-        "scope": "These figures cover the entire joint event. They are separate from MOBA’s regular surveys. Volume alone cannot tell us weight or density per unit area.",
+        "scope": "These figures cover the entire joint event.",
         "table": "What did the team collect?",
         "labels": [
             "Participants",
@@ -623,7 +618,7 @@
     "news": {
         "title": "News from Pohang",
         "headline": "A change of plan on cleanup day",
-        "body": "The team met at Guryongso in Pohang for International Coastal Cleanup Day. When conditions ruled out diving, they collected fishing line, floats and discarded nets along the shore.",
+        "body": "The team met at Guryongso in Pohang for International Coastal Cleanup Day. Matching the plan to the weather, they switched to a shore cleanup and collected fishing line, floats and discarded nets along the shore.",
         "film": "At Guryongso, participants arranged the items they collected to spell MOBA.",
         "play": "Play video",
         "pause": "Pause video"
@@ -637,7 +632,7 @@
         "email": "Reply email",
         "message": "Message",
         "submit": "Open email draft",
-        "alternative": "If no email app opens, write to us directly.",
+        "alternative": "You can also write to us directly.",
         "contactMethods": {
             "email": {
                 "value": "make.ocean.blue.again.project@gmail.com"

@@ -368,6 +368,145 @@
             "text": "MOBA Youthの学生は、自分の名前が入ったPADI AWARE認定証を受け取ります。",
             "alt": "KIM JIHYUNの名前が入ったPADI AWARE認定証の例",
             "caption": "認定証の例"
+        },
+        "story": {
+            "title": "海を守った記録が\n海外大学の出願書類の\n一行になります",
+            "intro": "MOBA Youthの学生は、PADI AWAREとOcean Conservancyの海洋ごみ調査に参加します。活動はボランティア記録として残り、学生は自分の名前が入ったPADI AWARE認定証を受け取ります。学生ダイバーは活動を通してPADIのダイビング資格、EFR、MOBA ESGスペシャルティ、DADスペシャルティを取得します。",
+            "certificateLink": "認定証を見る",
+            "route": {
+                "label": "参加から出願まで",
+                "steps": [
+                    [
+                        "参加",
+                        "DADとOcean Conservancyの海洋ごみ調査"
+                    ],
+                    [
+                        "記録",
+                        "MOBA活動記録に残るボランティア記録"
+                    ],
+                    [
+                        "認定証",
+                        "名前入りのPADI AWARE認定証"
+                    ],
+                    [
+                        "出願",
+                        "Common Appの活動欄に書く経験"
+                    ]
+                ]
+            },
+            "programs": {
+                "title": "参加する2つのプログラム",
+                "intro": "水中調査の記録はPADI AWAREのDive Against Debris®（DAD）へ、海岸調査とプロギングの記録はOcean Conservancyへ送ります。2つのプログラムは国連海洋会議の自主的コミットメントとして登録されています。",
+                "labels": {
+                    "sends": "送る記録",
+                    "submit": "提出方法",
+                    "un": "国連への登録"
+                },
+                "dad": {
+                    "name": "Dive Against Debris®（DAD）",
+                    "org": "PADI AWARE財団",
+                    "text": "ダイバーが水中のごみを回収し、種類と数を報告するPADI AWAREの市民科学プログラムです。報告はPADI AWAREの市民科学データベースに集まり、海洋研究と政策に役立てられます。2011年の開始以来、ダイバーが報告した海洋ごみは240万個を超えます。",
+                    "sends": [
+                        [
+                            "US",
+                            "スクーバの水中調査"
+                        ],
+                        [
+                            "UF",
+                            "フリーダイビングとマーメイドの水中調査"
+                        ]
+                    ],
+                    "submit": "PADI AWAREアプリ",
+                    "un": "国連海洋会議の自主的コミットメント{id}として登録されています。登録団体はProject AWAREです。",
+                    "link": "PADI AWAREのDAD案内"
+                },
+                "oc": {
+                    "name": "国際海岸クリーンアップ（International Coastal Cleanup®）",
+                    "org": "Ocean Conservancy",
+                    "text": "Ocean Conservancyは50年以上にわたり、科学と人と政策をつないで海を守ってきた海洋保全団体です。1986年に始まった国際海岸クリーンアップには、これまでに1,900万人を超えるボランティアが参加しました。ボランティアが拾ったごみを1つずつClean Swellアプリに記録すると、世界中の科学者や活動家がそのデータを活用します。",
+                    "sends": [
+                        [
+                            "BS",
+                            "海岸調査"
+                        ],
+                        [
+                            "BP",
+                            "海岸プロギング"
+                        ]
+                    ],
+                    "submit": "Clean Swellアプリ",
+                    "open": "海岸プロギングには、年齢やダイビング資格に関係なくすべての生徒が参加できます。",
+                    "un": "国連海洋会議の自主的コミットメント{id}として登録されています。登録団体はOcean Conservancyです。",
+                    "link": "Ocean Conservancyのクリーンアップ案内"
+                },
+                "source": "数値は2026年12月18日にPADI AWAREとOcean Conservancyのページで確認した内容です。"
+            },
+            "volunteer": {
+                "title": "活動はボランティア記録として残ります"
+            },
+            "certificate": {
+                "title": "自分の名前が入った\nPADI AWARE認定証"
+            },
+            "application": {
+                "title": "Common Appの活動欄にはこう書きます",
+                "text": "米国の大学出願に使うCommon Appには、活動を10件まで書ける活動欄があります。活動ごとに種類を選び、役割、団体名、活動内容と受賞・実績、週あたりの時間と年間の週数を書きます。",
+                "log": "MOBA活動記録の日付、時間、担当をもとに書き、活動内容の欄にPADI AWARE認定証と取得した資格を書きます。",
+                "example": "記入例",
+                "rows": [
+                    [
+                        "役割（50字）",
+                        "Youth Diver, marine debris survey team"
+                    ],
+                    [
+                        "団体名（100字）",
+                        "MOBA Youth (Make Ocean Blue Again)"
+                    ],
+                    [
+                        "活動内容と受賞・実績（150字）",
+                        "Surveyed shore and seabed debris by item code; sent the data to PADI AWARE Dive Against Debris and Ocean Conservancy. PADI AWARE certificate."
+                    ],
+                    [
+                        "週あたりの時間と年間の週数",
+                        "活動記録の時間を書き写します。"
+                    ]
+                ],
+                "source": "Common App案内資料（2026年9月）"
+            },
+            "credentials": {
+                "title": "学生ダイバーが取得する資格",
+                "intro": "学生ダイバーはMOBA Youthで活動しながら4つの資格を取得します。資格ごとに発行機関が異なります。",
+                "issuedBy": "発行",
+                "items": {
+                    "ow": {
+                        "name": "PADI（ジュニア）オープン・ウォーター・ダイバー",
+                        "issuer": "PADI",
+                        "text": "10歳から取得できるスクーバダイビングの資格です。10〜14歳で取得したジュニア資格は、15歳でオープン・ウォーター・ダイバーに切り替わります。",
+                        "link": "PADIオープン・ウォーター・ダイバー・コース"
+                    },
+                    "efr": {
+                        "name": "EFR プライマリー＆セカンダリー・ケア",
+                        "issuer": "Emergency First Response（EFR）",
+                        "text": "命に関わる緊急時に心肺蘇生（CPR）で対応するプライマリー・ケアと、すぐには命に関わらないけがや病気に対応するセカンダリー・ケアを学びます。",
+                        "link": "EFRコース"
+                    },
+                    "esg": {
+                        "name": "MOBA ESGスペシャルティ",
+                        "issuer": "MOBA",
+                        "text": "PADI（ジュニア）オープン・ウォーター・ダイバー、PADIフリーダイバー、PADIマーメイドの資格で受講する学科講習で、海洋ごみの調査方法とESG報告基準を学びます。修了するとMOBA ESGダイバーの資格を得ます。",
+                        "link": "MOBA ESGスペシャルティの案内"
+                    },
+                    "dad": {
+                        "name": "Dive Against Debris®（DAD）スペシャルティ",
+                        "issuer": "PADI",
+                        "text": "PADIジュニア・オープン・ウォーター・ダイバー、フリーダイバー、アドバンス・マーメイドの資格があれば10歳から受講できます。ダイビング1回で修了するスペシャルティで、修了後は定期的なDAD調査に参加できます。",
+                        "link": "DADスペシャルティの案内"
+                    }
+                }
+            },
+            "join": {
+                "title": "参加したい活動を教えてください",
+                "text": "保護者の方と一緒に、海岸調査と水中調査のどちらに関心があるかお知らせください。"
+            }
         }
     },
     "esg": {

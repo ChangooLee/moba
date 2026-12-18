@@ -935,12 +935,6 @@ address {
   padding-top: 40px;
   border-top: 1px solid var(--line);
 }
-.credit .field-notes > div {
-  grid-template-columns: minmax(7ch, 24%) 1fr;
-}
-.credit dd p {
-  margin-top: 0;
-}
 .credit-links {
   display: flex;
   flex-wrap: wrap;
@@ -957,13 +951,6 @@ address {
   .credit {
     margin-top: 40px;
     padding-top: 32px;
-  }
-  .credit .field-notes > div {
-    grid-template-columns: 1fr;
-    gap: 6px;
-  }
-  .credit dd p + p {
-    margin-top: 4px;
   }
 }
 .credit:first-child {

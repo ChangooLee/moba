@@ -36,7 +36,7 @@ export function pageDirectory(copy) {
       ])
     ),
     '/education': [education.title, education.intro],
-    '/youth': ['MOBA Youth | ' + youth.title, members.students.first],
+    '/youth': ['MOBA Youth | ' + youth.story.title, youth.story.intro],
     '/esg': [esg.title, esg.intro],
     '/impact': [impact.title, home.credit],
     '/news': [news.title, news.body],

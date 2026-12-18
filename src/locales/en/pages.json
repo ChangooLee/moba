@@ -251,7 +251,6 @@
         "teaser": "Students sort debris on shore and keep a field journal. Students of any age, with or without a dive certification, can join shore plogging.",
         "credit": {
             "intro": [
-                "MOBA Youth is MOBA’s youth programme in which students learn to survey marine debris and clean up the ocean. Youth Divers take PADI diving courses such as (Junior) Open Water Diver and the Dive Against Debris® (DAD) Specialty with a PADI Instructor and receive certification cards issued by PADI. Their shore plogging and their shore and underwater surveys are recorded in the MOBA activity log.",
                 "This is for students who will study at a school or university outside Korea. Education institutions and national education councils in several countries recommend PADI courses for college credit, occupational certificates or educational funding.",
                 "The receiving school or university decides on recognition."
             ],
@@ -295,7 +294,7 @@
                 },
                 {
                     "name": "Europe, Middle East and Africa",
-                    "text": "Search for “PADI” in the UK government’s Learning Aim Reference Service to see PADI and Emergency First Response courses listed as recognised learning aims and qualifications. In Europe, a school or the military may award credit for PADI courses based on its own recognition of prior learning. Ask your school or military unit about credit accumulation and transfer. For more information, write to the address below.",
+                    "text": "Search for “PADI” in the UK government’s Learning Aim Reference Service to see PADI and Emergency First Response courses listed as recognised learning aims and qualifications. In Europe, a school may award credit for PADI courses based on its own recognition of prior learning. Ask your school about credit accumulation and transfer. For more information, write to the address below.",
                     "links": [
                         [
                             "Learning Aim Reference Service",
@@ -304,16 +303,6 @@
                         [
                             "training.emea@padi.com",
                             "mailto:training.emea@padi.com"
-                        ]
-                    ]
-                },
-                {
-                    "name": "Japan",
-                    "text": "To teach diving in Japanese schools such as universities and vocational schools, instructors complete general and specialised coursework and tests to be authorised by the Japan Sport Association (JSPO, formerly JASA), under the Ministry of Education, Culture, Sports, Science and Technology. PADI Open Water Scuba Instructors are exempt from the specialised course and test and need only the general course and the certification test. This information is for instructors who want to teach diving in Japanese schools.",
-                    "links": [
-                        [
-                            "Japan Sport Association website",
-                            "http://www.japan-sports.or.jp/"
                         ]
                     ]
                 },
@@ -488,7 +477,8 @@
             },
             "join": {
                 "title": "Start your first record on the shore",
-                "text": "Students of any age, with or without a dive certification, can join shore plogging. With your parent or guardian, let us know whether the shore survey or the underwater survey interests you."
+                "text": "Students of any age, with or without a dive certification, can join shore plogging. With your parent or guardian, let us know whether the shore survey or the underwater survey interests you.",
+                "status": "MOBA Youth is preparing to open and is now taking enquiries about joining."
             }
         }
     },

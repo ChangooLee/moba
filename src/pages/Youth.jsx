@@ -4,7 +4,6 @@ import { PhotoLead } from '../components/ui/Photography';
 import {
   Passage,
   ContactLink,
-  RouteNote,
   FieldNotes,
   Photo,
   source,
@@ -131,7 +130,6 @@ function Programs() {
         })}
       </div>
       <p className="credit-source">{p.source}</p>
-      <RouteNote />
     </section>
   );
 }
@@ -327,6 +325,7 @@ export default function Youth() {
       <section className="join frame">
         <h2>{s.join.title}</h2>
         <p>{s.join.text}</p>
+        <p>{s.join.status}</p>
         <ContactLink type="students" />
       </section>
     </>

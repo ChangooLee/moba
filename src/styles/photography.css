@@ -483,11 +483,6 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
 }
-.programs .routing {
-  margin-top: 44px;
-  padding-top: 18px;
-  border-top: 1px solid var(--line);
-}
 .programs .credit-source {
   margin-top: 18px;
 }

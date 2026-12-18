@@ -251,7 +251,6 @@
         "teaser": "学生在海岸分类垃圾并撰写观察日志。无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑（plogging）。",
         "credit": {
             "intro": [
-                "MOBA Youth 是 MOBA 的青少年项目，学生在这里学习海洋垃圾调查方法并清理海洋。学生潜水员跟随 PADI 教练学习（青少年）开放水域潜水员等 PADI 潜水课程和 Dive Against Debris®（DAD）专长课程，并获得 PADI 签发的认证卡。参加海岸拾跑、海岸调查和水下调查的经历会记入 MOBA 活动记录册。",
                 "本信息面向将在海外学校或大学就读或升学的学生。多个国家的教育机构和国家教育委员会推荐将 PADI 课程用于大学学分、职业证书或教育资助。",
                 "是否认可由接收学生的海外学校或大学决定。"
             ],
@@ -295,7 +294,7 @@
                 },
                 {
                     "name": "欧洲、中东和非洲",
-                    "text": "在英国政府数据门户的学习目标参考服务（Learning Aim Reference Service）中搜索“PADI”，可以查看已登记为学习目标和资格的 PADI 课程与 EFR（Emergency First Response）课程。在欧洲，学校或军队可根据自身对先前学习的认可（recognition of prior learning）为 PADI 课程授予学分。学分累积和转移的条件请向所在学校或所属部队确认。如需了解更多，请写信至下方地址。",
+                    "text": "在英国政府数据门户的学习目标参考服务（Learning Aim Reference Service）中搜索“PADI”，可以查看已登记为学习目标和资格的 PADI 课程与 EFR（Emergency First Response）课程。在欧洲，学校可根据自身对先前学习的认可（recognition of prior learning）为 PADI 课程授予学分。学分累积和转移的条件请向所在学校确认。如需了解更多，请写信至下方地址。",
                     "links": [
                         [
                             "Learning Aim Reference Service",
@@ -304,16 +303,6 @@
                         [
                             "training.emea@padi.com",
                             "mailto:training.emea@padi.com"
-                        ]
-                    ]
-                },
-                {
-                    "name": "日本",
-                    "text": "在日本的大学、专门学校等学校教授潜水的教练，修完文部科学省主管的日本体育协会（JSPO，原 JASA）的通用科目和专业科目课程并通过考试后取得认定。PADI 开放水域水肺教练免修专业科目课程和考试，只需完成通用科目和认定考试。此项信息面向希望在日本学校教授潜水的教练。",
-                    "links": [
-                        [
-                            "日本体育协会网站",
-                            "http://www.japan-sports.or.jp/"
                         ]
                     ]
                 },
@@ -489,7 +478,8 @@
             },
             "join": {
                 "title": "第一份记录，\n从海岸开始",
-                "text": "无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑。请与家长一起告诉我们，你对海岸调查还是水下调查更感兴趣。"
+                "text": "无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑。请与家长一起告诉我们，你对海岸调查还是水下调查更感兴趣。",
+                "status": "MOBA Youth 正在筹备开设，现在接受参与咨询。"
             }
         }
     },

@@ -420,11 +420,11 @@
                     "un": "Registered as a voluntary commitment by Ocean Conservancy: {id}",
                     "link": "Ocean Conservancy’s cleanup page"
                 },
-                "source": "Figures checked on the PADI AWARE and Ocean Conservancy pages on 18 December 2026."
+                "source": "Figures for both programmes were checked on each organisation’s website on 18 December 2026."
             },
             "volunteer": {
                 "title": "Your work becomes a volunteer record",
-                "evidence": "The log includes a redacted submission receipt or review status, and a map link once the survey is published."
+                "evidence": "When the team submits its results, MOBA adds the submission receipt to your log with personal details removed. A map link follows once the survey is published."
             },
             "certificate": {
                 "title": "A PADI AWARE certificate\nin your name",

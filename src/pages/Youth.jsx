@@ -130,8 +130,8 @@ function Programs() {
           );
         })}
       </div>
-      <RouteNote />
       <p className="credit-source">{p.source}</p>
+      <RouteNote />
     </section>
   );
 }

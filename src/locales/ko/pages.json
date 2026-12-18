@@ -420,11 +420,11 @@
                     "un": "Ocean Conservancy가 자발적 공약으로 등록했습니다. 등록 번호 {id}",
                     "link": "Ocean Conservancy의 국제 연안 정화 안내"
                 },
-                "source": "수치는 2026년 12월 18일 PADI AWARE와 Ocean Conservancy 페이지에서 확인한 내용입니다."
+                "source": "두 프로그램의 수치는 2026년 12월 18일 각 단체의 웹페이지에서 확인했습니다."
             },
             "volunteer": {
                 "title": "활동은 봉사 기록으로 남습니다",
-                "evidence": "활동 기록부에는 개인정보를 가린 제출 확인 자료나 처리 상태를 덧붙입니다. 조사 결과가 공개되면 지도 링크도 싣습니다."
+                "evidence": "팀이 조사 결과를 제출하면 MOBA가 개인정보를 가린 제출 확인 자료를 활동 기록부에 붙여 줍니다. 조사 결과가 공개되면 지도 링크도 싣습니다."
             },
             "certificate": {
                 "title": "내 이름이 적힌\nPADI AWARE 인정증",

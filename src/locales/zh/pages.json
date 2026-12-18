@@ -421,11 +421,11 @@
                     "un": "由 Ocean Conservancy 登记为自愿承诺，编号 {id}",
                     "link": "Ocean Conservancy 的清洁行动介绍"
                 },
-                "source": "以上数字于 2026 年 12 月 18 日在 PADI AWARE 和 Ocean Conservancy 页面确认。"
+                "source": "两个项目的数字均于 2026 年 12 月 18 日在各机构网页上确认。"
             },
             "volunteer": {
                 "title": "活动记入志愿服务记录",
-                "evidence": "活动记录册附有隐去个人信息的提交回执或审核状态；调查结果公开后，还会附上地图链接。"
+                "evidence": "团队提交调查结果后，MOBA 会把隐去个人信息的提交回执附在活动记录册中。调查结果公开后，还会附上地图链接。"
             },
             "certificate": {
                 "title": "写有本人姓名的\nPADI AWARE 证书",

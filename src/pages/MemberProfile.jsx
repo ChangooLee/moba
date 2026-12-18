@@ -120,7 +120,7 @@ function Student({ item }) {
         <div>
           <h2>{ui.first}</h2>
           <p>{item.first}</p>
-          <Link className="under" to="/youth#guardians">
+          <Link className="under" to="/youth">
             {ui.students}
           </Link>
         </div>

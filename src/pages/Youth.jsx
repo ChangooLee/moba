@@ -18,27 +18,67 @@ const recordSheets = [
   ['F', ['f1-moba-code-table', 'f2-moba-code-table']],
 ];
 
-// The two programmes students submit to, each with its UN Ocean Conference
-// voluntary commitment page on the UN DESA registry.
+// The copy marks an inline link as [label](key). The addresses live here because
+// they are the same in every language.
+const links = {
+  coas: 'https://sdgs.un.org/topics/oceans-and-seas/coas',
+  padiAware: 'https://www.padi.com/aware',
+  marineDebris: 'https://www.padi.com/aware/marinedebris',
+  dadCommitment:
+    'https://sdgs.un.org/partnerships/addressing-global-marine-debris-crisis-underwater-perspective-citizen-science-and',
+  oceanConservancy: 'https://oceanconservancy.org/story/',
+  cleanupCommitment:
+    'https://sdgs.un.org/partnerships/mitigating-threat-marine-litter-through-beach-and-waterway-cleanup-all-seven',
+  dadReview:
+    'https://www.padi.com/us/en/pros-blog/how-to-take-action-with-dive-against-debris',
+  cleanSwell:
+    'https://oceanconservancy.org/work/plastics/cleanups-icc/clean-swell-app/',
+  dovol: 'https://www.youth.go.kr/youth/youth/contents/srvcActIntroForm.yt',
+  commonApp:
+    'https://www.commonapp.org/static/f45949473bb80a91c80aface729d83df/Approaching-Activities.pdf',
+  ubc: 'https://you.ubc.ca/applying-ubc/how-to-apply/personal-profile/',
+  schoolRecord:
+    'https://star.moe.go.kr/web/contents/m30103.do?id=110256&schM=view',
+  recordGuide: 'https://star.moe.go.kr/web/contents/m21100.do',
+  recordPlanner:
+    'https://star.moe.go.kr/web/contents/m30103.do?id=114688&schM=view',
+  schoolStandard:
+    'https://www.gbe.kr/edupia/cm/cntnts/cntntsView.do?cntntsId=6699&mi=14967',
+  freediver:
+    'https://www.padi.com/us/en/blog/what-is-freediving-and-other-frequently-asked-questions',
+  advancedMermaid:
+    'https://store.padi.com/en-us/ns/courses/advanced-mermaid/p/advanced-mermaid/',
+  aceTable:
+    'https://www.padi.com/sites/default/files/documents/2025-01/10313_ACE_College_Transcript_Form_v302.pdf#page=2',
+};
+
+function Linked({ text }) {
+  // split() with two groups yields text, label, key, text, label, key, text.
+  const parts = text.split(/\[(.+?)\]\((\w+)\)/);
+  return parts.map((part, i) => {
+    if (i % 3 === 2) return null;
+    return i % 3 === 0 ? (
+      part
+    ) : (
+      <a key={i} className="text-link" href={links[parts[i + 1]]}>
+        {part}
+      </a>
+    );
+  });
+}
+
+// The two programmes students submit to.
 const programs = [
-  {
-    key: 'dad',
-    photo: 'collection',
-    href: 'https://www.padi.com/us/en/conservation/dive-against-debris',
-    commitment: [
-      '#OceanAction41202',
-      'https://sdgs.un.org/partnerships/addressing-global-marine-debris-crisis-underwater-perspective-citizen-science-and',
-    ],
-  },
-  {
-    key: 'oc',
-    photo: 'shorework',
-    href: 'https://oceanconservancy.org/work/plastics/cleanups-icc/',
-    commitment: [
-      '#OceanAction41350',
-      'https://sdgs.un.org/partnerships/mitigating-threat-marine-litter-through-beach-and-waterway-cleanup-all-seven',
-    ],
-  },
+  [
+    'dad',
+    'collection',
+    'https://www.padi.com/us/en/conservation/dive-against-debris',
+  ],
+  [
+    'oc',
+    'shorework',
+    'https://oceanconservancy.org/work/plastics/cleanups-icc/',
+  ],
 ];
 
 const credentials = [
@@ -48,10 +88,12 @@ const credentials = [
   ['dad', 'https://www.padi.com/us/en/conservation/dive-against-debris'],
 ];
 
-const commonApp =
-  'https://www.commonapp.org/static/f45949473bb80a91c80aface729d83df/Approaching-Activities.pdf';
-
-const routeTargets = ['#programs', '#records', '#certificate', '#application'];
+const routeTargets = [
+  '#programs',
+  '#volunteer',
+  '#certificate',
+  '#application',
+];
 
 function Route() {
   const { youth } = useCopy();
@@ -72,40 +114,32 @@ function Route() {
   );
 }
 
-function Commitment({ text, id, href }) {
-  const [before, after] = text.split('{id}');
-  return (
-    <>
-      {before}
-      <a className="text-link" href={href}>
-        {id}
-      </a>
-      {after}
-    </>
-  );
-}
-
 function Programs() {
   const { youth } = useCopy();
   const p = youth.story.programs;
   return (
     <section id="programs" className="programs frame">
       <h2>{p.title}</h2>
-      <p className="programs-intro">{p.intro}</p>
+      <p className="programs-intro">
+        <Linked text={p.intro} />
+      </p>
       <div className="program-pair">
-        {programs.map(({ key, photo, href, commitment: [id, unHref] }) => {
+        {programs.map(([key, photo, href]) => {
           const item = p[key];
           return (
             <article key={key} className="program">
               <Photo
                 name={photo}
-                caption
+                caption={item.photo || true}
                 sizes="(max-width: 700px) 100vw, (max-width: 1440px) 42vw, 600px"
               />
               <h3>{item.name}</h3>
-              <p className="program-org">{item.org}</p>
-              <p>{item.text}</p>
-              {item.open && <p>{item.open}</p>}
+              <p className="program-org">
+                <Linked text={item.org} />
+              </p>
+              <p>
+                <Linked text={item.text} />
+              </p>
               <dl className="field-notes">
                 <div>
                   <dt>{p.labels.sends}</dt>
@@ -118,7 +152,7 @@ function Programs() {
                 <div>
                   <dt>{p.labels.un}</dt>
                   <dd>
-                    <Commitment text={item.un} id={id} href={unHref} />
+                    <Linked text={item.un} />
                   </dd>
                 </div>
               </dl>
@@ -182,6 +216,34 @@ function RecordSheets() {
   );
 }
 
+function KeptRecords() {
+  const { youth } = useCopy();
+  const { head, items } = youth.story.kept;
+  return (
+    <table className="kept">
+      <thead>
+        <tr>
+          {head.map(label => (
+            <th key={label} scope="col">
+              {label}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {Object.values(items).map(([record, how]) => (
+          <tr key={record}>
+            <th scope="row">{record}</th>
+            <td>
+              <Linked text={how} />
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
 function CertificateBand() {
   const { youth: y } = useCopy();
   const c = y.certificate;
@@ -212,8 +274,9 @@ function Credentials() {
   const { youth } = useCopy();
   const c = youth.story.credentials;
   return (
-    <>
+    <div className="journal">
       <p>{c.intro}</p>
+      <h3>{c.learn}</h3>
       <dl className="credentials">
         {credentials.map(([key, href]) => {
           const item = c.items[key];
@@ -239,12 +302,15 @@ function Credentials() {
           );
         })}
       </dl>
-    </>
+      <p>
+        <Linked text={c.course} />
+      </p>
+    </div>
   );
 }
 
 export default function Youth() {
-  const { youth: y, members } = useCopy();
+  const { youth: y, nav } = useCopy();
   const s = y.story;
   return (
     <>
@@ -257,34 +323,41 @@ export default function Youth() {
         </div>
       </PhotoLead>
       <Route />
+      <div className="who frame">
+        <p>{s.who}</p>
+        <p>{s.status}</p>
+      </div>
       <Programs />
       <Passage id="records" title={y.title}>
         <p>{y.intro}</p>
         <p>{y.tasks}</p>
         <RecordSheets />
       </Passage>
-      <Passage id="volunteer" title={s.volunteer.title}>
-        <p>{members.students.benefit}</p>
+      <Passage id="volunteer" title={s.kept.title}>
+        <KeptRecords />
         <div className="journal">
           <h3>{y.example}</h3>
           <FieldNotes rows={y.log} />
         </div>
-        <p>{s.volunteer.evidence}</p>
-        <p>{y.service}</p>
-        <p>{y.volunteer}</p>
       </Passage>
       <CertificateBand />
       <Passage id="application" title={s.application.title}>
-        <p>{s.application.text}</p>
-        <p>{s.application.log}</p>
+        <p>{y.application}</p>
+        <p>
+          <Linked text={s.application.text} />
+        </p>
         <div className="journal application-sample">
           <h3>{s.application.example}</h3>
           <FieldNotes rows={s.application.rows} />
         </div>
-        <p className="credit-source">
-          <a className="under" href={commonApp}>
-            {s.application.source}
-          </a>
+        <p>{s.application.details}</p>
+        <p>
+          <Linked text={s.application.ubc} />
+        </p>
+      </Passage>
+      <Passage id="school" title={s.school.title}>
+        <p>
+          <Linked text={s.school.text} />
         </p>
       </Passage>
       <div className="wash">
@@ -298,13 +371,15 @@ export default function Youth() {
             <p key={text}>{text}</p>
           ))}
           <div className="regions">
-            {y.credit.regions.map(({ name, text, links }, i) => (
+            {y.credit.regions.map(({ name, text, links: contacts }, i) => (
               <details key={name} className="routing" open={i === 0}>
                 <summary>{name}</summary>
-                <p>{text}</p>
-                {links.length > 0 && (
+                <p>
+                  <Linked text={text} />
+                </p>
+                {contacts.length > 0 && (
                   <p className="credit-links">
-                    {links.map(([label, href]) => (
+                    {contacts.map(([label, href]) => (
                       <a key={href} className="under" href={href}>
                         {label}
                       </a>
@@ -322,12 +397,21 @@ export default function Youth() {
           </p>
         </div>
       </Passage>
-      <section className="join frame">
-        <h2>{s.join.title}</h2>
-        <p>{s.join.text}</p>
-        <p>{s.join.status}</p>
+      <Passage id="moba" title={s.moba.title}>
+        <p>{s.moba.text}</p>
+        <Link className="under" to="/about">
+          {nav.about}
+        </Link>
+      </Passage>
+      <Passage id="join" title={s.join.title}>
+        {s.join.text.map(text => (
+          <p key={text}>
+            <Linked text={text} />
+          </p>
+        ))}
+        <p>{s.status}</p>
         <ContactLink type="students" />
-      </section>
+      </Passage>
     </>
   );
 }

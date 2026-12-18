@@ -184,7 +184,7 @@
             "name": "学生潜水员",
             "role": "在 MOBA Youth 中分类海洋垃圾，记录亲眼观察到的情况。",
             "title": "从第一次海岸调查到自己的观察笔记",
-            "benefit": "活动记录册保留日期、地点、分工及团队调查编号。将分类表与观察笔记整理成自己的作品集。",
+            "benefit": "将调查表与观察笔记整理成自己的作品集。",
             "first": "学生在海岸分类垃圾并以自己的名字记录观察结果。学生潜水员同时参与海岸调查和水下调查。无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑（plogging）。"
         }
     },
@@ -218,19 +218,17 @@
         "title": "海边捡到的瓶盖\n应该记在哪张表里？",
         "intro": "埋在沙里的瓶盖和水底发现的瓶盖要分表记录。按地点分开记录，就能知道哪里堆积了什么。",
         "shore": "海岸和岸上的工作",
-        "tasks": "在海岸把捡到的物品分类计数。在岸上和同伴核对表格，检查遗漏的单位和重复记录。",
+        "tasks": "在海岸把捡到的物品分类计数。调查结束后和同伴对照表格，检查单位是否写全、同一件物品是否记了两次。",
         "safety": "海外学分与职业资格",
         "portfolio": "自己的调查档案",
         "optional": "选修课程与调查参与记录分开管理。持 PADI 美人鱼资格可参加 MOBA ESG 理论课。",
         "school": "学校与志愿服务记录",
-        "service": "由主办机构公告并现场监督的公益海岸清理、回收物分类和调查表核对，可计入志愿服务时数。",
         "course": "开放水域潜水员和青少年开放水域潜水员可选修 DAD 水肺课程。教练核实知识考核、一次开放水域潜水、调查与报告等结业要求后，PADI 签发认证卡。",
-        "volunteer": "在 1365、VMS 或 DOVOL 注册的非营利组织或公共机构核实并登记实际工作和时数后，学生可从相应平台取得证明。",
         "example": "活动日志示例",
         "log": [
             [
                 "职责",
-                "核对海岸分类表"
+                "核对海岸调查表"
             ],
             [
                 "时间",
@@ -245,10 +243,9 @@
                 "已提交"
             ]
         ],
-        "application": "例如，申请材料可以这样写：“我发现两张分类表上有同一个袋号，便更正了总数。我建议给称过重的袋子做标记，以免重复统计。”",
-        "evidence": "日志附有隐去个人信息的提交回执或审核状态。已公开的调查附有地图链接。学分由大学决定。",
+        "application": "假设你在海岸调查时给每个袋子编号称重，发现同一个袋子被统计了两次。比起“我清理了海滩”，写成“我在两张记录表上发现同一个袋号，更正了总数，并建议给称过重的袋子做标记”，更能看出你做了什么。",
         "courseTitle": "DAD 认证卡的结业要求",
-        "teaser": "学生在海岸分类垃圾并撰写观察日志。无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑（plogging）。",
+        "teaser": "MOBA Youth 是一个青少年项目，学生取得潜水、急救（EFR）、MOBA ESG 专长课程和海洋垃圾调查（DAD）专长课程的资格，参加海洋志愿服务，积累自己的履历。活动留存为志愿服务记录，学生还会获得写有本人姓名的 PADI AWARE 证书。申请海外大学时，可以把这些记录和证书作为活动经历写进申请表。",
         "credit": {
             "intro": [
                 "本信息面向将在海外学校或大学就读或升学的学生。多个国家的教育机构和国家教育委员会推荐将 PADI 课程用于大学学分、职业证书或教育资助。",
@@ -257,7 +254,7 @@
             "regions": [
                 {
                     "name": "美国",
-                    "text": "美国教育理事会（American Council on Education，ACE）是协调美国各地高等教育机构的主要机构。ACE 的学分推荐服务（College Credit Recommendation Service）已为最多 31 门 PADI 课程和 EFR 教练（Emergency First Response Instructor）课程推荐大学学分。请在取得认证时到 ACE National Guide 确认相应课程的最新推荐。说明资料和大学成绩单申请表（College Transcript Request）可下载 PDF，咨询由 PADI Americas 受理。",
+                    "text": "美国教育理事会（American Council on Education，ACE）是协调美国各地高等教育机构的主要机构。ACE 的学分推荐服务（College Credit Recommendation Service）已为最多 31 门 PADI 课程和 EFR 教练（Emergency First Response Instructor）课程推荐大学学分。2024 年 7 月 1 日至 2027 年 6 月 30 日期间修读课程的[推荐表](aceTable)列有开放水域潜水员 2 学分、进阶开放水域潜水员（Advanced Open Water Diver）1 学分。请在取得认证时到 ACE National Guide 确认相应课程的最新推荐。说明资料和大学成绩单申请表（College Transcript Request）可下载 PDF，咨询由 PADI Americas 受理。",
                     "links": [
                         [
                             "ACE National Guide",
@@ -321,12 +318,12 @@
                     ]
                 }
             ],
-            "source": "以上内容于 2026 年 12 月 17 日在 PADI College Credit 页面确认。课程和学分以各机构的最新说明为准。",
+            "source": "以上内容于 2026 年 12 月 18 日在 PADI College Credit 页面确认。课程和学分以各机构的最新说明为准。",
             "sourceLink": "PADI College Credit 页面",
             "sourceHref": "https://www.padi.com/us/en/college-credit"
         },
         "records": {
-            "intro": "MOBA Youth 学生用以下记录表记录海洋垃圾调查。现场按垃圾种类填写对应的 MOBA 代码；提交时用物品代码对照表查找，水下记录对应 DAD 编号，海岸记录对应 Ocean Conservancy 项目。",
+            "intro": "MOBA Youth 学生用以下记录表记录海洋垃圾调查。海岸调查时，把固定的 100 米海岸按每 5 米分成 20 格，随机抽取 4 格，记录在其中捡到的各类物品的数量和各种材质的重量。现场按垃圾种类填写对应的 MOBA 代码；提交时用物品代码对照表查找，水下记录对应 DAD 编号，海岸记录对应 Ocean Conservancy 项目。",
             "note": "记录表为英文版。",
             "sheets": {
                 "D": [
@@ -359,8 +356,8 @@
             "caption": "MOBA Youth 学生获得的 PADI AWARE 证书示例"
         },
         "story": {
-            "title": "守护海洋的记录，\n成为海外大学\n申请表上的一行",
-            "intro": "MOBA Youth 是学生通过调查海洋垃圾积累履历的青少年项目。学生参与海洋保护组织 PADI AWARE 和 Ocean Conservancy 的调查，留下志愿服务记录，并获得写有本人姓名的 PADI AWARE 证书。学习潜水的学生潜水员还会取得 PADI 潜水资格、急救（EFR）、MOBA ESG 专长课程和海洋垃圾调查（DAD）专长课程认证。",
+            "title": "在海洋中积累的记录，\n通向更广阔的世界",
+            "intro": "MOBA Youth 是一个青少年项目，学生取得潜水、急救（EFR）、MOBA ESG 专长课程和海洋垃圾调查（DAD）专长课程的资格，参加海洋志愿服务，积累自己的履历。学生参与海洋保护组织 PADI AWARE 和 Ocean Conservancy 的海洋垃圾调查。活动留存为志愿服务记录，学生还会获得写有本人姓名的 PADI AWARE 证书。申请海外大学时，可以把这些记录和证书作为活动经历写进申请表。",
             "certificateLink": "查看证书",
             "route": {
                 "label": "从参与到申请",
@@ -385,7 +382,7 @@
             },
             "programs": {
                 "title": "参与两个已在联合国\n海洋大会登记的项目",
-                "intro": "水下调查记录提交给 PADI AWARE 的 Dive Against Debris®（DAD），海岸调查和拾跑记录提交给 Ocean Conservancy。两家机构各自把自己的项目登记为联合国海洋大会自愿承诺。自愿承诺是政府、民间组织、学术界和企业为保护海洋主动作出的行动承诺。",
+                "intro": "水下调查记录提交给 PADI AWARE 的 Dive Against Debris®（DAD），海岸调查和拾跑记录提交给 Ocean Conservancy 的国际海岸清洁行动（International Coastal Cleanup®）。两家机构各自把自己的项目登记为联合国海洋大会自愿承诺。[自愿承诺](coas)是政府、民间组织、学术界和企业为保护海洋主动作出的行动承诺。",
                 "labels": {
                     "sends": "提交的记录",
                     "submit": "提交方式",
@@ -393,37 +390,32 @@
                 },
                 "dad": {
                     "name": "Dive Against Debris®（DAD）",
-                    "org": "PADI AWARE 基金会",
-                    "text": "PADI AWARE 基金会是潜水教育机构 PADI 的非营利海洋保护伙伴。DAD 是基金会的公民科学项目：潜水员清理水下垃圾，并报告垃圾的种类和数量。自 2011 年启动以来，潜水员已报告超过 240 万件海洋垃圾，这些数据为改变海洋垃圾政策提供信息。",
+                    "org": "[PADI AWARE 基金会](padiAware)",
+                    "text": "PADI AWARE 基金会是潜水教育机构 PADI 的非营利海洋保护伙伴。DAD 是基金会的公民科学项目：潜水员清理水下垃圾，并报告垃圾的种类和数量。自 2011 年启动以来，[潜水员已报告超过 240 万件海洋垃圾](marineDebris)，这些数据为改变海洋垃圾政策提供信息。",
                     "sends": "水肺、自由潜水和美人鱼水下调查",
                     "submit": "PADI AWARE 应用",
-                    "un": "由 Project AWARE（现 PADI AWARE 基金会）登记为自愿承诺，编号 {id}",
+                    "un": "由 Project AWARE（现 PADI AWARE 基金会）登记为自愿承诺，编号 [#OceanAction41202](dadCommitment)",
                     "link": "PADI AWARE 的 DAD 介绍"
                 },
                 "oc": {
-                    "name": "国际海岸清洁行动（International Coastal Cleanup®）",
-                    "org": "Ocean Conservancy",
+                    "name": "国际海岸清洁行动",
+                    "org": "[Ocean Conservancy](oceanConservancy)",
                     "text": "Ocean Conservancy 五十多年来连接科学、公众与政策，守护海洋。国际海岸清洁行动始于 1986 年，至今已有超过 1,900 万名志愿者参与。志愿者在 Clean Swell 应用中逐件记录捡到的垃圾，这些数据供世界各地的科学家和倡导者使用。",
                     "sends": "海岸调查和海岸拾跑",
                     "submit": "Clean Swell 应用",
-                    "open": "海岸拾跑（plogging）是边走边捡海滩垃圾的活动。无论年龄大小、是否持有潜水资格，所有学生都可以参加。",
-                    "un": "由 Ocean Conservancy 登记为自愿承诺，编号 {id}",
-                    "link": "Ocean Conservancy 的清洁行动介绍"
+                    "un": "由 Ocean Conservancy 登记为自愿承诺，编号 [#OceanAction41350](cleanupCommitment)",
+                    "link": "Ocean Conservancy 的清洁行动介绍",
+                    "photo": "在 MOBA 参加的 2025 年浦项联合海岸清理活动中，志愿者正在分类回收物"
                 },
                 "source": "两个项目的数字均于 2026 年 12 月 18 日在各机构网页上确认。"
-            },
-            "volunteer": {
-                "title": "活动记入志愿服务记录",
-                "evidence": "团队提交调查结果后，MOBA 会把隐去个人信息的提交回执附在活动记录册中。调查结果公开后，还会附上地图链接。"
             },
             "certificate": {
                 "title": "写有本人姓名的\nPADI AWARE 证书",
                 "use": "证书为英文，可以作为活动成果直接写进海外大学申请表。"
             },
             "application": {
-                "title": "Common App 活动栏，\n这一行这样写",
-                "text": "申请美国大学使用的 Common App 设有活动栏，最多可填写 10 项活动。每项活动需选择类型，并填写担任的角色、机构名称、活动内容与获奖和成绩、每周小时数以及每年参与的周数。",
-                "log": "根据 MOBA 活动记录册中的日期、时间和分工填写，并在活动内容栏写明 PADI AWARE 证书和取得的资格。",
+                "title": "海外大学申请表上\n怎么写？",
+                "text": "申请美国大学使用的通用申请系统 [Common App](commonApp) 设有活动栏，最多可填写 10 项活动。每项活动填写担任的角色和活动内容、每周小时数以及每年参与的周数。时间照抄活动记录册，其余各栏可以这样写。",
                 "example": "填写示例",
                 "rows": [
                     [
@@ -437,13 +429,10 @@
                     [
                         "活动内容与获奖和成绩（150 字符）",
                         "Surveyed shore and seabed debris by item code; sent the data to PADI AWARE Dive Against Debris and Ocean Conservancy. PADI AWARE certificate."
-                    ],
-                    [
-                        "每周小时数和每年周数",
-                        "照抄活动记录册中的时间。"
                     ]
                 ],
-                "source": "Common App 说明资料（2026 年 9 月）"
+                "details": "在活动内容栏写明 PADI AWARE 证书和取得的资格。",
+                "ubc": "加拿大[不列颠哥伦比亚大学](ubc)会询问申请人在自己看重的活动中承担了什么、学到了什么。请对照活动记录册和志愿服务证明，写出自己的经历。证明材料请按各大学的说明附上。"
             },
             "credentials": {
                 "title": "在活动中取得的\n四项资格",
@@ -453,33 +442,75 @@
                     "ow": {
                         "name": "PADI（青少年）开放水域潜水员",
                         "issuer": "PADI",
-                        "text": "10 岁起即可学习的水肺潜水资格。10 至 14 岁取得的青少年资格在 15 岁时转为开放水域潜水员。",
+                        "text": "10 岁起即可学习水肺潜水。10 至 14 岁取得的青少年资格在 15 岁时转为开放水域潜水员。",
                         "link": "PADI 开放水域潜水员课程"
                     },
                     "efr": {
-                        "name": "EFR 初级与次级护理（Primary and Secondary Care）",
+                        "name": "EFR 初级与次级护理",
                         "issuer": "Emergency First Response（EFR）",
-                        "text": "学习在危及生命的紧急情况下进行心肺复苏（CPR）的初级护理，以及处理不会立即危及生命的伤病的次级护理。",
+                        "text": "学习在危及生命的紧急情况下进行心肺复苏（CPR）的初级护理，以及照护伤病的次级护理。",
                         "link": "EFR 课程"
                     },
                     "esg": {
                         "name": "MOBA ESG 专长课程",
                         "issuer": "MOBA",
-                        "text": "持有 PADI（青少年）开放水域潜水员、PADI 自由潜水员或 PADI 美人鱼资格即可报名的理论课，学习海洋垃圾调查方法和 ESG 报告标准。结业后获得 MOBA ESG 潜水员资格。",
+                        "text": "学习海洋垃圾调查方法和环境、社会与治理（ESG）报告标准的理论课。结业后获得 MOBA ESG 潜水员资格。持有 PADI（青少年）开放水域潜水员、PADI 自由潜水员或 PADI 美人鱼资格即可报名。",
                         "link": "MOBA ESG 专长课程介绍"
                     },
                     "dad": {
                         "name": "Dive Against Debris®（DAD）专长",
                         "issuer": "PADI",
-                        "text": "持有 PADI 青少年开放水域潜水员、自由潜水员或高级美人鱼资格，10 岁起即可报名。这是一次潜水即可完成的专长课程，结业后可参加定期的 DAD 调查。",
+                        "text": "10 岁起即可学习调查和报告水下垃圾的方法。DAD 教练核实知识考核、一次开放水域潜水和调查报告等结业要求。结业后获得 PADI 认证卡。",
                         "link": "DAD 专长课程介绍"
                     }
-                }
+                },
+                "learn": "将学习什么？",
+                "course": "PADI 课程由合作中心（潜水中心）负责，由 PADI 教练按 PADI 标准授课。DAD 专长课程以水肺的开放水域潜水员或其青少年级别报名。持有 [PADI 自由潜水员（Freediver，15 岁以上）](freediver)或 [PADI 高级美人鱼（Advanced Mermaid，12 岁以上）](advancedMermaid)资格也可以报名，并参加水下调查。"
             },
             "join": {
                 "title": "第一份记录，\n从海岸开始",
-                "text": "无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑。请与家长一起告诉我们，你对海岸调查还是水下调查更感兴趣。",
-                "status": "MOBA Youth 正在筹备开设，现在接受参与咨询。"
+                "text": [
+                    "无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑，培训费和装备租赁费全免。",
+                    "如果想取得志愿服务证明，请先查看在 1365、VMS 或 DOVOL 注册的非营利组织和公共机构发布的公告，了解工作内容。由该机构事先公告并现场监督的海岸清理、公益目的的回收物分类和调查表核对，可计入志愿服务。想把志愿服务时数记入学校记录，请[和负责老师一起了解学校的认定标准](schoolStandard)。",
+                    "持有潜水资格的学生潜水员与 PADI 教练一起参加水下调查。",
+                    "监护人支付的费用是 PADI 培训费和装备租赁费，直接付给负责 PADI 培训的合作中心。",
+                    "请与家长一起告诉我们，你对海岸调查还是水下调查更感兴趣。"
+                ]
+            },
+            "who": "参与的学生称为学生潜水员。无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑（plogging，边走边捡海滩垃圾的活动）。学生潜水员同时参与海岸调查和水下调查，水下调查以水肺潜水、自由潜水和美人鱼潜水的方式进行。",
+            "status": "MOBA Youth 正在筹备开设，现在接受参与咨询。",
+            "kept": {
+                "title": "我会留下\n哪些记录？",
+                "head": [
+                    "记录",
+                    "由谁、如何确认？"
+                ],
+                "items": {
+                    "certificate": [
+                        "PADI AWARE 证书",
+                        "MOBA 在 PADI AWARE 证书模板上填写学生姓名。"
+                    ],
+                    "survey": [
+                        "团队调查结果",
+                        "学生组队调查。队长通过 PADI AWARE 应用把水下调查结果提交给 DAD。[PADI AWARE 基金会](dadReview)审核提交的内容。海岸调查队把结果提交到 [Ocean Conservancy 的 Clean Swell](cleanSwell)。"
+                    ],
+                    "log": [
+                        "我的活动记录册",
+                        "MOBA 核实并填写学生的分工、日期和时数，同时记录团队的调查编号和结果提交状态。团队提交结果后，MOBA 会附上队长提交页面的副本（隐去个人信息）或提交内容。结果公开后，还会附上地图链接。"
+                    ],
+                    "volunteer": [
+                        "志愿服务证明",
+                        "已注册的非营利组织或公共机构核实实际工作和时数，并在韩国志愿服务平台 1365、VMS 或 [DOVOL](dovol) 登记后，学生可从相应平台取得证明。"
+                    ]
+                }
+            },
+            "school": {
+                "title": "提交给韩国的学校后，\n大学也能收到吗？",
+                "text": "根据[韩国教育部的说明](schoolRecord)，从 2024 学年度大学招生起，学校生活记录簿的志愿服务记录中，提供给大学的是由学校计划的活动。学生个人申请的志愿服务，[经学校批准后记入学校生活记录簿](recordGuide)。属于学校志愿服务还是个人志愿服务，取决于[由谁计划和组织活动](recordPlanner)。MOBA Youth 的志愿服务经学校批准后，作为个人志愿服务记入学校生活记录簿。"
+            },
+            "moba": {
+                "title": "MOBA 是什么样的组织？",
+                "text": "MOBA（Make Ocean Blue Again）正在筹备企业会员计划，让企业员工学习潜水，每年调查同一片海域。企业可将调查结果用于 ESG 报告。MOBA Youth 是 MOBA 的青少年项目，学生也会重返调查过的海域，看看有哪些变化。加入会员计划的企业可以资助学生潜水员的培训费。"
             }
         }
     },

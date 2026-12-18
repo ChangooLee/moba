@@ -8,6 +8,7 @@
 import argparse
 import hashlib
 import json
+import re
 import sys
 from collections.abc import Iterator
 from pathlib import Path
@@ -26,6 +27,10 @@ from fontTools.varLib.instancer import instantiateVariableFont
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = ROOT / "src/locales"
 DEST = ROOT / "public/fonts"
+# The files that name a font address. Fonts are served as immutable for a year, so
+# a rebuilt subset needs a new address to reach people who have visited before.
+STAMPED = (ROOT / "src/styles/fonts.css", ROOT / "index.html")
+ADDRESS = re.compile(r"\.woff2(?:\?v=\w+)?'")
 REVISION = "99c71a05dd6b9e1224bd42d3ecef52ad91f72f65"
 UPSTREAM = f"https://raw.githubusercontent.com/google/fonts/{REVISION}/"
 
@@ -210,6 +215,13 @@ def build(directory: Path, local: Path | None, required: dict[str, set[int]]) ->
         font.save(directory / f"{face}.woff2")
 
 
+def stamped(text: str) -> str:
+    digest = hashlib.sha256()
+    for face in FACES:
+        digest.update((DEST / f"{face}.woff2").read_bytes())
+    return ADDRESS.sub(f".woff2?v={digest.hexdigest()[:8]}'", text)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -239,8 +251,17 @@ def main() -> int:
                 return 1
             for font in stage.glob("*.woff2"):
                 font.replace(DEST / font.name)
+        for file in STAMPED:
+            file.write_text(stamped(file.read_text(encoding="utf-8")), encoding="utf-8")
     elif not check(DEST, required):
         return 1
+    for file in STAMPED:
+        text = file.read_text(encoding="utf-8")
+        if text != stamped(text):
+            print(
+                f"{file.name} names an older font build. Run --build.", file=sys.stderr
+            )
+            return 1
     counts = ", ".join(f"{lang} {len(chars)}" for lang, chars in required.items())
     print(f"Checked {len(FACES)} WOFF2 subsets. Covered characters by locale: {counts}")
     return 0

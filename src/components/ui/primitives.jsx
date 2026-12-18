@@ -114,7 +114,7 @@ export function Photo({
   return caption ? (
     <figure>
       {image}
-      <figcaption>{alt}</figcaption>
+      <figcaption>{caption === true ? alt : caption}</figcaption>
     </figure>
   ) : (
     image

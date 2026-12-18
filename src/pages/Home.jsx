@@ -153,8 +153,8 @@ export default function Home() {
             <img src={mask} alt="" className="mask" />
             <h2>{nav.youth}</h2>
             <p>{youth.teaser}</p>
-            <Link className="under" to="/youth#guardians">
-              {youth.safety}
+            <Link className="under" to="/youth">
+              {ui.students}
             </Link>
           </div>
         </div>

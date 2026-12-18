@@ -367,18 +367,18 @@
             "title": "PADI AWARE 证书",
             "text": "MOBA Youth 学生会获得写有本人姓名的 PADI AWARE 证书。",
             "alt": "写有 KIM JIHYUN 姓名的 PADI AWARE 证书示例",
-            "caption": "证书示例"
+            "caption": "MOBA Youth 学生获得的 PADI AWARE 证书示例"
         },
         "story": {
             "title": "守护海洋的记录，\n成为海外大学\n申请表上的一行",
-            "intro": "MOBA Youth 学生参与 PADI AWARE 和 Ocean Conservancy 的海洋垃圾调查。活动会作为志愿服务记录保存下来，学生还会获得写有本人姓名的 PADI AWARE 证书。学生潜水员在活动中取得 PADI 潜水资格、EFR、MOBA ESG 专长课程和 DAD 专长课程认证。",
+            "intro": "MOBA Youth 是学生通过调查海洋垃圾积累履历的青少年项目。学生参与海洋保护组织 PADI AWARE 和 Ocean Conservancy 的调查，留下志愿服务记录，并获得写有本人姓名的 PADI AWARE 证书。学习潜水的学生潜水员还会取得 PADI 潜水资格、急救（EFR）、MOBA ESG 专长课程和海洋垃圾调查（DAD）专长课程认证。",
             "certificateLink": "查看证书",
             "route": {
                 "label": "从参与到申请",
                 "steps": [
                     [
                         "参与",
-                        "DAD 与 Ocean Conservancy 海洋垃圾调查"
+                        "海岸与水下的海洋垃圾调查"
                     ],
                     [
                         "记录",
@@ -386,17 +386,17 @@
                     ],
                     [
                         "证书",
-                        "写有姓名的 PADI AWARE 证书"
+                        "写有本人姓名的 PADI AWARE 证书"
                     ],
                     [
                         "申请",
-                        "写进 Common App 活动栏的经历"
+                        "写进 Common App 活动栏的一行"
                     ]
                 ]
             },
             "programs": {
-                "title": "参与的两个项目",
-                "intro": "水下调查记录提交给 PADI AWARE 的 Dive Against Debris®（DAD），海岸调查和拾跑记录提交给 Ocean Conservancy。两个项目都已登记为联合国海洋大会自愿承诺。",
+                "title": "参与两个已在联合国\n海洋大会登记的项目",
+                "intro": "水下调查记录提交给 PADI AWARE 的 Dive Against Debris®（DAD），海岸调查和拾跑记录提交给 Ocean Conservancy。两家机构各自把自己的项目登记为联合国海洋大会自愿承诺。自愿承诺是政府、民间组织、学术界和企业为保护海洋主动作出的行动承诺。",
                 "labels": {
                     "sends": "提交的记录",
                     "submit": "提交方式",
@@ -405,50 +405,34 @@
                 "dad": {
                     "name": "Dive Against Debris®（DAD）",
                     "org": "PADI AWARE 基金会",
-                    "text": "这是 PADI AWARE 的公民科学项目：潜水员清理水下垃圾，并报告垃圾的种类和数量。报告汇入 PADI AWARE 的公民科学数据库，用于海洋研究和政策制定。项目自 2011 年启动以来，潜水员已报告超过 240 万件海洋垃圾。",
-                    "sends": [
-                        [
-                            "US",
-                            "水肺水下调查"
-                        ],
-                        [
-                            "UF",
-                            "自由潜水和美人鱼水下调查"
-                        ]
-                    ],
+                    "text": "PADI AWARE 基金会是潜水教育机构 PADI 的非营利海洋保护伙伴。DAD 是基金会的公民科学项目：潜水员清理水下垃圾，并报告垃圾的种类和数量。自 2011 年启动以来，潜水员已报告超过 240 万件海洋垃圾，这些数据为改变海洋垃圾政策提供信息。",
+                    "sends": "水肺、自由潜水和美人鱼水下调查",
                     "submit": "PADI AWARE 应用",
-                    "un": "已登记为联合国海洋大会自愿承诺 {id}，登记机构为 Project AWARE。",
+                    "un": "由 Project AWARE（现 PADI AWARE 基金会）登记为自愿承诺，编号 {id}",
                     "link": "PADI AWARE 的 DAD 介绍"
                 },
                 "oc": {
                     "name": "国际海岸清洁行动（International Coastal Cleanup®）",
                     "org": "Ocean Conservancy",
                     "text": "Ocean Conservancy 五十多年来连接科学、公众与政策，守护海洋。国际海岸清洁行动始于 1986 年，至今已有超过 1,900 万名志愿者参与。志愿者在 Clean Swell 应用中逐件记录捡到的垃圾，这些数据供世界各地的科学家和倡导者使用。",
-                    "sends": [
-                        [
-                            "BS",
-                            "海岸调查"
-                        ],
-                        [
-                            "BP",
-                            "海岸拾跑"
-                        ]
-                    ],
+                    "sends": "海岸调查和海岸拾跑",
                     "submit": "Clean Swell 应用",
-                    "open": "无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑（plogging）。",
-                    "un": "已登记为联合国海洋大会自愿承诺 {id}，登记机构为 Ocean Conservancy。",
+                    "open": "海岸拾跑（plogging）是边走边捡海滩垃圾的活动。无论年龄大小、是否持有潜水资格，所有学生都可以参加。",
+                    "un": "由 Ocean Conservancy 登记为自愿承诺，编号 {id}",
                     "link": "Ocean Conservancy 的清洁行动介绍"
                 },
                 "source": "以上数字于 2026 年 12 月 18 日在 PADI AWARE 和 Ocean Conservancy 页面确认。"
             },
             "volunteer": {
-                "title": "活动记入志愿服务记录"
+                "title": "活动记入志愿服务记录",
+                "evidence": "活动记录册附有隐去个人信息的提交回执或审核状态；调查结果公开后，还会附上地图链接。"
             },
             "certificate": {
-                "title": "写有本人姓名的\nPADI AWARE 证书"
+                "title": "写有本人姓名的\nPADI AWARE 证书",
+                "use": "证书为英文，可以作为活动成果直接写进海外大学申请表。"
             },
             "application": {
-                "title": "在 Common App 活动栏这样填写",
+                "title": "Common App 活动栏，\n这一行这样写",
                 "text": "申请美国大学使用的 Common App 设有活动栏，最多可填写 10 项活动。每项活动需选择类型，并填写担任的角色、机构名称、活动内容与获奖和成绩、每周小时数以及每年参与的周数。",
                 "log": "根据 MOBA 活动记录册中的日期、时间和分工填写，并在活动内容栏写明 PADI AWARE 证书和取得的资格。",
                 "example": "填写示例",
@@ -473,8 +457,8 @@
                 "source": "Common App 说明资料（2026 年 9 月）"
             },
             "credentials": {
-                "title": "学生潜水员取得的资格",
-                "intro": "学生潜水员在参与 MOBA Youth 的过程中取得四项资格，各项资格的签发机构不同。",
+                "title": "在活动中取得的\n四项资格",
+                "intro": "学生潜水员学习潜水、急救和海洋垃圾调查，逐步积累履历。资格由 PADI、Emergency First Response（EFR）和 MOBA 签发。",
                 "issuedBy": "签发",
                 "items": {
                     "ow": {
@@ -504,8 +488,8 @@
                 }
             },
             "join": {
-                "title": "告诉我们你想参加的活动",
-                "text": "请与家长一起告诉我们，你对海岸调查还是水下调查更感兴趣。"
+                "title": "第一份记录，\n从海岸开始",
+                "text": "无论年龄大小、是否持有潜水资格，所有学生都可以参加海岸拾跑。请与家长一起告诉我们，你对海岸调查还是水下调查更感兴趣。"
             }
         }
     },

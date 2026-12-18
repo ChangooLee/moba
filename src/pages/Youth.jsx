@@ -100,6 +100,7 @@ function Programs() {
             <article key={key} className="program">
               <Photo
                 name={photo}
+                caption
                 sizes="(max-width: 700px) 100vw, (max-width: 1440px) 42vw, 600px"
               />
               <h3>{item.name}</h3>
@@ -109,13 +110,7 @@ function Programs() {
               <dl className="field-notes">
                 <div>
                   <dt>{p.labels.sends}</dt>
-                  <dd>
-                    {item.sends.map(([code, label]) => (
-                      <span key={code} className="survey-code">
-                        <b>{code}</b> {label}
-                      </span>
-                    ))}
-                  </dd>
+                  <dd>{item.sends}</dd>
                 </div>
                 <div>
                   <dt>{p.labels.submit}</dt>
@@ -198,6 +193,7 @@ function CertificateBand() {
         <div>
           <h2>{y.story.certificate.title}</h2>
           <p>{c.text}</p>
+          <p>{y.story.certificate.use}</p>
         </div>
         <figure>
           <img
@@ -275,6 +271,7 @@ export default function Youth() {
           <h3>{y.example}</h3>
           <FieldNotes rows={y.log} />
         </div>
+        <p>{s.volunteer.evidence}</p>
         <p>{y.service}</p>
         <p>{y.volunteer}</p>
       </Passage>
@@ -286,7 +283,6 @@ export default function Youth() {
           <h3>{s.application.example}</h3>
           <FieldNotes rows={s.application.rows} />
         </div>
-        <p>{y.evidence}</p>
         <p className="credit-source">
           <a className="under" href={commonApp}>
             {s.application.source}

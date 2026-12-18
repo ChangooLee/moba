@@ -366,18 +366,18 @@
             "title": "PADI AWARE 인정증",
             "text": "MOBA Youth 학생은 자기 이름이 적힌 PADI AWARE 인정증을 받습니다.",
             "alt": "KIM JIHYUN 이름이 적힌 PADI AWARE 인정증 예시",
-            "caption": "인정증 예시"
+            "caption": "MOBA Youth 학생이 받는 PADI AWARE 인정증 예시"
         },
         "story": {
             "title": "바다를 지킨 기록이\n해외 대학 지원서의\n한 줄이 됩니다",
-            "intro": "MOBA Youth 학생은 PADI AWARE와 Ocean Conservancy의 해양쓰레기 조사에 참여합니다. 활동은 봉사 기록으로 남고, 학생은 자기 이름이 적힌 PADI AWARE 인정증을 받습니다. 학생다이버는 활동하며 PADI 다이빙 자격, EFR, MOBA ESG 스페셜티, DAD 스페셜티를 받습니다.",
+            "intro": "MOBA Youth는 학생이 해양쓰레기를 조사하며 이력을 쌓는 청소년 프로그램입니다. 학생은 해양 보전 단체 PADI AWARE와 Ocean Conservancy의 조사에 참여해 봉사 기록을 남기고, 자기 이름이 적힌 PADI AWARE 인정증을 받습니다. 다이빙을 배우는 학생다이버는 PADI 다이빙 자격, 응급처치(EFR), MOBA ESG 스페셜티, 해양쓰레기 조사(DAD) 스페셜티도 받습니다.",
             "certificateLink": "인정증 보기",
             "route": {
                 "label": "참여에서 지원서까지",
                 "steps": [
                     [
                         "참여",
-                        "DAD와 Ocean Conservancy 해양쓰레기 조사"
+                        "바닷가와 바닷속 쓰레기 조사"
                     ],
                     [
                         "기록",
@@ -385,17 +385,17 @@
                     ],
                     [
                         "인정증",
-                        "이름이 적힌 PADI AWARE 인정증"
+                        "내 이름이 적힌 PADI AWARE 인정증"
                     ],
                     [
                         "지원서",
-                        "Common App 활동란에 적는 경험"
+                        "Common App 활동란에 적는 한 줄"
                     ]
                 ]
             },
             "programs": {
-                "title": "참여하는 두 프로그램",
-                "intro": "물속 조사 기록은 PADI AWARE의 다이브 어게인스트 데브리(DAD)로, 해안 조사와 플로깅 기록은 Ocean Conservancy로 보냅니다. 두 프로그램은 UN 해양회의 자발적 공약으로 등록되어 있습니다.",
+                "title": "UN 해양회의에 등록된\n두 프로그램에 참여합니다",
+                "intro": "물속에서 조사한 기록은 PADI AWARE의 다이브 어게인스트 데브리(DAD)로, 해안 조사와 플로깅 기록은 Ocean Conservancy로 보냅니다. 두 단체는 각자의 프로그램을 UN 해양회의에 자발적 공약으로 등록했습니다. 자발적 공약은 정부, 시민단체, 학계, 기업이 바다를 지키려고 스스로 내건 실천 약속입니다.",
                 "labels": {
                     "sends": "보내는 기록",
                     "submit": "제출 방법",
@@ -404,50 +404,34 @@
                 "dad": {
                     "name": "다이브 어게인스트 데브리(Dive Against Debris®, DAD)",
                     "org": "PADI AWARE 재단",
-                    "text": "다이버가 바닷속 쓰레기를 수거하고 종류와 개수를 보고하는 PADI AWARE의 시민과학 프로그램입니다. 보고된 기록은 PADI AWARE의 시민과학 데이터베이스에 모여 해양 연구와 정책에 쓰입니다. 2011년에 시작한 뒤 다이버들이 보고한 해양쓰레기는 240만 개가 넘습니다.",
-                    "sends": [
-                        [
-                            "US",
-                            "스쿠버 수중 조사"
-                        ],
-                        [
-                            "UF",
-                            "프리다이빙·머메이드 수중 조사"
-                        ]
-                    ],
+                    "text": "PADI AWARE 재단은 다이빙 교육 단체 PADI의 비영리 해양 보전 파트너입니다. DAD는 다이버가 바닷속 쓰레기를 수거하고 종류와 개수를 보고하는 재단의 시민과학 프로그램입니다. 2011년에 시작한 뒤 다이버들이 보고한 해양쓰레기는 240만 개가 넘습니다. 모인 기록은 해양쓰레기 정책을 바꾸는 데 필요한 정보로 쓰입니다.",
+                    "sends": "스쿠버, 프리다이빙, 머메이드 수중 조사",
                     "submit": "PADI AWARE 앱",
-                    "un": "UN 해양회의 자발적 공약 {id}로 등록되어 있습니다. 등록 단체는 Project AWARE입니다.",
+                    "un": "Project AWARE(현 PADI AWARE 재단)가 자발적 공약으로 등록했습니다. 등록 번호 {id}",
                     "link": "PADI AWARE의 DAD 안내"
                 },
                 "oc": {
                     "name": "국제 연안 정화(International Coastal Cleanup®)",
                     "org": "Ocean Conservancy",
                     "text": "Ocean Conservancy는 50년 넘게 과학과 시민, 정책을 이어 바다를 지켜 온 해양 보전 단체입니다. 1986년에 시작한 국제 연안 정화에는 지금까지 1,900만 명이 넘는 자원봉사자가 참여했습니다. 자원봉사자가 주운 쓰레기를 Clean Swell 앱에 하나씩 기록하면 전 세계 과학자와 활동가가 그 데이터를 씁니다.",
-                    "sends": [
-                        [
-                            "BS",
-                            "해안 조사"
-                        ],
-                        [
-                            "BP",
-                            "해안 플로깅"
-                        ]
-                    ],
+                    "sends": "해안 조사와 해안 플로깅",
                     "submit": "Clean Swell 앱",
-                    "open": "해안 플로깅은 나이와 다이빙 자격에 관계없이 모든 학생이 함께할 수 있습니다.",
-                    "un": "UN 해양회의 자발적 공약 {id}로 등록되어 있습니다. 등록 단체는 Ocean Conservancy입니다.",
+                    "open": "해안 플로깅은 해변을 걸으며 쓰레기를 줍는 활동입니다. 나이와 다이빙 자격에 관계없이 모든 학생이 함께할 수 있습니다.",
+                    "un": "Ocean Conservancy가 자발적 공약으로 등록했습니다. 등록 번호 {id}",
                     "link": "Ocean Conservancy의 국제 연안 정화 안내"
                 },
                 "source": "수치는 2026년 12월 18일 PADI AWARE와 Ocean Conservancy 페이지에서 확인한 내용입니다."
             },
             "volunteer": {
-                "title": "활동은 봉사 기록으로 남습니다"
+                "title": "활동은 봉사 기록으로 남습니다",
+                "evidence": "활동 기록부에는 개인정보를 가린 제출 확인 자료나 처리 상태를 덧붙입니다. 조사 결과가 공개되면 지도 링크도 싣습니다."
             },
             "certificate": {
-                "title": "내 이름이 적힌\nPADI AWARE 인정증"
+                "title": "내 이름이 적힌\nPADI AWARE 인정증",
+                "use": "인정증은 영어로 적혀 있어 해외 대학 지원서에 활동 성과로 그대로 옮겨 적을 수 있습니다."
             },
             "application": {
-                "title": "Common App 활동란에는 이렇게 적습니다",
+                "title": "Common App 활동란의 한 줄,\n이렇게 적습니다",
                 "text": "미국 대학 지원에 쓰는 공통 지원서 Common App에는 활동을 10개까지 적는 활동란이 있습니다. 활동마다 종류를 고르고 맡은 역할, 단체 이름, 활동 내용과 수상·성과, 주당 활동 시간과 1년 중 활동한 주 수를 적습니다.",
                 "log": "MOBA 활동 기록부의 날짜와 시간, 맡은 일을 바탕으로 쓰고, 활동 내용 칸에 PADI AWARE 인정증과 받은 자격을 적습니다.",
                 "example": "작성 예시",
@@ -472,8 +456,8 @@
                 "source": "Common App 안내 자료(2026년 9월)"
             },
             "credentials": {
-                "title": "학생다이버가 받는 자격",
-                "intro": "학생다이버는 MOBA Youth에서 활동하며 네 가지 자격을 받습니다. 자격마다 발급 기관이 다릅니다.",
+                "title": "활동하며 받는\n네 가지 자격",
+                "intro": "학생다이버는 다이빙, 응급처치, 해양쓰레기 조사를 배우며 이력을 쌓습니다. 자격은 PADI, Emergency First Response(EFR), MOBA가 발급합니다.",
                 "issuedBy": "발급",
                 "items": {
                     "ow": {
@@ -503,8 +487,8 @@
                 }
             },
             "join": {
-                "title": "함께할 활동을 알려 주세요",
-                "text": "보호자와 함께 해안 조사와 수중 조사 중 어떤 활동에 관심이 있는지 알려 주세요."
+                "title": "첫 기록은 바닷가에서\n시작하세요",
+                "text": "해안 플로깅에는 나이와 다이빙 자격에 관계없이 모든 학생이 참여할 수 있습니다. 보호자와 함께 해안 조사와 수중 조사 중 어떤 활동에 관심이 있는지 알려 주세요."
             }
         }
     },

@@ -477,13 +477,6 @@
 .program .field-notes {
   margin-block: 24px 16px;
 }
-.survey-code {
-  display: block;
-}
-.survey-code b {
-  margin-right: 6px;
-  color: var(--ink);
-}
 .text-link {
   font-weight: 600;
   text-decoration: underline;

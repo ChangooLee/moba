@@ -366,18 +366,18 @@
             "title": "PADI AWARE certificate",
             "text": "MOBA Youth students receive a PADI AWARE certificate made out in their name.",
             "alt": "Sample PADI AWARE certificate made out to KIM JIHYUN",
-            "caption": "Sample certificate"
+            "caption": "Sample of the PADI AWARE certificate MOBA Youth students receive"
         },
         "story": {
-            "title": "Your ocean volunteering,\non a college application abroad",
-            "intro": "MOBA Youth students take part in marine debris surveys run by PADI AWARE and Ocean Conservancy. Their work is kept as a volunteer record, and each student receives a PADI AWARE certificate made out in their name. Youth Divers also earn a PADI diving certification, EFR, the MOBA ESG Specialty and the DAD Specialty.",
+            "title": "Your ocean volunteering\nbecomes a line on your\noverseas college application",
+            "intro": "In MOBA Youth, students survey marine debris and build a record of their own. They join surveys for two ocean conservation organisations, PADI AWARE and Ocean Conservancy, keep a volunteer record and receive a PADI AWARE certificate in their name. Youth Divers, who learn to dive, also earn a PADI diving certification, first aid (EFR), the MOBA ESG Specialty and the debris survey (DAD) Specialty.",
             "certificateLink": "See the certificate",
             "route": {
                 "label": "From the survey to the application",
                 "steps": [
                     [
                         "Join",
-                        "Marine debris surveys for DAD and Ocean Conservancy"
+                        "Debris surveys on the shore and underwater"
                     ],
                     [
                         "Record",
@@ -389,13 +389,13 @@
                     ],
                     [
                         "Apply",
-                        "An entry in the Common App Activities section"
+                        "Your line in the Common App Activities section"
                     ]
                 ]
             },
             "programs": {
-                "title": "Two programmes you join",
-                "intro": "Underwater survey records go to PADI AWARE’s Dive Against Debris (DAD), and shore survey and plogging records go to Ocean Conservancy. Both programmes are registered as UN Ocean Conference voluntary commitments.",
+                "title": "Join two programmes registered with the UN Ocean Conference",
+                "intro": "Underwater survey records go to PADI AWARE’s Dive Against Debris (DAD), and shore survey and plogging records go to Ocean Conservancy. Each organisation registered its own programme with the UN Ocean Conference as a voluntary commitment: a pledge of concrete action for the ocean, made by governments, civil society, academia or business.",
                 "labels": {
                     "sends": "Records you send",
                     "submit": "Submitted through",
@@ -404,50 +404,34 @@
                 "dad": {
                     "name": "Dive Against Debris® (DAD)",
                     "org": "PADI AWARE Foundation",
-                    "text": "PADI AWARE’s citizen science programme in which divers remove underwater debris and report each item’s type and count. The reports build PADI AWARE’s citizen science database, which informs marine research and policy. Since the programme began in 2011, divers have reported more than 2.4 million pieces of marine debris.",
-                    "sends": [
-                        [
-                            "US",
-                            "Scuba underwater survey"
-                        ],
-                        [
-                            "UF",
-                            "Freediving and mermaid underwater survey"
-                        ]
-                    ],
+                    "text": "PADI AWARE Foundation is the nonprofit ocean conservation partner of PADI, the diver training organisation. DAD is its citizen science programme: divers remove underwater debris and report each item’s type and count. Since the programme began in 2011, divers have reported more than 2.4 million pieces of marine debris, and the data helps inform policy change.",
+                    "sends": "Scuba, freediving and mermaid underwater surveys",
                     "submit": "PADI AWARE app",
-                    "un": "Registered as UN Ocean Conference voluntary commitment {id} by Project AWARE.",
+                    "un": "Registered as a voluntary commitment by Project AWARE, now PADI AWARE Foundation: {id}",
                     "link": "PADI AWARE’s DAD page"
                 },
                 "oc": {
                     "name": "International Coastal Cleanup®",
                     "org": "Ocean Conservancy",
                     "text": "For more than 50 years, Ocean Conservancy has brought science, people and policy together to protect the ocean. More than 19 million volunteers have joined its International Coastal Cleanup since it began in 1986. Volunteers log every item they pick up in the Clean Swell app, and scientists and advocates around the world use the data.",
-                    "sends": [
-                        [
-                            "BS",
-                            "Shore survey"
-                        ],
-                        [
-                            "BP",
-                            "Shore plogging"
-                        ]
-                    ],
+                    "sends": "Shore surveys and shore plogging",
                     "submit": "Clean Swell app",
-                    "open": "Students of any age, with or without a dive certification, can join shore plogging.",
-                    "un": "Registered as UN Ocean Conference voluntary commitment {id} by Ocean Conservancy.",
+                    "open": "Shore plogging means picking up litter as you walk the beach. Students of any age, with or without a dive certification, can join.",
+                    "un": "Registered as a voluntary commitment by Ocean Conservancy: {id}",
                     "link": "Ocean Conservancy’s cleanup page"
                 },
                 "source": "Figures checked on the PADI AWARE and Ocean Conservancy pages on 18 December 2026."
             },
             "volunteer": {
-                "title": "Your work becomes a volunteer record"
+                "title": "Your work becomes a volunteer record",
+                "evidence": "The log includes a redacted submission receipt or review status, and a map link once the survey is published."
             },
             "certificate": {
-                "title": "A PADI AWARE certificate\nin your name"
+                "title": "A PADI AWARE certificate\nin your name",
+                "use": "The certificate is in English, so you can cite it as an accomplishment on an overseas college application."
             },
             "application": {
-                "title": "Writing it in the Common App Activities section",
+                "title": "How to write your line in the Common App",
                 "text": "The Common App, used to apply to US colleges, has an Activities section for up to ten activities. For each one you choose the activity type and give your position, the organisation, activity details with honours and accomplishments, hours per week and weeks per year.",
                 "log": "Take the dates, hours and role from your MOBA activity log, and name your PADI AWARE certificate and your certifications in the activity details.",
                 "example": "Sample entry",
@@ -472,8 +456,8 @@
                 "source": "Common App guide, September 2026"
             },
             "credentials": {
-                "title": "Certifications Youth Divers earn",
-                "intro": "Youth Divers earn four certifications while they take part in MOBA Youth. Each comes from a different issuer.",
+                "title": "Four certifications Youth Divers earn",
+                "intro": "Youth Divers build their record by learning to dive, give first aid and survey marine debris. PADI, Emergency First Response (EFR) and MOBA issue the certifications.",
                 "issuedBy": "Issued by",
                 "items": {
                     "ow": {
@@ -503,8 +487,8 @@
                 }
             },
             "join": {
-                "title": "Tell us which activity you would like",
-                "text": "With your parent or guardian, let us know whether the shore survey or the underwater survey interests you."
+                "title": "Start your first record on the shore",
+                "text": "Students of any age, with or without a dive certification, can join shore plogging. With your parent or guardian, let us know whether the shore survey or the underwater survey interests you."
             }
         }
     },

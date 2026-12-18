@@ -335,6 +335,38 @@
             "source": "Checked on PADI’s College Credit page on 17 December 2026. Courses and credits follow each body’s current guidance.",
             "sourceLink": "PADI College Credit page",
             "sourceHref": "https://www.padi.com/us/en/college-credit"
+        },
+        "records": {
+            "intro": "MOBA Youth students record their debris surveys on the sheets below. In the field, write the MOBA code set for each item. When you submit, use the item code table to find the DAD number for underwater records and the Ocean Conservancy item for shore records.",
+            "sheets": {
+                "D": [
+                    "MOBA Shoreline Survey Record",
+                    "Record the debris you collect on the shore in MOBA codes."
+                ],
+                "C": [
+                    "MOBA Underwater Survey Record",
+                    "Record the debris you collect underwater in MOBA codes."
+                ],
+                "E": [
+                    "DAD Underwater Survey Record",
+                    "Add up the underwater counts by DAD data card v3.0 number and submit them."
+                ],
+                "F": [
+                    "MOBA Item Code Table",
+                    "Find the DAD number and the Ocean Conservancy item for each MOBA code."
+                ]
+            },
+            "open": "Printable image",
+            "pages": [
+                "Page 1",
+                "Page 2"
+            ]
+        },
+        "certificate": {
+            "title": "PADI AWARE certificate",
+            "text": "MOBA Youth students receive a PADI AWARE certificate made out in their name.",
+            "alt": "Sample PADI AWARE certificate made out to KIM JIHYUN",
+            "caption": "Sample certificate"
         }
     },
     "esg": {

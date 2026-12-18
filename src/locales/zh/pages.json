@@ -335,6 +335,39 @@
             "source": "以上内容于 2026 年 12 月 17 日在 PADI College Credit 页面确认。课程和学分以各机构的最新说明为准。",
             "sourceLink": "PADI College Credit 页面",
             "sourceHref": "https://www.padi.com/us/en/college-credit"
+        },
+        "records": {
+            "intro": "MOBA Youth 学生用以下记录表记录海洋垃圾调查。现场按垃圾种类填写对应的 MOBA 代码；提交时用物品代码对照表查找，水下记录对应 DAD 编号，海岸记录对应 Ocean Conservancy 项目。",
+            "note": "记录表为英文版。",
+            "sheets": {
+                "D": [
+                    "MOBA 海岸调查记录表",
+                    "用 MOBA 代码记录在海岸收集的垃圾。"
+                ],
+                "C": [
+                    "MOBA 水下调查记录表",
+                    "用 MOBA 代码记录在水下收集的垃圾。"
+                ],
+                "E": [
+                    "DAD 水下调查提交表",
+                    "按 DAD 数据卡 v3.0 的编号汇总水下调查记录表中的数量后提交。"
+                ],
+                "F": [
+                    "MOBA 物品代码对照表",
+                    "为每个 MOBA 代码查找对应的 DAD 编号和 Ocean Conservancy 项目。"
+                ]
+            },
+            "open": "打印用图片",
+            "pages": [
+                "第 1 页",
+                "第 2 页"
+            ]
+        },
+        "certificate": {
+            "title": "PADI AWARE 证书",
+            "text": "MOBA Youth 学生会获得写有本人姓名的 PADI AWARE 证书。",
+            "alt": "写有 KIM JIHYUN 姓名的 PADI AWARE 证书示例",
+            "caption": "证书示例"
         }
     },
     "esg": {

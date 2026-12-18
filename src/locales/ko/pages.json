@@ -335,6 +335,38 @@
             "source": "2026년 12월 17일 PADI College Credit 페이지에서 확인한 내용입니다. 과정과 학점은 각 기관의 최신 안내를 따릅니다.",
             "sourceLink": "PADI College Credit 페이지",
             "sourceHref": "https://www.padi.com/us/en/college-credit"
+        },
+        "records": {
+            "intro": "MOBA Youth 학생은 아래 기록지로 해양쓰레기 조사를 기록합니다. 현장에서는 쓰레기 품목마다 정해진 MOBA 코드를 적고, 제출할 때 품목 코드 대조표에서 수중 기록은 DAD 번호를, 해안 기록은 Ocean Conservancy 항목을 찾아 옮깁니다.",
+            "sheets": {
+                "D": [
+                    "MOBA 해안 조사 기록지",
+                    "해안에서 주운 물건을 MOBA 코드로 적습니다."
+                ],
+                "C": [
+                    "MOBA 수중 조사 기록지",
+                    "물속에서 수거한 물건을 MOBA 코드로 적습니다."
+                ],
+                "E": [
+                    "DAD 수중 조사 제출 기록지",
+                    "수중 조사 기록지의 개수를 DAD 데이터 카드 v3.0 번호별로 합산해 제출합니다."
+                ],
+                "F": [
+                    "MOBA 품목 코드 대조표",
+                    "MOBA 코드마다 DAD 번호와 Ocean Conservancy 항목을 찾습니다."
+                ]
+            },
+            "open": "인쇄용 이미지",
+            "pages": [
+                "1쪽",
+                "2쪽"
+            ]
+        },
+        "certificate": {
+            "title": "PADI AWARE 인정증",
+            "text": "MOBA Youth 학생은 자기 이름이 적힌 PADI AWARE 인정증을 받습니다.",
+            "alt": "KIM JIHYUN 이름이 적힌 PADI AWARE 인정증 예시",
+            "caption": "인정증 예시"
         }
     },
     "esg": {

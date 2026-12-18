@@ -5,8 +5,86 @@ import {
   Passage,
   ContactLink,
   RouteNote,
-  Photo,
+  source,
 } from '../components/ui/primitives';
+
+// Record sheets C to F of the MOBA ESG Specialty instructor guide v2.0, unchanged.
+// Shore first: the shore survey is open to every student.
+const recordSheets = [
+  ['D', ['d-moba-shoreline-record']],
+  ['C', ['c-moba-underwater-record']],
+  ['E', ['e-dad-underwater-record']],
+  ['F', ['f1-moba-code-table', 'f2-moba-code-table']],
+];
+
+function RecordSheets() {
+  const { youth: y, language } = useCopy();
+  const r = y.records;
+  // The guide exists in Korean and English; ja and zh readers get the English sheets.
+  const lang = language === 'ko' ? 'ko' : 'en';
+  return (
+    <div className="record-sheets">
+      <p>{r.intro}</p>
+      {r.note && <p>{r.note}</p>}
+      <ul>
+        {recordSheets.map(([code, pages]) => {
+          const [name, text] = r.sheets[code];
+          const files = pages.map(page => `/records/${page}-${lang}.png`);
+          return (
+            <li key={code}>
+              <a
+                className="sheet-thumb"
+                href={files[0]}
+                tabIndex={-1}
+                aria-hidden="true"
+              >
+                <img
+                  src={source(`records/${pages[0]}-${lang}`)}
+                  width="480"
+                  height="679"
+                  alt=""
+                  loading="lazy"
+                />
+              </a>
+              <div>
+                <h3>{name}</h3>
+                <p>{text}</p>
+                <p className="sheet-links">
+                  {files.map((href, i) => (
+                    <a key={href} className="under" href={href}>
+                      {files.length === 1 ? r.open : r.pages[i]}
+                    </a>
+                  ))}
+                </p>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+function Certificate() {
+  const { youth: y } = useCopy();
+  const c = y.certificate;
+  return (
+    <div className="certificate" id="certificate">
+      <h3>{c.title}</h3>
+      <p>{c.text}</p>
+      <figure>
+        <img
+          src={source('certificate')}
+          width="1195"
+          height="1570"
+          alt={c.alt}
+          loading="lazy"
+        />
+        <figcaption>{c.caption}</figcaption>
+      </figure>
+    </div>
+  );
+}
 
 export default function Youth() {
   const { youth: y, members, nav } = useCopy();
@@ -56,11 +134,9 @@ export default function Youth() {
           </p>
         </div>
       </Passage>
-      <Passage title={y.title}>
+      <Passage id="records" title={y.title}>
         <p>{y.intro}</p>
-        <div className="youth-example">
-          <Photo name="letters" caption />
-        </div>
+        <RecordSheets />
       </Passage>
       <Passage title={y.shore}>
         <p>{y.tasks}</p>
@@ -69,6 +145,7 @@ export default function Youth() {
       <div className="wash">
         <Passage title={y.portfolio}>
           <StudentLog />
+          <Certificate />
         </Passage>
         <Passage title={y.courseTitle}>
           <p>{y.course}</p>

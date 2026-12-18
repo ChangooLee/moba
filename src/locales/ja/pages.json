@@ -335,6 +335,39 @@
             "source": "2026年12月17日にPADIのCollege Creditページで確認した内容です。コースと単位は各機関の最新の案内に従います。",
             "sourceLink": "PADI College Creditページ",
             "sourceHref": "https://www.padi.com/us/en/college-credit"
+        },
+        "records": {
+            "intro": "MOBA Youthの学生は、下の調査票で海洋ごみ調査を記録します。現場ではごみの品目ごとに決められたMOBAコードを記録し、提出するときは品目コード対照表で、水中の記録はDAD番号、海岸の記録はOcean Conservancyの項目を探して書き写します。",
+            "note": "調査票は英語版です。",
+            "sheets": {
+                "D": [
+                    "MOBA海岸調査票",
+                    "海岸で拾ったごみをMOBAコードで記録します。"
+                ],
+                "C": [
+                    "MOBA水中調査票",
+                    "水中で回収したごみをMOBAコードで記録します。"
+                ],
+                "E": [
+                    "DAD水中調査提出票",
+                    "水中調査票の個数をDADデータカードv3.0の番号ごとに合計して提出します。"
+                ],
+                "F": [
+                    "MOBA品目コード対照表",
+                    "MOBAコードごとに、対応するDAD番号とOcean Conservancyの項目を探します。"
+                ]
+            },
+            "open": "印刷用の画像",
+            "pages": [
+                "1ページ",
+                "2ページ"
+            ]
+        },
+        "certificate": {
+            "title": "PADI AWARE認定証",
+            "text": "MOBA Youthの学生は、自分の名前が入ったPADI AWARE認定証を受け取ります。",
+            "alt": "KIM JIHYUNの名前が入ったPADI AWARE認定証の例",
+            "caption": "認定証の例"
         }
     },
     "esg": {

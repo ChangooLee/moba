@@ -201,6 +201,9 @@
 .notebook p:first-child {
   margin-top: 0;
 }
+.journal figure {
+  margin-top: 28px;
+}
 .guardian-note > figure {
   grid-row: 1;
   grid-column: 1;
@@ -436,11 +439,8 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 6px;
 }
-.who {
-  padding-bottom: clamp(48px, 4.4vw, 76px);
-}
-.who p {
-  max-width: 38em;
+.passage + .route {
+  padding-top: 0;
 }
 .programs {
   padding-block: clamp(60px, 5.7vw, 102px);
@@ -491,6 +491,7 @@
 }
 .kept {
   width: 100%;
+  margin-top: 28px;
   border-collapse: collapse;
   text-align: left;
 }

@@ -22,6 +22,7 @@ const recordSheets = [
 // they are the same in every language.
 const links = {
   coas: 'https://sdgs.un.org/topics/oceans-and-seas/coas',
+  padi: 'https://www.padi.com/us/en/about/padi',
   padiAware: 'https://www.padi.com/aware',
   marineDebris: 'https://www.padi.com/aware/marinedebris',
   dadCommitment:
@@ -42,8 +43,6 @@ const links = {
   recordGuide: 'https://star.moe.go.kr/web/contents/m21100.do',
   recordPlanner:
     'https://star.moe.go.kr/web/contents/m30103.do?id=114688&schM=view',
-  schoolStandard:
-    'https://www.gbe.kr/edupia/cm/cntnts/cntntsView.do?cntntsId=6699&mi=14967',
   freediver:
     'https://www.padi.com/us/en/blog/what-is-freediving-and-other-frequently-asked-questions',
   advancedMermaid:
@@ -111,6 +110,39 @@ function Route() {
         ))}
       </ol>
     </nav>
+  );
+}
+
+function Cleanup() {
+  const { youth, ui } = useCopy();
+  const c = youth.story.cleanup;
+  return (
+    <Passage id="cleanup" title={c.title}>
+      <p>{c.intro}</p>
+      <dl className="credentials">
+        {c.kinds.map(([name, text, records]) => (
+          <div key={name}>
+            <dt>{name}</dt>
+            <dd>
+              <p>{text}</p>
+              <p className="issuer">{c.label}</p>
+              <p>{records}</p>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p>{c.ways}</p>
+      <div className="journal">
+        <h3>{c.pohang[0]}</h3>
+        <p>{c.pohang[1]}</p>
+        <Photo name="bags" caption={c.photo} />
+        <Link className="under" to="/impact">
+          {ui.log}
+        </Link>
+        <h3>{c.survey[0]}</h3>
+        <p>{c.survey[1]}</p>
+      </div>
+    </Passage>
   );
 }
 
@@ -275,7 +307,9 @@ function Credentials() {
   const c = youth.story.credentials;
   return (
     <div className="journal">
-      <p>{c.intro}</p>
+      <p>
+        <Linked text={c.intro} />
+      </p>
       <h3>{c.learn}</h3>
       <dl className="credentials">
         {credentials.map(([key, href]) => {
@@ -322,18 +356,38 @@ export default function Youth() {
           <ContactLink type="students" />
         </div>
       </PhotoLead>
-      <Route />
-      <div className="who frame">
-        <p>{s.who}</p>
-        <p>{s.status}</p>
+      <div className="wash">
+        <section id="moba" className="frame notebook">
+          <div>
+            <h2>{s.moba.title}</h2>
+            <Photo name="letters" caption={s.moba.photo} />
+          </div>
+          <div className="journal">
+            {s.moba.text.map(text => (
+              <p key={text}>{text}</p>
+            ))}
+            <Link className="under" to="/about">
+              {nav.about}
+            </Link>
+          </div>
+        </section>
       </div>
-      <Programs />
-      <Passage id="records" title={y.title}>
-        <p>{y.intro}</p>
-        <p>{y.tasks}</p>
-        <RecordSheets />
+      <Cleanup />
+      <Passage id="youth" title={s.who.title}>
+        {s.who.text.map(text => (
+          <p key={text}>{text}</p>
+        ))}
+        <p>{s.status}</p>
       </Passage>
+      <Route />
+      <Programs />
+      <div className="wash">
+        <Passage id="credentials" title={s.credentials.title}>
+          <Credentials />
+        </Passage>
+      </div>
       <Passage id="volunteer" title={s.kept.title}>
+        <p>{s.kept.intro}</p>
         <KeptRecords />
         <div className="journal">
           <h3>{y.example}</h3>
@@ -341,6 +395,11 @@ export default function Youth() {
         </div>
       </Passage>
       <CertificateBand />
+      <Passage id="records" title={y.title}>
+        <p>{y.intro}</p>
+        <p>{y.tasks}</p>
+        <RecordSheets />
+      </Passage>
       <Passage id="application" title={s.application.title}>
         <p>{y.application}</p>
         <p>
@@ -355,16 +414,6 @@ export default function Youth() {
           <Linked text={s.application.ubc} />
         </p>
       </Passage>
-      <Passage id="school" title={s.school.title}>
-        <p>
-          <Linked text={s.school.text} />
-        </p>
-      </Passage>
-      <div className="wash">
-        <Passage id="credentials" title={s.credentials.title}>
-          <Credentials />
-        </Passage>
-      </div>
       <Passage id="guardians" title={y.safety}>
         <div className="credit" id="college-credit">
           {y.credit.intro.map(text => (
@@ -397,11 +446,10 @@ export default function Youth() {
           </p>
         </div>
       </Passage>
-      <Passage id="moba" title={s.moba.title}>
-        <p>{s.moba.text}</p>
-        <Link className="under" to="/about">
-          {nav.about}
-        </Link>
+      <Passage id="school" title={s.school.title}>
+        <p>
+          <Linked text={s.school.text} />
+        </p>
       </Passage>
       <Passage id="join" title={s.join.title}>
         {s.join.text.map(text => (

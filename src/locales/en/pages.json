@@ -19,9 +19,9 @@
                 }
             ]
         },
-        "mission": "MOBA plans to train employees in Korea to dive and survey the same stretches of coast and seabed each year. Their employers could then report how marine debris changes over time.",
-        "launch": "A corporate survey programme is planned for Korea in 2027.",
-        "training": "Each company would support training for 10 employees a year, six on the PADI Freediver course and four on the PADI Open Water Diver course. Trainees who complete the course requirements earn certification."
+        "mission": "MOBA is a programme in which employees in Korea learn to dive and survey the same stretches of coast and seabed each year. Their employers can then report how marine debris changes over time.",
+        "launch": "A corporate survey programme starts in Korea in 2027.",
+        "training": "Each company supports training for 10 employees a year, six on the PADI Freediver course and four on the PADI Open Water Diver course. Trainees who complete the course requirements earn certification."
     },
     "photos": {
         "shorework": "Volunteers sort debris collected on the shore at Guryongso, Pohang",
@@ -69,9 +69,9 @@
     },
     "about": {
         "title": "Why we return to the same stretch of sea",
-        "intro": "MOBA (Make Ocean Blue Again) is preparing an annual programme for companies in Korea, planned for 2027. Employees would learn to dive and survey marine debris, giving their employers evidence for ESG reports.",
+        "intro": "MOBA (Make Ocean Blue Again) is an annual programme for companies, starting in Korea in 2027. Employees learn to dive and survey marine debris, giving their employers evidence for ESG reports.",
         "why": "Today’s survey is next year’s baseline",
-        "reason": "To find out what changed, teams would return in the same month, cover the same area and compare items per unit of seabed or length of shore. The first survey sets a baseline.",
+        "reason": "To find out what changed, teams return in the same month, cover the same area and compare items per unit of seabed or length of shore. The first survey sets a baseline.",
         "team": "Who looks after the records",
         "teamText": "MOBA’s three founders are diving instructors. They divide responsibility for field training, survey design and statistics, and marine life observations. Local centres and instructors choose the sites together.",
         "film": "A sea turtle and a ray near a reef in Egypt illustrate the kinds of observations a dive team can record.",
@@ -105,12 +105,12 @@
     },
     "members": {
         "title": "Five ways to take part",
-        "intro": "Companies set goals. Local centres and instructors prepare training and surveys. Divers record what they find, and MOBA reviews the records and prepares reports.",
+        "intro": "Companies set goals. Local centres and instructors run training and surveys. Divers record what they find, and MOBA reviews the records and turns them into reports.",
         "business": {
             "name": "Company",
-            "role": "The proposed 2027 programme in Korea would help employers support diver training and regular surveys, then use the records in ESG reports.",
+            "role": "In the 2027 programme in Korea, companies support their employees’ dive training and regular surveys, and can use the survey results in their ESG reports.",
             "title": "A field record for your ESG team",
-            "benefit": "The survey ID would link to a summary, photos and original records. Quarterly and year-end reports would compare results with targets and show changes at repeat sites.",
+            "benefit": "The survey ID links to a summary, photos and original records. Quarterly and year-end reports compare results with targets and show changes at repeat sites.",
             "first": "Have your reporting and training leads agree on indicators and timing. Choose an underwater site and a stretch of coast with a local centre that you can revisit next year.",
             "plan": "Annual training plan per company",
             "certification": "PADI instructors teach to PADI standards. PADI issues the diving certifications once participants meet the course requirements.",
@@ -483,7 +483,7 @@
                     "Two of the four certifications Youth Divers earn are Specialties. A Specialty is an advanced course that studies one subject in depth. In the MOBA ESG Specialty, students learn how records of surveys at sea are used in companies’ environmental, social and governance (ESG) reports. In the DAD Specialty, they learn how to survey and report underwater debris."
                 ]
             },
-            "status": "MOBA Youth is preparing to open and is now taking enquiries about joining.",
+            "status": "MOBA Youth is now taking enquiries about joining.",
             "kept": {
                 "title": "What records\ndo students keep?",
                 "head": [
@@ -518,9 +518,9 @@
                 "title": "What kind of project\nis MOBA?",
                 "photo": "The word MOBA, made from litter that participants picked up at the 2025 Pohang shore cleanup, which MOBA joined",
                 "text": [
-                    "MOBA stands for Make Ocean Blue Again and is an ocean cleanup project. On shore cleanups, people walk the beach and pick up litter. On underwater cleanups, divers bring up debris that has sunk to the seabed. What they collect is counted by type, weighed and recorded. MOBA took part in a shore cleanup in Pohang, Korea, in September 2025 and is preparing to start regular surveys in Korea in 2027.",
+                    "MOBA stands for Make Ocean Blue Again and is an ocean cleanup project. On shore cleanups, people walk the beach and pick up litter. On underwater cleanups, divers bring up debris that has sunk to the seabed. What they collect is counted by type, weighed and recorded. MOBA took part in a shore cleanup in Pohang, Korea, in September 2025 and will run regular surveys in Korea from 2027.",
                     "MOBA was founded by three diving instructors. They divide responsibility for field training, survey standards and statistics, and marine life observation.",
-                    "MOBA is preparing a corporate membership in which employees learn to dive and survey the same waters every year. Member companies can use the survey results in their environmental, social and governance (ESG) reports, and can sponsor the course fees of Youth Divers, the students who take part in MOBA Youth.",
+                    "MOBA’s corporate membership is a programme in which employees learn to dive and survey the same waters every year. Member companies can use the survey results in their environmental, social and governance (ESG) reports, and can sponsor the course fees of Youth Divers, the students who take part in MOBA Youth.",
                     "Companies, Partner Centers, instructors, divers and Youth Divers take part in MOBA’s work. Partner Centers, which are dive centres, run diver training and regular surveys in their area, and instructors teach survey methods and lead the team in the field. Divers and students pick up debris and record it, and MOBA reviews the records and turns them into reports."
                 ]
             },
@@ -548,7 +548,7 @@
                 ],
                 "survey": [
                     "Regular surveys from 2027",
-                    "In the regular surveys MOBA is preparing, each site is fixed by GPS and the same area is surveyed again in the same month of the following year. The first survey is the baseline for seeing how much the sea has changed. A record written by one person is checked by another. Survey records go to two organisations that gather marine debris data from around the world: shore records to Ocean Conservancy, and underwater records to PADI AWARE."
+                    "In MOBA’s regular surveys, each site is fixed by GPS and the same area is surveyed again in the same month of the following year. The first survey is the baseline for seeing how much the sea has changed. A record written by one person is checked by another. Survey records go to two organisations that gather marine debris data from around the world: shore records to Ocean Conservancy, and underwater records to PADI AWARE."
                 ]
             }
         }

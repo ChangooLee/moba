@@ -19,7 +19,7 @@
                 }
             ]
         },
-        "mission": "MOBA is a programme in which employees in Korea learn to dive and survey the same stretches of coast and seabed each year. Their employers can then report how marine debris changes over time.",
+        "mission": "MOBA is an ocean cleanup project in which employees in Korea learn to dive and survey the same stretches of coast and seabed each year. Their employers can then report how marine debris changes over time.",
         "launch": "A corporate survey programme starts in Korea in 2027.",
         "training": "Each company supports training for 10 employees a year, six on the PADI Freediver course and four on the PADI Open Water Diver course. Trainees who complete the course requirements earn certification."
     },
@@ -69,13 +69,13 @@
     },
     "about": {
         "title": "Why we return to the same stretch of sea",
-        "intro": "MOBA (Make Ocean Blue Again) is an annual programme for companies, starting in Korea in 2027. Employees learn to dive and survey marine debris, giving their employers evidence for ESG reports.",
+        "intro": "MOBA (Make Ocean Blue Again) is an ocean cleanup project in which company employees survey marine debris, with regular surveys in Korea from 2027. They learn to dive, and companies can use the records in ESG reports.",
         "why": "Today’s survey is next year’s baseline",
         "reason": "To find out what changed, teams return in the same month, cover the same area and compare items per unit of seabed or length of shore. The first survey sets a baseline.",
         "team": "Who looks after the records",
         "teamText": "MOBA’s three founders are diving instructors. They divide responsibility for field training, survey design and statistics, and marine life observations. Local centres and instructors choose the sites together.",
         "film": "A sea turtle and a ray near a reef in Egypt illustrate the kinds of observations a dive team can record.",
-        "future": "Where the programme could grow",
+        "future": "From Korea to other seas",
         "regions": [
             "South Korea",
             "Japan and China",
@@ -86,7 +86,7 @@
     },
     "activity": {
         "title": "Revisiting the shore and seabed",
-        "intro": "MOBA plans to bring member companies together for underwater and shoreline surveys. Depending on the size of the programme, MOBA will organise several to dozens of joint surveys each year. GPS coordinates let teams return to the same place in the same month next year.",
+        "intro": "From 2027, MOBA brings member companies together for underwater and shoreline surveys. Depending on the size of the programme, MOBA organises several to dozens of joint surveys each year. GPS coordinates let teams return to the same place in the same month next year.",
         "coast": "Shoreline surveys",
         "coastText": "Divide a fixed 100 m reach into 5 m sections and select four at random. Multiply the count and net weight from the 20 m sample by five to express each per 100 m. Debris collected outside the sample is recorded in the handover total.",
         "dive": "Underwater surveys",

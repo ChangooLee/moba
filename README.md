@@ -184,7 +184,7 @@ docker-compose up --build -d
 ## 📞 문의 및 참여
 
 ### 📧 **연락처**
-- **이메일**: make.ocean.blue.again.project@gmail.com
+- **이메일**: contact@moba-project.org
 - **전화**: 010-8947-1464
 - **웹사이트**: www.moba-project.org (진행 중)
 
@@ -251,7 +251,7 @@ MOBA와 함께 시작하세요. 기업은 검증 가능한 ESG 성과를 얻고,
 **🌊 함께 깨끗한 바다를 만들어가요! 🚀**
 
 [![GitHub](https://img.shields.io/badge/GitHub-ChangooLee-black?style=for-the-badge&logo=github)](https://github.com/ChangooLee)
-[![Email](https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail)](mailto:make.ocean.blue.again.project@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail)](mailto:contact@moba-project.org)
 
 </div><- Test webhook automatic deployment Webhook 자동 배포 테스트: Sat Oct 18 10:16:16 PM KST 2025 -->
 <!-- Webhook 자동 배포 테스트: Sat Oct 18 22:42:00 PM KST 2025 -->
